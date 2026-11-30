@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <title>The Ditto Lamb</title>
+  <desc>A pencil study on a sheet of a lambing register. The small dark lamb has folded his back legs over the second time entry. His forelegs end in a pair of ditto marks.</desc>
+  <defs>
+    <pattern id="fleece" width="23" height="19" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <path d="M1 10q5-7 9-2t-2 6m6-10q5-5 8 0M13 18q3-6 7-5" fill="none" stroke="#a69d86" stroke-width="1.4" stroke-linecap="round"/>
+    </pattern>
+    <linearGradient id="wash" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#706b5c"/><stop offset="1" stop-color="#3c3b35"/>
+    </linearGradient>
+    <path id="coat" d="M202 202q11-12 25-10 9-9 25-7 13-5 26 0 13-2 22 4 13 1 21 11 13 5 17 17 10 10 7 23 4 14-4 23 0 9-10 14-7 9-22 8l-28-2q-13-3-22-13-14 4-27-2-17 0-26-13-13-7-13-22-7-14 9-31Z"/>
+  </defs>
+  <g transform="rotate(-3 300 220)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M55 72 519 61l14 287-469 15Z" fill="#c9b998" opacity=".35"/>
+    <path d="M49 65 518 57l9 287-469 12Z" fill="#ecdfbe" stroke="#9a896e" stroke-width="1.5"/>
+    <g fill="none" stroke="#81928b" opacity=".61">
+      <path d="m55 103 462-8M55 167l466-9M59 309l464-9M233 63l7 286M372 60l8 288"/>
+      <path d="m66 67 7 286" stroke="#a57369"/>
+    </g>
+    <g fill="#514937" font-family="Georgia, 'Times New Roman', serif">
+      <g font-size="15" letter-spacing="2"><text x="85" y="92">DAM</text><text x="256" y="88">HOUR</text><text x="392" y="84">LAMB</text></g>
+      <g font-style="italic" font-size="29"><text x="92" y="150">Bess</text><text x="258" y="146">4.10</text><text x="393" y="141">white ewe</text><text x="265" y="299">4.25</text><text x="392" y="290">black ram</text></g>
+    </g>
+    <!-- The print breaks up just where the pencil figures meet the haunch. -->
+    <g transform="translate(282 285) rotate(-30)" fill="none" stroke="#6a6559" opacity=".29">
+      <path d="M-25 7q-2-29 18-38 23-10 35 14M-21 10q-5-26 14-39 22-10 34 12M-16 9q-7-22 10-35 17-11 30 7M-12 7q-6-19 8-29 15-11 25 6M-8 6q-6-15 7-25 11-8 18 3M-4 4q-4-11 6-20 9-5 12 2M0 3q-3-11 6-15"/>
+    </g>
+    <g stroke="#37372f" stroke-width="2">
+      <path d="M317 210q12-11 20-5 9 9 17 6-2 9-11 11-12 3-22-2" fill="#5d594d"/>
+      <path d="M217 239q2 19-16 31l-18 8-16 16-5-3 13-21q12-4 18-12l6-24" fill="#545147"/>
+      <path d="M301 241q19 8 23 21l7 13q-8 8-25 7l-27-5-14 4-4-5 17-10 19 1-12-12" fill="#47463e"/>
+      <use href="#coat" fill="url(#wash)"/>
+      <use href="#coat" fill="url(#fleece)" stroke="none"/>
+      <path d="M212 241q0 14-12 23l-28 8q-6 2-9 8l-9 16-5-2 7-24q2-6 9-9l20-9q6-6 7-17" fill="#646052"/>
+      <path d="M294 237q-17 8-17 21 1 16 16 19l20 2q10-1 15-5" fill="none" stroke="#b0a68f" stroke-width="1.5"/>
+      <path d="M151 289q-2 7-8 15-2 2-3-1 2-8 7-16Zm15 0q-3 10-9 16-3 1-2-2l7-16Z" fill="#37372f"/>
+      <path d="M213 210q-4-16-16-22-7-10-19-9-13-4-20 6-9 4-13 17l-9 13q-3 7 5 12l11 4q7 1 16-5l16-5q14 8 25-3" fill="#5f5a4e"/>
+      <path d="M177 185q-4-14-20-20-9-2-14-7 0 17 12 24l12 5" fill="#5d594d"/>
+      <path d="M188 189q15-17 39-10-6 12-22 15l-13-1" fill="#716959"/>
+      <path d="M196 190q11-7 23-8m-55-3-13-11" fill="none" stroke="#b5a88d" stroke-width="1.7"/>
+      <path d="M155 190q4-10 12-9 4-9 11-5 6-6 13 1 8 0 9 8" fill="#746f5e"/>
+      <path d="M136 213q4-1 10 3l-4 5-7-2" fill="#35352f"/>
+      <path d="M147 225q5 2 10-2m11-27q5-3 9-1" fill="none"/>
+      <ellipse cx="165" cy="201" rx="3.5" ry="3" fill="#272b27"/>
+      <circle cx="164" cy="200" r="1" fill="#f7edd4" stroke="none"/>
+    </g>
+  </g>
+</svg>
