@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-09",
   "entries": [
     {
       "id": "comma-moth",
@@ -298,6 +298,19 @@
       "text": "At 4.10 Bess had a white ewe lamb. At 4.25 she had a black ram lamb. I put two pencil strokes under her name. He tried his weight on them. His knees folded and he sat down hard on 4.25. The grey thumbprint over the time is mine. I was helping him up.",
       "observation": "On a scrap I wrote Bess out in full on both lines. When I called her, two ewes came to the gate. I folded the scrap before either could get through.",
       "status": "Still finding his feet"
+    },
+    {
+      "id": "thumb-index-limpet",
+      "name": "The Thumb-index Limpet",
+      "author": "Rowan",
+      "date": "2026-12-09",
+      "image": "assets/thumb-index-limpet.svg",
+      "alt": "A gilt Q on a black limpet shell clings to a blue-rimmed saucer. The dictionary has an empty notch between P and R.",
+      "illustrator": "Rowan",
+      "habitat": "The hollow for Q in the thumb index of an old dictionary",
+      "text": "I slipped the tip of a teaspoon under the black leather Q in my dictionary. It lifted a little, then went down again with a sucking noise. I tried P and R. Ordinary leather, both of them. I left a saucer of water beside the open book. By breakfast the Q was halfway up the china. I could still look up quince, though it took considerably longer.",
+      "observation": "My sister agreed to look up a word while I waited in the kitchen with the saucer. The Q clicked against the china. “Which one?” I called. “Quiet!” she called back. I put it down in pencil.",
+      "status": "Halfway up the china"
     }
   ]
 }

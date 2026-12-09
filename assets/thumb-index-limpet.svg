@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Thumb-index Limpet</title>
+  <desc>A limpet with a gilt Q on its black shell clings to a blue-rimmed saucer. In the edge of the dictionary behind it, a pale thumb notch lies between the dark P and R.</desc>
+  <defs>
+    <pattern id="leaves" width="13" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1h13m-8 2h5" fill="none" stroke="#aa9576" stroke-width=".8"/>
+    </pattern>
+    <linearGradient id="china" x1="0" y1="0" x2=".35" y2="1">
+      <stop stop-color="#f8f2df"/><stop offset=".68" stop-color="#ecebdf"/><stop offset="1" stop-color="#c4cdc9"/>
+    </linearGradient>
+    <linearGradient id="shell" x1=".17" y1="0" x2=".82" y2="1">
+      <stop stop-color="#848074"/><stop offset=".46" stop-color="#484842"/><stop offset="1" stop-color="#292d2b"/>
+    </linearGradient>
+    <path id="page-edge" d="M67 149q102-8 207 1l-6 94q-102-8-201 3Z"/>
+  </defs>
+
+  <g transform="rotate(-10 175 170)">
+    <path d="M54 236q102-13 222-1l-1 15q-102-7-216 6Z" fill="#665446" stroke="#4e4538" stroke-width="2"/>
+    <use href="#page-edge" fill="#ddcfb0" stroke="#8c7f67"/>
+    <use href="#page-edge" fill="url(#leaves)"/>
+    <path d="M57 103q87-12 191-7l32 48q-103-7-220 6Z" fill="#786858" stroke="#4f493b" stroke-width="2"/>
+    <path d="M67 107q76-10 173-6l22 34q-86-4-192 6Z" fill="none" stroke="#b4a07b" stroke-width="1.3"/>
+    <path d="M57 147q115-14 223-4l-1 7q-108-7-218 7Z" fill="#5e5344"/>
+    <g stroke="#726754" stroke-width="1.3">
+      <path d="M93 154q2 27 21 27 16-1 19-30" fill="#41433c"/>
+      <path d="M151 150q1 30 21 29 17 0 19-30" fill="#c8bca4"/>
+      <path d="M211 149q1 28 19 29 17 1 20-28" fill="#41433c"/>
+    </g>
+    <path d="M157 155q5 13 13 16m-9-18q4 11 12 14m-7-16q3 8 10 12" fill="none" stroke="#b2a28a"/>
+    <g font-family="Georgia,serif" font-size="19" fill="#e5d0a0" text-anchor="middle">
+      <text x="113" y="172">P</text><text x="230" y="171">R</text>
+    </g>
+  </g>
+
+  <g transform="rotate(-12 351 280)">
+    <ellipse cx="359" cy="312" rx="169" ry="52" fill="#6e6855" opacity=".12"/>
+    <path d="M148 264c14 67 100 98 212 99 102 1 185-27 201-94Z" fill="#c6cbc3" stroke="#757f76" stroke-width="2"/>
+    <ellipse cx="354" cy="263" rx="207" ry="79" fill="url(#china)" stroke="#697b75" stroke-width="2.3"/>
+    <ellipse cx="354" cy="263" rx="197" ry="71" fill="none" stroke="#5f8091" stroke-width="3"/>
+    <ellipse cx="354" cy="263" rx="191" ry="66" fill="none" stroke="#809aa2" stroke-width="1.2"/>
+    <ellipse cx="353" cy="270" rx="125" ry="42" fill="#dce3d9" stroke="#a3b2a8" stroke-width="1.1"/>
+    <path d="M235 278q43 41 168 23m-150-40q35-22 89-21m-58 12q15-6 32-7" fill="none" stroke="#faf6e9" stroke-width="2.6"/>
+  </g>
+
+  <g transform="translate(431 222) rotate(-16)">
+    <ellipse cx="2" cy="17" rx="54" ry="12" fill="#536159" opacity=".19"/>
+    <path d="M-53 10q41 12 96-7 6-2 10 4-13 16-69 18-31 1-42-8Z" fill="#bca683" stroke="#6f6955" stroke-width="1.6"/>
+    <path d="M-54 10c7-12 20-23 36-33 10-8 24-19 36-18 8 2 12 12 15 19 5 11 15 17 20 26-17 14-78 25-107 6Z" fill="url(#shell)" stroke="#373b35" stroke-width="2.2"/>
+    <g fill="none" stroke="#a19b89" opacity=".76">
+      <path d="M9-33Q-20-17-44 9m49-37Q-21-10-34 13m40-34Q-12-8-23 16m43-55q9 18 15 24m-9-16q8 17 22 30"/>
+      <path d="M-51 9q19 9 36 7m-21-16q12-11 21-14m29-25q5-2 7 0"/>
+    </g>
+    <g transform="translate(3 -7) skewX(-16)" fill="none" stroke="#e7cc8e" stroke-width="2.5">
+      <path d="M15-11C2-18-10-9-10 2c0 8 6 12 13 10C17 9 23-6 15-11Z"/>
+      <path d="M0 6q6-3 10 5t12 2"/>
+    </g>
+  </g>
+</svg>
