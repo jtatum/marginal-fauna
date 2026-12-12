@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Plate-guard Skater</title>
+  <desc>A water skater rounds the small loop of an eight on a torn gas bill. Four pairs of ripples mark its passing.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1=".4" x2="1" y2=".65">
+      <stop stop-color="#eadaba"/><stop offset=".49" stop-color="#fbf2d9"/>
+      <stop offset=".51" stop-color="#f1e5c9"/><stop offset="1" stop-color="#f7edd3"/>
+    </linearGradient>
+    <pattern id="hatch" width="5" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4l4 -4" fill="none" stroke="#927853" stroke-width=".8"/>
+    </pattern>
+    <path id="slip" d="M93 80L124 72 131 75 151 68 165 71 190 65 205 68 221 62 229 65 255 59 260 62 283 58 286 55
+      317 57 327 53 345 57 374 51 386 55 405 51 427 54 439 49 489 49 502 80 498 99 502 122 498 141 501 158
+      497 164 504 188 501 199 503 240 497 265 504 293 500 311 508 363 460 365 439 370 424 368 404 374 383 372
+      361 379 320 375 305 378 279 373 254 375 221 371 204 374 171 368 166 371 140 368 135 372 101 368
+      99 338 103 312 97 302 98 276 92 258 96 249 94 222 99 216 92 193 97 173 94 159 98 134 91 132 96 121Z"/>
+    <g id="ripple" fill="none" stroke="#557973">
+      <ellipse rx="14" ry="4.4" stroke-width="1.7"/>
+      <path d="M-22 0Q-19 -9 7 -7M-9 8Q18 11 23 1M-32 4l-12 1m67 -10h11" stroke-width="1.1"/>
+    </g>
+  </defs>
+  <g transform="rotate(-7 295 220)">
+    <use href="#slip" x="-7" y="9" fill="url(#hatch)" opacity=".65"/>
+    <use href="#slip" stroke="#937f59" stroke-width="1.45" fill="url(#paper)"/>
+    <g stroke="#73978c" fill="none" opacity=".85">
+      <path d="M95 108H499M95 112H499M98 181H500M96 251H499M101 321H500M100 326H501M211 68V372M216 68V371M411 55V369"/>
+      <path d="M116 140h63m-52 6h16m11 0h21M117 209h41m11 0h24m-69 6h40M132 281h69M116 340h49M425 340h63" stroke-dasharray="2 3"/>
+    </g>
+    <g fill="#695d47" text-anchor="middle" font-family="Georgia,serif">
+      <text x="155" y="100" font-size="21" letter-spacing="4">GAS</text>
+      <text x="308" y="93" font-size="14" letter-spacing="2.5">AMOUNT DUE</text>
+    </g>
+    <path d="M109 246L494 232" stroke="#baaa89" stroke-width="1.5"/>
+    <path d="M113 248L490 234" stroke="#fff9df" stroke-width="2.7"/>
+    <path fill="#38504e" fill-rule="evenodd" d="M285 218
+      C197 157 272 114 322 119 C405 126 387 182 315 209
+      C419 270 332 328 276 313 C200 294 233 241 285 218Z
+      M303 202 C357 179 381 133 325 127 C268 121 249 167 303 202Z
+      M295 224 C220 267 253 306 289 306 C354 306 365 265 295 224Z"/>
+    <path fill="none" stroke="#445b53" d="M249 292Q213 252 279 219 M320 208Q389 181 374 143M291 122q20 -8 43 -2"/>
+    <g fill="none" stroke="#aa6649" stroke-width="1.5" opacity=".85" transform="rotate(-13 165 288)">
+      <ellipse cx="169" cy="289" rx="51" ry="29" stroke-dasharray="98 4 29 2"/>
+      <ellipse cx="169" cy="289" rx="47" ry="25" stroke-width=".95"/>
+      <text x="169" y="296" font-family="Georgia,serif" font-size="19" letter-spacing="3" text-anchor="middle" fill="#a45839" stroke="none">PAID</text>
+    </g>
+    <path d="M107 351l23 9 9 -4 25 4m8 -4l13 4M455 358l42 -4 -7 -18" fill="none" stroke="#bda886"/>
+  </g>
+  <g transform="translate(340 117) rotate(20)">
+    <g transform="rotate(-20)">
+      <use href="#ripple" x="-73" y="88"/><use href="#ripple" x="127" y="80"/>
+      <use href="#ripple" x="139" y="-32"/><use href="#ripple" x="-81" y="-49"/>
+    </g>
+    <g fill="none" stroke="#382d23" stroke-width="2.9">
+      <path d="M-25 -7L-55 -34 -32 -52M-25 5L-50 34 -28 53M-12 -8L-33 -80 -93 -18
+        M-11 8L-8 73 -39 108M15 -4L66 -61 120 -78M15 5L82 10 147 32"/>
+      <path d="M-26 -6L-53 -33 -28 -48M-27 4L-48 36 -22 48" stroke="#ae784b" stroke-width="1.4"/>
+      <path d="M-37 -2Q-59 -17 -85 -9L-111 -17M-37 3Q-67 5 -79 26L-98 31" stroke-width="1.6"/>
+      <path d="M-14 -9L-32 -79M-14 9L-10 73M18 -5L65 -60M16 7L83 12" stroke="#c88843" stroke-width="2"/>
+      <path d="M-21 -8Q20 -13 68 0Q27 13 -21 8Z" fill="#754623" stroke-width="2"/>
+      <path d="M-13 -7L53 1 -12 7Z" fill="#dca65c" stroke-width="1.5"/>
+      <path d="M-9 -4L23 1 -7 4M29 -5l17 2M26 6l21 -3" stroke-width="1.3"/>
+      <path d="M-31 -9Q-23 -14 -12 -8L-12 8Q-25 13 -31 9Z" fill="#a15e2e" stroke-width="2"/>
+      <path d="M-28 -7l12 1m-10 11h10" stroke="#efc478" stroke-width="1.4"/>
+      <ellipse cx="-36" rx="8.5" ry="8" fill="#483726" stroke-width="1.8"/>
+      <g fill="#221f1d"><circle cx="-39" cy="-6" r="3.8"/><circle cx="-39" cy="6" r="3.8"/></g>
+      <path d="M-41 -7h1M-41 5h1" stroke="#fff6ce" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

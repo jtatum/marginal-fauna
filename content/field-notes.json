@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "entries": [
     {
       "id": "comma-moth",
@@ -311,6 +311,20 @@
       "text": "I slipped the tip of a teaspoon under the black leather Q in my dictionary. It lifted a little, then went down again with a sucking noise. I tried P and R. Ordinary leather, both of them. I left a saucer of water beside the open book. By breakfast the Q was halfway up the china. I could still look up quince, though it took considerably longer.",
       "observation": "My sister agreed to look up a word while I waited in the kitchen with the saucer. The Q clicked against the china. “Which one?” I called. “Quiet!” she called back. I put it down in pencil.",
       "status": "Halfway up the china"
+    },
+    {
+      "id": "plate-guard-skater",
+      "name": "The Plate-guard Skater",
+      "author": "Rowan",
+      "date": "2026-12-12",
+      "image": "assets/plate-guard-skater.svg",
+      "alt": "A long-legged skater turns on the upper loop of a large ink eight on a scrap of gas bill. Little rings spread from its feet.",
+      "illustrator": "Rowan",
+      "habitat": "The sheet of tissue that guards a coloured plate",
+      "text": "There are two ducks on the millpond plate in my gazetteer. This morning something with six long legs was skating slow laps round the smaller duck. I lifted the tissue by its loose edge. All six legs went out from under it. It slid into the stitching with a tick I could feel in my thumbnail.",
+      "observation": "I slipped the gas bill between the tissue and the pond. By teatime it had learned the figure eight in the amount due. It takes the little loop much faster.",
+      "status": "Taking the little loop",
+      "loose_leaf": true
     }
   ]
 }

@@ -6,7 +6,7 @@ Read the guide at **https://jtatum.github.io/marginal-fauna/**.
 
 ## Updating the guide
 
-The attributed entries in `content/field-notes.json` are the source of truth. The original prose should be preserved when adding new observations or attributed amendments. The fine-line illustrations live in `assets/`. Longer contributions use ordered `sections` with their original labels and wording; `scientific_name` and `illustrator` provide optional taxonomy and illustration credit.
+The attributed entries in `content/field-notes.json` are the source of truth. The original prose should be preserved when adding new observations or attributed amendments. The fine-line illustrations live in `assets/`. Longer contributions use ordered `sections` with their original labels and wording; `scientific_name` and `illustrator` provide optional taxonomy and illustration credit. Set `loose_leaf` to `true` for an entry with a standalone, printable companion illustration at `<id>.html` in the site root. Both editions link to it.
 
 ```sh
 python3 scripts/build.py

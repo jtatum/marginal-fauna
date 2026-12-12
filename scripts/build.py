@@ -44,6 +44,11 @@ def build():
             if e.get("observation"):
                 body += f'<p class="observation">{esc(e["observation"])}</p>'
                 plain_body.append(f"Field observation: {e['observation']}")
+        if e.get("loose_leaf"):
+            leaf = f"{e['id']}.html"
+            assert (ROOT / leaf).is_file(), "Missing loose leaf"
+            body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and fold</p>'
+            plain_body.append(f"Loose leaf to print and fold: {BASE}{leaf}")
         field_notes = []
         for note in e.get("field_notes", []):
             note_date = dt.date.fromisoformat(note["date"]).strftime("%d %B %Y").lstrip("0")

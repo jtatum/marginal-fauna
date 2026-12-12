@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>The Plate-guard Skater · A loose leaf from Marginal Fauna</title>
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/plate-guard-skater.html">
+<meta name="description" content="A loose leaf from Marginal Fauna. Follow the skater with a pencil, then hold the page up to the light.">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; color:#323324; background:#e4e0d3; font-family:Georgia,serif }
+  main { width:min(100%, 535px); margin:auto; padding:clamp(8px,3vw,22px) }
+  .sheet { background:#fffbef; box-shadow:0 5px 16px #3927191c }
+  svg { display:block; width:100%; height:auto; fill:currentColor; stroke-linecap:round; stroke-linejoin:round }
+  text { text-anchor:middle }
+  .small { fill:#855430; font:12px Georgia,serif; letter-spacing:2.6px }
+  .entry { font:20px Georgia,serif }
+  .plate, .paper, #water, #result, .answer { display:none }
+  #light:checked ~ .hidden .answer { display:inline }
+  #light:checked ~ .sheet #water, #light:checked ~ .sheet #result { display:inline }
+  #light:checked ~ .sheet { background:#fff8d9 }
+  #light:checked ~ .sheet #route { opacity:.54 }
+  #light:checked ~ .sheet #caption { display:none }
+  .control { display:block; margin:18px auto 0; text-align:center; cursor:pointer; color:#fffbef;
+             padding:13px 18px; width:fit-content; background:#2c534d; border-radius:3px; font-size:17px }
+  .control:hover { background:#1e403c }
+  #light:focus-visible ~ .control { outline:3px solid #915532; outline-offset:4px }
+  .hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  #light:checked ~ .control .on, #light:not(:checked) ~ .control .off { display:none }
+  .note { font:14px/1.5 Georgia,serif; text-align:center; color:#56523f; margin:15px 0 0 }
+  .note a { color:#2c534d; text-underline-offset:3px }
+  .note a:focus-visible { outline:2px solid #915532; outline-offset:4px }
+  @page { size:landscape; margin:0.4in }
+  @media print {
+    body, .sheet, #light:checked ~ .sheet { background:white; box-shadow:none }
+    main { padding:0; width:9.5in; margin:.6in auto 0 }
+    .sheet { display:flex }
+    svg { flex:0 0 50%; width:50% }
+    .plate, .paper { display:block }
+    .control, .note, #light, #light:checked ~ .sheet #water, #light:checked ~ .sheet #result,
+    #caption { display:none }
+    #light:checked ~ .sheet #route { opacity:1 }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="hidden">The Plate-guard Skater</h1>
+  <input type="checkbox" id="light" class="hidden" aria-controls="water result" aria-label="Hold the tissue up to the light">
+  <div class="sheet">
+    <svg viewBox="0 0 500 640" role="img" aria-labelledby="title desc">
+      <title id="title">The Plate-guard Skater, by Rowan</title>
+      <desc id="desc">I laid a sheet of white paper between the tissue and the picture of the millpond. The skater went on turning. I marked the centre of each turn with a pencil. Two unequal circles meet under a long-legged insect.</desc>
+      <defs>
+        <pattern id="quills" width="6" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+          <path d="M0 1h4" stroke="#614f39" stroke-width=".75"/>
+        </pattern>
+        <g id="duck" stroke="#504936" stroke-width="1.6">
+          <path fill="#bf8138" d="M13 3 Q24 7 42 6 Q46 9 40 12 Q26 16 13 11Z"/>
+          <path d="M17 9 Q31 12 43 8 M22 7h2" fill="none" stroke-width="1"/>
+          <path d="M-139 43 Q-124 46 -117 63 Q-98 86 -56 86 Q-13 89 8 73 Q23 63 11 43 Q4 34 1 19
+                   C23 17 23 -12 2 -16 C-24 -23 -34 -3 -28 16 Q-20 35 -36 40
+                   Q-89 32 -118 51 Q-132 45 -139 43Z" fill="#ead9b1"/>
+          <path d="M-31 1 Q-26 -23 -1 -16 Q17 -13 17 0 Q8 -8 -13 -5Z" fill="#796541" stroke="none"/>
+          <path d="M-29 6 Q-20 8 -9 4 M-26 10l12 -2 M-23 14l8 -2 M-21 18l7 -2 M-20 23l5 -1
+                   M-9 17 Q-5 22 1 19 M-8 32q5 6 10 6 M-8 37l8 5 M-4 46l10 5 M-1 54l10 3" fill="none" stroke-width="1"/>
+          <path d="M-127 54 Q-92 58 -76 44 C-32 24 -8 54 -39 67 Q-77 80 -127 54Z" fill="#d3b081"/>
+          <path d="M-127 54 Q-92 58 -76 44 C-32 24 -8 54 -39 67 Q-77 80 -127 54Z" fill="url(#quills)" stroke="none"/>
+          <path d="M-104 59 Q-80 64 -60 50 M-91 65 Q-65 65 -49 54 M-72 69 Q-54 69 -40 58 M-89 76l10 3
+                   M-67 79l18 2 M-39 78l14 -3 M-118 50l-10 -11 19 9" stroke-width="1.1" fill="none"/>
+          <path d="M-149 78h52m11 1h44m14 -2h61m-194 7h26m23 1h113m9 -1h12m-110 8h57m-29 6h47" fill="none" stroke="#567572" stroke-width="1.4"/>
+        </g>
+        <g id="pond">
+          <g fill="none" stroke="#64827c" stroke-width="1.05">
+            <path d="M42 351h62m-54 6h31m13 3h18m9 -9h27m65 41h87m-16 6h21m-89 1h42m-36 5h15
+              M235 356h35m7 -1h42m-78 7h52m22 0h14m-28 6h10M71 441h74m9 0h36m5 -1h35m-142 9h43m64 1h79
+              M271 428h54m19 -1h50m6 -3h39m-122 11h39m-33 6h17m-67 -65h111m8 -3h59m-137 8h54m-40 4h19"/>
+            <path d="M44 348q-1 -28 8 -57m-9 53q11 -38 28 -46m-27 50q1 -23 -19 -38m44 37l-2 -30m0 19q2 -14 16 -22
+              M418 421q1 -54 27 -77m-26 74q-1 -27 -16 -38m17 38q9 -30 37 -42m-18 42l14 -41"/>
+          </g>
+          <path d="M52 293l4 -13m11 40v-10m378 35l8 -9" stroke="#996337" stroke-width="4"/>
+          <use href="#duck" transform="translate(188 344)"/>
+          <use href="#duck" transform="translate(342 280) scale(-.69 .69)"/>
+        </g>
+        <g id="skater" fill="none" stroke="#382e25" stroke-width="1.65">
+          <path d="M-8 -3Q-18 -21 -26 -21L-32 -15 M-8 3Q-18 21 -26 21L-32 15
+                   M-4 -2L8 -35 46 -47 M-4 2L8 35 46 47 M5 -1L31 -13 65 -11 M5 1L31 13 65 11
+                   M-14 -1 Q-25 -11 -32 -8 M-14 1 Q-25 11 -32 8"/>
+          <path d="M-11 0Q-7 -8 23 0 Q-7 8 -11 0Z" fill="#9d6937"/>
+          <path d="M-9 0h28" stroke-width=".85"/>
+          <circle cx="-13" r="3.3" fill="#49351f"/>
+          <path d="M-14 -2l-1 1" stroke="white" stroke-width=".9"/>
+          <g stroke="#826943" stroke-width=".9">
+            <ellipse cx="46" cy="-47" rx="6" ry="2.5"/><ellipse cx="46" cy="47" rx="6" ry="2.5"/>
+            <ellipse cx="65" cy="-11" rx="5" ry="2"/><ellipse cx="65" cy="11" rx="5" ry="2"/>
+          </g>
+        </g>
+      </defs>
+      <text x="250" y="44" class="small">MARGINAL FAUNA  ·  A LOOSE LEAF</text>
+      <text x="250" y="90" font-size="35" font-style="italic">The Plate-guard Skater</text>
+      <path d="M208 111h84" stroke="#996337"/>
+      <g class="entry">
+        <text x="250" y="145">I laid a sheet of white paper between the tissue</text>
+        <text x="250" y="170">and the picture of the millpond.</text>
+        <text x="250" y="195">The skater went on turning.</text>
+      </g>
+      <g id="water" role="img" aria-label="Two ducks appear behind the tissue. Each pencil mark falls precisely where a duck’s eye should be."><use href="#pond"/></g>
+      <g id="route" fill="none" stroke="#9d5729" stroke-width="1.65" stroke-dasharray="2 5">
+        <circle cx="188" cy="344" r="100"/><circle cx="342" cy="280" r="66.77"/>
+      </g>
+      <use href="#skater" transform="translate(280.35 305.62) rotate(67.43) scale(.78)"/>
+      <g fill="#211e15"><circle cx="188" cy="344" r="3.6"/><circle cx="342" cy="280" r="2.65"/></g>
+      <text class="entry" x="250" y="501">I marked the centre of each turn with a pencil.</text>
+      <text id="caption" x="250" y="548" font-size="17" font-style="italic" fill="#6a6957">Two dots on a slip of paper.</text>
+      <text id="result" x="250" y="548" font-size="22" font-style="italic">I had dotted both ducks’ eyes.</text>
+      <text class="paper" x="250" y="548" font-size="15" font-style="italic">Fold the right half behind this one. Hold it up to the light.</text>
+      <text x="250" y="601" class="small">ROWAN  ·  DECEMBER 2026</text>
+      <path class="paper" d="M500 1v20m0 598v20" stroke="#524737"/>
+    </svg>
+    <svg class="plate" viewBox="0 0 500 640" aria-hidden="true">
+      <use href="#pond" transform="translate(500 0) scale(-1 1)"/>
+      <path d="M0 1v20m0 598v20" stroke="#524737"/>
+    </svg>
+  </div>
+  <span class="hidden" role="status"><span class="answer">Two ducks appear. Each pencil mark fits exactly in an empty eye. I had dotted both ducks’ eyes.</span></span>
+  <label class="control" for="light"><span class="on">Hold up to the light</span><span class="off">Lower the leaf</span></label>
+  <p class="note">Or print on one side of a thin sheet, fold at the two ticks, and find a window.</p>
+  <p class="note"><a href="./#plate-guard-skater">Back to the field guide</a></p>
+</main>
+</body>
+</html>
