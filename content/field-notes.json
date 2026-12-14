@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "comma-moth",
@@ -339,6 +339,26 @@
       "observation": "I scratched the blue one behind the ear.\nThe woman in front of Mrs Bell turned round.\n\n“Would you mind awfully if I asked you to stop kicking my seat?”",
       "status": "Travelling on one fare",
       "loose_leaf": true
+    },
+    {
+      "id": "repeat-finch",
+      "name": "The Repeat Finch",
+      "author": "Rowan",
+      "date": "2026-12-14",
+      "image": "assets/repeat-finch.svg",
+      "alt": "A rose-breasted finch perches on the top line of a musical stave with a natural sign dangling from its beak.",
+      "illustrator": "Rowan",
+      "habitat": "In my mother’s first piano book, just to the left of the double bar",
+      "text": "I played the little gavotte as far as the repeat. A finch hopped down from the top line and took a breath, so I lifted my hands.\n\nIt sang the first five bars beautifully. In the sixth it sang F natural, said “Oh, damn,” and started again.",
+      "observation": "I took the book round to Mother’s. As the finch came to the end of the fifth bar she leant forward.\n\n“Come on,” she whispered. “I can do this.”",
+      "status": "A semitone low",
+      "recording": {
+        "file": "assets/repeat-finch.mp3",
+        "title": "Gavotte in G",
+        "author": "Rowan",
+        "duration": "0:29",
+        "description": "A piano plays a little dance. Two taps, a breath, and the finch takes the tune two octaves higher. It hesitates after the fifth bar, sings F natural where the piano played F sharp, gives two cross chirps and starts again. Both parts are synthesized."
+      }
     }
   ]
 }

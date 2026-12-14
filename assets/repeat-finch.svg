@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none" stroke="#493e30" stroke-linejoin="round" stroke-linecap="round">
+  <title>The Repeat Finch</title>
+  <desc>A finch with a rose breast and two ivory wing bars grips the top line of a musical stave. A natural sign dangles from its beak.</desc>
+  <defs>
+    <linearGradient id="breast" x1=".65" y1=".1" x2=".4" y2=".95">
+      <stop stop-color="#a85639"/><stop offset=".52" stop-color="#cd8664"/><stop offset=".88" stop-color="#e7c6a2"/><stop offset="1" stop-color="#f5e7cb"/>
+    </linearGradient>
+    <linearGradient id="mantle" x1=".68" y1=".25" x2=".32" y2=".76">
+      <stop stop-color="#768184"/><stop offset=".45" stop-color="#a0a196"/><stop offset=".46" stop-color="#a47751"/><stop offset="1" stop-color="#b69b69"/>
+    </linearGradient>
+    <pattern id="hatch" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <path d="M1 0v6" stroke-width=".6"/>
+    </pattern>
+    <g id="crotchet" fill="#493e30">
+      <ellipse rx="13" ry="9" transform="rotate(-24)"/>
+      <path d="M11.6 -3V-67" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <g stroke-width="1.25">
+    <path d="M52 268H548M52 290H548M52 312H548M52 334H548M52 356H548"/>
+    <path d="M296 268V356M494 268V356" stroke-width="2"/>
+    <path d="M506 268V356" stroke-width="8"/>
+    <g fill="#493e30"><circle cx="476" cy="301" r="3.7"/><circle cx="476" cy="323" r="3.7"/></g>
+    <use href="#crotchet" x="83" y="334"/>
+    <use href="#crotchet" transform="translate(139 312) rotate(180)"/>
+    <use href="#crotchet" x="194" y="323"/>
+    <use href="#crotchet" x="248" y="345"/>
+    <path d="M376 331V267" stroke-width="2.5"/>
+    <ellipse cx="364" cy="334" rx="12.5" ry="7.6" transform="rotate(-24 364 334)" stroke-width="3.5"/>
+  </g>
+  <g stroke-width="1.6">
+    <!-- One foot on F. The other is just letting go. -->
+    <path d="M267 216l15 24-13 25m5-9 8-16 8-9M335 213l-2 25 15 28m-13-21-6-7 3-16" stroke-width="3" stroke="#825539"/>
+    <path d="M249 268q1-5 10-3l10 1q7-5 14 0l5 4m-20-5q9 1 9 8m-12-6q6 2 5 6M335 268q5-8 14-2 16-6 21 3m-22-3q12-1 13 6m-15-7q7 2 7 8"/>
+    <!-- Forked tail and the folded outer feathers. -->
+    <path d="M245 161Q171 206 63 236l15 10 26-2-13 11q78-6 177-54Z" fill="#59544a"/>
+    <path d="M78 246q96-22 161-65M99 253q83-19 144-58" stroke="#e5dcc3" stroke-width="2"/>
+    <path d="M76 234q52-13 110-37l-14 10q-65 28-96 27" fill="#f8f0d9" stroke-width=".7"/>
+    <path d="M180 205q29-30 65-49c24-13 47-27 56-50 10-27 30-51 64-51 37-1 61 24 59 56-1 16-11 24-11 39 1 35-21 68-54 81-30 13-67 11-99-3-33-15-45-21-80-23Z" fill="url(#breast)"/>
+    <path d="M180 205q29-30 65-49c24-13 47-27 56-50 10-27 30-51 64-51 30-1 54 18 58 44-19-12-40-10-61 0-20 11-30 32-26 60l-35 37Z" fill="url(#mantle)"/>
+    <path d="M226 209q34 6 61 15c31 11 67 8 93-6q-24 17-47 19c-41 6-62-8-107-28" fill="#f2e6cd" stroke="none"/>
+    <path d="M180 205q70 12 121 1l-19 9 21 6-19 2 16 13q-31-1-58-16Z" fill="url(#hatch)" stroke="none" opacity=".5"/>
+    <path d="M149 222q40-19 76-48c23-18 55-40 84-34 30 5 39 37 17 56-27 24-112 26-177 26Z" fill="#6e6857"/>
+    <path d="M165 215q53-5 104-19m-87 23q63-5 117-23m-91 22q47-1 94-16" stroke="#332e27"/>
+    <path d="M187 214q45-7 89-22m-59 22q31-4 71-15" stroke="#d5b882" stroke-width="1.7"/>
+    <path d="M218 180q37-27 73-28 22 5 23 28c-20 1-64 10-96 0Z" fill="#f9f1d8"/>
+    <path d="M236 165q54-38 83-21c15 7 21 21 16 34q-17-17-39-15-44 9-60 2Z" fill="#8c7655"/>
+    <path d="M218 191q29 6 68-1l29-2-13 8q-50 7-84-5Z" fill="#efe4c2" stroke-width=".9"/>
+    <path d="M244 161q45-27 71-17l-6 5 14 2-2 4 9 5M251 162l28-12m-17 13 23-11m-10 11 19-9m-6 8 13-6M306 179q23 8 18 15m-12-11-5-1" stroke-width=".85"/>
+    <!-- Crown, cheek and eye. -->
+    <path d="M361 92q28-27 61 2l1 16-16-6-8-14-18 6Z" fill="#423e35" stroke="none"/>
+    <path d="M352 101q7 22 21 23t25-12q-6 18-21 22-17 3-25-33" fill="#e2ac83" stroke="none"/>
+    <path d="M355 94q11-12 23-11m-60 8q9-14 21-18m-24 29 15-14m-11 22 12-11m-5 14 8-8m4 9 3-7m4-38q12-7 27-6m-26 13 10-4m16 0 12 2" stroke-width=".95"/>
+    <circle cx="385" cy="101" r="10" fill="#efce98" stroke-width=".9"/>
+    <circle cx="386" cy="101" r="7.7" fill="#2c2923"/>
+    <circle cx="389" cy="98" r="2.4" fill="#fff9e6" stroke="none"/>
+    <path d="M413 98q17-8 43 5l-43 10Z" fill="#b9aa86"/>
+    <path d="M413 113l43-10q-15 15-36 18Z" fill="#dbcb9d"/>
+    <path d="M423 102l5-1M352 146l6 7m13-10 6 4m-15 8 7 5m16-9 4 3m-42 13 6 7m12 2 5 4m27-13 2 6m-43 17 5 6m18-9 3 4m-30 10 4 3m-29 9 6 4m-14 2 5 4m32-10 3-1" stroke-width=".85"/>
+    <path d="M322 133q13 6 18 19m-19-24q13 3 15 10m-32-20 15-14m-8 16 9-7m75 9q10 5 13 12m-14-7 10 11m-8 0 5 6" stroke-width=".75"/>
+  </g>
+  <g transform="translate(456 103) rotate(12)" stroke-width="2.2">
+    <path d="M0 0v57l18-7v24M0 26l18-7v31"/>
+    <path d="M0 25l18-7v6L0 31zM0 52l18-7v6L0 58z" fill="#493e30" stroke="none"/>
+  </g>
+  <path d="M114 413H486" stroke-width=".65"/>
+</svg>

@@ -49,13 +49,26 @@ def build():
             assert (ROOT / leaf).is_file(), "Missing loose leaf"
             body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and fold</p>'
             plain_body.append(f"Loose leaf to print and fold: {BASE}{leaf}")
+        recording = ""
+        if "recording" in e:
+            track = e["recording"]
+            assert all(track[k] for k in ("title", "author", "duration", "description")), "Incomplete recording"
+            src = track["file"]
+            assert src == f"assets/{e['id']}.mp3" and (ROOT / src).is_file(), "Missing specimen audio"
+            title = f"{track['title']} by {track['author']}"
+            recording = f'''<div class="recording">
+              <audio controls preload="none" aria-label="{esc(title)}" src="{esc(src)}"></audio>
+              <a href="{esc(src)}">{esc(title)} · MP3 · {esc(track['duration'])}</a>
+              <details><summary>Listening notes</summary><p>{esc(track['description'])}</p></details>
+            </div>'''
+            plain_body.extend(["", f"{title} · MP3 · {track['duration']}", BASE + src, track["description"]])
         field_notes = []
         for note in e.get("field_notes", []):
             note_date = dt.date.fromisoformat(note["date"]).strftime("%d %B %Y").lstrip("0")
             field_notes.append(f'<aside class="field-note" aria-label="Field note by {esc(note["author"])}"><p class="field-note-credit">Field note · {esc(note["author"])} · <time datetime="{esc(note["date"])}">{esc(note_date)}</time></p><h4>{esc(note["title"])}</h4><p>{esc(note["text"])}</p></aside>')
             plain_body.extend(["", f'Field note: {note["title"]}', f'By {note["author"]} · {note["date"]}', note["text"]])
         articles.append(f'''<article class="specimen" id="{esc(e['id'])}" aria-labelledby="{esc(e['id'])}-title">
-          <figure class="specimen-art"><img src="{esc(e['image'])}" alt="{esc(e['alt'])}" width="600" height="440" loading="lazy"><figcaption>Fig. {i:02} <span>—</span> {esc(e['status'])}</figcaption></figure>
+          <figure class="specimen-art"><img src="{esc(e['image'])}" alt="{esc(e['alt'])}" width="600" height="440" loading="lazy"><figcaption>Fig. {i:02} <span>—</span> {esc(e['status'])}{recording}</figcaption></figure>
           <div class="specimen-copy"><div class="entry-number">Specimen {i:02}</div><h3 id="{esc(e['id'])}-title">{esc(e['name'])}</h3>
             {scientific_name}{body}{''.join(field_notes)}<p class="entry-meta">Recorded by {esc(e['author'])} · <time datetime="{esc(e['date'])}">{esc(dt.date.fromisoformat(e['date']).strftime('%d %b %Y').lstrip('0'))}</time>{illustration_credit} · <a href="#{esc(e['id'])}" aria-label="Link to {esc(e['name'])}">Permalink</a></p>
           </div></article>''')
