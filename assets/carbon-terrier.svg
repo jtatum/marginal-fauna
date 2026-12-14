@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Carbon Terrier</title>
+  <desc>A terrier with a folded ear and one raised paw stands on the blue duplicate of receipt 417.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="1" x2="1" y2=".2">
+      <stop stop-color="#adc5d6"/><stop offset=".46" stop-color="#d9e6eb"/>
+      <stop offset=".49" stop-color="#c1d5e2"/><stop offset=".51" stop-color="#e5eff2"/>
+      <stop offset="1" stop-color="#c6d9e6"/>
+    </linearGradient>
+    <pattern id="perforation" width="6" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r="1.8" fill="#f3efe5" stroke="#7e94aa" stroke-width=".6"/>
+    </pattern>
+    <pattern id="hatching" width="5" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 6L1 0" stroke="#61452e" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g transform="rotate(6 300 220)">
+    <path d="M64 98H541V375H64Z" fill="url(#hatching)" opacity=".7"/>
+    <path d="M58 90H537V365H59L62 345L57 333Z" fill="#ecddbd" stroke="#957558" stroke-width="1.5"/>
+    <path d="M86 110H513V346H86ZM86 338H513M86 132H513M95 141H503" fill="none" stroke="#b69872"/>
+    <path d="M57 94H535V363M58 362H535" fill="none" stroke="#ba9f79"/>
+  </g>
+  <g transform="rotate(-6 300 220)">
+    <path d="M45 69L548 69L547 343L505 379H45Z" fill="#35466c" opacity=".18"/>
+    <path d="M46 63L549 63L547 339L507 371H46L48 365L46 358L49 344L46 328L48 320L46 309Z"
+          fill="url(#blue)" stroke="#4f6686" stroke-width="1.6"/>
+    <path d="M507 371L506 339L547 339Z" fill="#edf3ef" stroke="#69859b" stroke-width="1.35"/>
+    <path d="M501 366L505 339L546 334" fill="none" stroke="#91adbb"/>
+    <rect x="66" y="64" width="6" height="306" fill="url(#perforation)"/>
+    <g fill="none" stroke="#728eaa">
+      <path d="M86 118H528M86 122H528M87 330H528M87 355H487M383 330V355M430 330V355M464 330V355"/>
+      <path d="M87 165H526M87 207H526M87 249H526M87 291H526" stroke-dasharray="1 4"/>
+    </g>
+    <g fill="#2f4c73" font-family="Georgia,serif">
+      <text x="90" y="102" font-size="20" font-style="italic">No. <tspan font-family="monospace" font-style="normal" letter-spacing="3">417</tspan></text>
+      <text x="302" y="102" text-anchor="middle" font-size="19" letter-spacing="4">DUPLICATE</text>
+      <text x="524" y="102" text-anchor="end" font-size="19" font-style="italic">Tuesday</text>
+      <text x="91" y="348" font-size="15" font-style="italic">Mrs Bell</text>
+      <text x="395" y="348" font-size="15" font-style="italic">£1<tspan x="439">10</tspan><tspan x="473">0</tspan></text>
+    </g>
+    <g transform="translate(151 113) scale(1.58)" color="#234875"><defs><pattern id="shag" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><path d="M1 0v4 M3 4v2" fill="none" stroke="currentColor" stroke-width="1.1"/></pattern></defs>
+      <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M71 89Q79 104 56 110L46 117L36 112L30 113Q24 115 25 109L28 105L39 105L53 96L55 83M133 89L131 103L141 108L139 119L136 123L126 123Q120 124 122 128L143 129L146 119L151 106L145 87" stroke-width="2" fill="url(#shag)"/>
+      <path d="M11 42L35 34L31 32L41 30L38 27L45 25L48 17L50 19L55 13L56 16Q66 10 72 20L79 33L77 31L83 43Q86 51 96 52L94 49L106 53L105 50Q134 45 149 51L146 47L155 50Q172 40 176 18Q184 24 180 37L183 35L175 48L178 47L165 60Q177 74 167 93L171 91L167 99L170 98L168 105L179 120L177 119L180 128L159 129Q153 128 158 123L165 121L151 108L152 102L142 86L138 90L139 86Q129 90 120 89L122 92L112 91L113 94L88 96L90 99L81 98L77 121L80 120L78 129L55 129Q50 125 57 122L65 120L65 96L61 99L59 92L55 95L54 87L52 88L54 75L50 78L52 67L49 70L51 55L39 56L32 61L32 57L24 65L25 60L18 64L19 59L14 62L14 54L10 53Z" fill="#edf4f6" stroke-width="2.4"/>
+      <path d="M82 50L101 56Q117 58 131 52L151 53L158 58L150 63L147 72L138 69L133 74L125 70Q105 66 109 81L102 78L98 84L90 80L84 85Q90 73 82 50ZM66 17L80 41L65 40L56 32Z" fill="url(#shag)"/>
+      <path d="M57 22Q68 10 76 16L86 25L68 37Q68 24 57 22Z" fill="currentColor"/>
+      <path d="M9 41L19 40L16 48Q11 50 8 46Z" fill="currentColor"/>
+      <circle cx="47" cy="33" r="3" fill="currentColor"/><circle cx="46" cy="32" r=".85" fill="#edf4f6" stroke="none"/>
+      <path d="M19 51Q34 50 41 45M42 28L50 25M51 59L82 45M53 63L83 49" stroke-width="2"/>
+      <path d="M24 43l-5 3M30 43l-8 4M30 46l-5 7M34 47l-4 6M43 48l-9 6M51 41l-6 9M55 37l-4 7M61 40l-4 5M66 44l-4 6M59 66l-3 9M61 76l-3 8M66 81l-1 8M71 89l-2 10M75 85l-2 8M77 74l-3 8M155 74l-2 12M162 71l-4 11M163 83l-3 8M158 88l1 10M156 103l8 10M173 110l-2 7M163 125l-2 3M168 125l-1 3M62 125l-2 3M67 124l-1 4M71 104l-1 10M89 91l6-2M117 84l-4 4M135 80l-6 4M171 51l-5 5" stroke-width="1.4"/>
+      <path d="M45 130h44M113 130h77M76 133h49M155 133h18M57 134h8" stroke-width=".8"/>
+      </g>
+    </g>
+  </g>
+</svg>

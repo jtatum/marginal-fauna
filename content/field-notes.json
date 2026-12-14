@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "entries": [
     {
       "id": "comma-moth",
@@ -324,6 +324,20 @@
       "text": "There are two ducks on the millpond plate in my gazetteer. This morning something with six long legs was skating slow laps round the smaller duck. I lifted the tissue by its loose edge. All six legs went out from under it. It slid into the stitching with a tick I could feel in my thumbnail.",
       "observation": "I slipped the gas bill between the tissue and the pond. By teatime it had learned the figure eight in the amount due. It takes the little loop much faster.",
       "status": "Taking the little loop",
+      "loose_leaf": true
+    },
+    {
+      "id": "carbon-terrier",
+      "name": "The Carbon Terrier",
+      "author": "Rowan",
+      "date": "2026-12-13",
+      "image": "assets/carbon-terrier.svg",
+      "alt": "A wire-haired terrier in carbon blue raises one forepaw on the duplicate of receipt 417.",
+      "illustrator": "Rowan",
+      "habitat": "The blue copy in a shopkeeper’s receipt book",
+      "text": "I sold Mrs Bell a wire-haired terrier for thirty shillings. She took the dog and the top copy. I kept the blue one.\nAt the corner she gave a low whistle and my receipt book went off the end of the counter.\nI caught them at the bus stop. We sat side by side on the bus, a dog on each lap.",
+      "observation": "I scratched the blue one behind the ear.\nThe woman in front of Mrs Bell turned round.\n\n“Would you mind awfully if I asked you to stop kicking my seat?”",
+      "status": "Travelling on one fare",
       "loose_leaf": true
     }
   ]

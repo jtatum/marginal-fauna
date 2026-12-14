@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Carbon Terrier · A loose leaf from Marginal Fauna</title>
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/carbon-terrier.html">
+<meta name="description" content="Mrs Bell took the dog and the top copy. Turn over her receipt, or print it, cut it out and fold it.">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; color:#302c25; background:#eee9dd; font:18px/1.5 Baskerville,Georgia,serif;
+         --blue:#264c81; --red:#93402e; --line:#8a95a1 }
+  main { width:min(100%,740px); margin:auto; padding:clamp(14px,4vw,30px) }
+  header, footer { text-align:center }
+  header p { color:var(--blue); font:12px/1.6 'Courier New',monospace; letter-spacing:.13em; text-transform:uppercase }
+  h1 { font:normal clamp(30px,7vw,46px)/1.1 Baskerville,Georgia,serif; margin:14px 0 26px; letter-spacing:-.025em }
+  .slip { position:relative; color:#273750; background:#fffcf1; border:1px solid #d5c8ad;
+          box-shadow:2px 5px 0 #b5ccdb, 4px 9px 0 #f9f4e5, 6px 12px 14px #4e44312b }
+  .front, .back { position:relative; padding:24px 32px 22px 46px; min-height:240px }
+  .front:before, .back:after { content:""; position:absolute; top:0; bottom:0; left:17px; border-left:3px dotted #b0a48e }
+  .back:after { left:auto; right:17px }
+  .line, .rule, .pair, .total { display:flex; align-items:baseline; gap:.35em; justify-content:space-between }
+  .line { border-bottom:3px double var(--blue); padding-bottom:5px }
+  .serial { color:var(--red); font:bold 16px 'Courier New',monospace; letter-spacing:.14em }
+  .serial small { font:italic 16px Baskerville,Georgia,serif; text-transform:none; letter-spacing:0 }
+  .line strong { font-weight:normal; text-transform:uppercase; letter-spacing:.2em }
+  .written, .date, .amount b { font:italic 22px/1.3 Baskerville,Georgia,serif; color:var(--blue) }
+  .date { font-size:20px }
+  .rule { margin-top:10px; font-size:17px }
+  .pair { flex:auto }
+  .rule .written { flex:auto; padding-left:6px; border-bottom:1px dotted var(--line) }
+  .total { align-items:center; margin:22px 0 0 3% }
+  .stamp { color:var(--red); letter-spacing:.13em; font:bold 17px 'Courier New',monospace;
+           border:4px double; padding:6px 10px; transform:rotate(-6deg) }
+  .amount { display:grid; grid-template-columns:repeat(3,52px); text-align:center;
+            border:solid var(--line); border-width:0 1px 1px 0; font:14px 'Courier New',monospace }
+  .amount span, .amount b { border-left:1px solid var(--line); padding:2px 0 }
+  .amount b { border-top:1px solid var(--line) }
+  .back { display:grid; place-items:center; color:#494641; padding:20px 50px 20px 32px }
+  .letter { max-width:26em; font:italic 20px/1.35 Baskerville,Georgia,serif; transform:rotate(-1deg) }
+  .letter p { margin:0 0 7px }
+  .sign { text-align:right; padding-right:6% }
+  .sign span { display:block; font:28px/1.1 'Snell Roundhand',Baskerville,serif; margin-top:2px }
+  .track { position:absolute; left:24px; bottom:12px; width:min(29%,145px); color:var(--blue) }
+  .copy { width:min(85%,360px); height:auto; display:block; margin:16px auto 0 }
+  #turn { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  .control { display:block; width:fit-content; margin:0 auto 24px; padding:10px 21px; font-size:17px;
+             color:white; background:var(--blue); border-radius:3px; cursor:pointer }
+  .control:hover { background:#1e365f }
+  #turn:focus-visible + .control, a:focus-visible { outline:3px solid var(--red); outline-offset:4px }
+  .legend { display:none }
+  footer { color:#534e42; font:16px/1.5 Georgia,serif; margin-top:32px }
+  a { color:var(--blue); text-underline-offset:3px }
+  @media screen {
+    #turn:checked ~ .slip .front, #turn:not(:checked) ~ .slip .back,
+    #turn:checked + label .turn, #turn:not(:checked) + label .return,
+    #turn:not(:checked) ~ .copy { display:none }
+    #turn:checked ~ .slip { box-shadow:1px 4px 10px #4e443124 }
+  }
+  @media screen and (max-width:590px) {
+    .front, .back { padding:20px 14px 20px 26px }
+    .front:before { left:9px }
+    .back { padding:20px 26px 20px 14px }
+    .back:after { right:9px }
+    .line strong { font-size:15px; letter-spacing:.08em }
+    .serial, .serial small { font-size:14px; letter-spacing:0 }
+    .date, .rule { font-size:16px }
+    .written, .amount b, .letter { font-size:18px }
+    .rule { flex-wrap:wrap; margin-top:7px }
+    .total { margin:26px 0 0; flex-wrap:wrap; gap:14px }
+    .stamp { padding:5px; font-size:12px; letter-spacing:.07em }
+    .amount { grid-template-columns:repeat(3,32px) }
+    .track { left:14px; bottom:23px }
+  }
+  @page { margin:14mm }
+  @media print {
+    body { background:white }
+    main { width:100%; max-width:510pt; padding:0 }
+    #turn, .control, footer { display:none }
+    .legend { display:block; font:italic 11pt/1.4 Baskerville,Georgia,serif; text-align:center }
+    .slip { border:1px dashed #585853; background:white; box-shadow:none }
+    .front, .back { height:180pt }
+    .front { border-bottom:1px dotted #504842 }
+    .back { transform:rotate(180deg) }
+    .copy { width:194pt; margin-top:14pt }
+    h1 { font-size:26pt; margin:7pt 0 16pt }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p>Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>The Carbon Terrier</h1>
+  </header>
+  <p class="legend">Cut round the dashed line. Fold the bottom half behind the top along the horizontal dots. Turn it over.</p>
+  <input id="turn" type="checkbox" aria-controls="receipt">
+  <label class="control" for="turn"><span class="turn">Turn over the receipt</span><span class="return">Turn it back</span></label>
+  <div id="receipt" class="slip" aria-live="polite">
+    <section class="front" aria-label="Mrs Bell’s receipt">
+      <div class="line"><span class="serial"><small>No.</small> 417</span><strong>Receipt</strong><span class="date">Tuesday</span></div>
+      <div class="rule"><span class="pair">Received of <span class="written">Mrs Bell</span></span> <span class="pair">the sum of <span class="written">thirty shillings</span></span></div>
+      <div class="rule">for <span class="written">one wire-haired terrier.</span></div>
+      <div class="total">
+        <div class="stamp">PAID IN FULL</div>
+        <div class="amount" aria-hidden="true"><span>£</span><span>s.</span><span>d.</span><b>1</b><b>10</b><b>0</b></div>
+      </div>
+    </section>
+    <section class="back" aria-label="In pencil on the reverse">
+      <div class="letter">
+        <p>Dear Sir,</p>
+        <p>I think we ought to come to some arrangement about the dog’s breakfast. He has had two every morning since Tuesday and has been most discreet.</p>
+        <div class="sign">Yours faithfully,<span>E. Bell</span></div>
+      </div>
+      <svg class="track" viewBox="0 0 116 55" aria-hidden="true">
+      <defs><g id="paw" fill="currentColor">
+      <path d="M-8 3 Q-2 -8 5 -2 C12 3 11 11 4 9 Q0 7 -5 9 Q-13 9 -8 3Z"/>
+      <ellipse cx="-10" cy="-5" rx="2.6" ry="4" transform="rotate(-25 -10 -5)"/>
+      <ellipse cx="-4" cy="-10" rx="2.8" ry="4.3" transform="rotate(-9 -4 -10)"/>
+      <ellipse cx="3" cy="-10" rx="2.6" ry="4.1"/>
+      <ellipse cx="10" cy="-6" rx="2.5" ry="3.8" transform="rotate(20 10 -6)"/>
+      </g></defs>
+      <use href="#paw" transform="translate(19 38) rotate(49)" opacity=".72"/>
+      <use href="#paw" transform="translate(58 16) rotate(66) scale(.93)" opacity=".48"/>
+      <use href="#paw" transform="translate(100 29) rotate(72) scale(.91)" opacity=".24"/>
+      </svg>
+    </section>
+  </div>
+  <img class="copy" src="assets/carbon-terrier.svg" width="600" height="440" alt="The blue dog waits on the duplicate, one paw in the air.">
+  <footer>
+    <p>Or print on one side of a sheet and fold your own receipt.</p>
+    <a href="./#carbon-terrier">Back to the field guide</a>
+  </footer>
+</main>
+</body>
+</html>
