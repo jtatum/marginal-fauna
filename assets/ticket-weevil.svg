@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none" stroke="#403529" stroke-linejoin="round" stroke-linecap="round">
+  <title>The Ticket Weevil</title>
+  <desc>A chestnut weevil straddles a green day return. At the tip of its snout is the little disc of card it has just cut out.</desc>
+  <defs>
+    <linearGradient id="card" x2=".4" y2="1">
+      <stop stop-color="#e1e4c2"/><stop offset="1" stop-color="#bbcfb4"/>
+    </linearGradient>
+    <linearGradient id="shell" x1=".2" y1="0" x2=".55" y2="1">
+      <stop stop-color="#f0c886"/><stop offset=".33" stop-color="#c58042"/>
+      <stop offset=".69" stop-color="#a3542f"/><stop offset="1" stop-color="#542f24"/>
+    </linearGradient>
+    <pattern id="engraving" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+      <path d="M1 0V6" stroke-width=".85"/>
+    </pattern>
+    <g id="star" fill="#37594a" stroke="none">
+      <path d="M0-9L2-2 8 0 2 2 0 9-2 2-8 0-2-2Z"/>
+    </g>
+  </defs>
+
+  <g transform="rotate(-5 300 228)">
+    <g stroke="#37594a">
+      <path fill="url(#card)" fill-rule="evenodd" stroke-width="1.7" d="M85 215H515L522 222V358L516 365H84L78 358V222Z
+        M404 280a11 11 0 1 0 22 0a11 11 0 1 0-22 0Z"/>
+      <path d="M79 359L85 368H517L524 359V224L522 222V358L516 365H84Z" fill="#a7b99a" stroke-width="1.2"/>
+      <path d="M90 239q11 0 11-12H499q0 12 11 12V341q-11 0-11 12H101q0-12-11-12Z" stroke-width="2.5"/>
+      <path d="M95 243q10-1 10-11H495q0 10 10 11V337q-10 1-10 11H105q0-10-10-11Z"/>
+      <path d="M150 232V348M452 232V348" stroke-dasharray="3 5" stroke-width="1.3"/>
+      <path d="M181 266H380M181 314H380" stroke-width="1.5"/>
+      <path d="M189 261H372M189 319H372" stroke-width=".7"/>
+      <use href="#star" x="168" y="290"/><use href="#star" x="391" y="290"/>
+      <g stroke="none" fill="#304f42" text-anchor="middle">
+        <text x="280" y="300" font-family="Georgia,serif" font-weight="bold" font-size="26" letter-spacing="1">DAY RETURN</text>
+        <g font-family="monospace" font-size="22" letter-spacing="4">
+          <text transform="translate(130 288) rotate(-90)">0023</text>
+          <text transform="translate(471 292) rotate(90)">0023</text>
+        </g>
+        <text x="282" y="339" font-family="Georgia,serif" font-size="14" letter-spacing="5">M. F. R.</text>
+      </g>
+      <path d="M409 287q7 5 14-2" opacity=".7"/>
+    </g>
+
+    <!-- Legs on the far side of the card -->
+    <g stroke-width="5" stroke="#493a29">
+      <path d="M208 160L160 148 136 200 123 213 111 215M263 154L248 195 251 214 240 217M321 161L364 173 356 209 369 215"/>
+    </g>
+    <path d="M111 214l-7-4m7 5-9 2m138 0-5-3m5 3-6 4m135-6 6-4m-6 4 7 2" stroke-width="2.1"/>
+
+    <!-- Wing cases and thorax -->
+    <path d="M144 123Q151 180 228 177L299 157 271 116Z" fill="#664331" stroke-width="2"/>
+    <path d="M144 123C151 186 250 171 277 133L277 86C245 40 153 61 144 123Z" fill="url(#shell)" stroke-width="2.5"/>
+    <path d="M144 123Q211 64 272 83M145 127Q203 74 275 92M148 134Q216 87 277 105M153 141Q210 109 274 117M161 149Q205 138 275 128" stroke-width="1.7"/>
+    <path d="M154 119Q207 71 261 78M154 123Q205 81 271 88M154 132Q219 90 272 101M162 134Q212 110 272 113M171 142Q210 133 270 125" stroke-dasharray=".4 5" stroke-width="2.1" opacity=".83"/>
+    <path d="M162 104Q193 67 239 68M180 96Q210 77 236 77" stroke="#ffdfa1" stroke-width="2" opacity=".82"/>
+    <path d="M146 127Q177 161 267 125L272 139Q181 196 146 127" fill="url(#engraving)" stroke="none"/>
+    <path d="M254 79Q305 67 333 116L321 156Q285 177 252 148Q280 113 254 79Z" fill="url(#shell)" stroke-width="2.4"/>
+    <path d="M258 146Q289 111 261 82M264 150Q310 159 321 134L323 153Q295 176 264 150Z" fill="url(#engraving)" stroke-width="1.15"/>
+    <path d="M274 86Q301 87 317 108M277 95Q288 94 301 102" stroke="#ffe2a3" stroke-width="2" stroke-dasharray="2 4"/>
+    <path d="M283 112l4-2m6 11 4-2m-9 14 5-2m6-21 3-1m-24 13 4-2m23 10 4-2" stroke-width="2"/>
+
+    <!-- Rostrum and antennae -->
+    <g stroke-width="2.3">
+      <path d="M368 161L406 118 398 79"/>
+      <ellipse cx="396" cy="73" rx="4" ry="8" fill="#56402c" transform="rotate(-19 396 73)"/>
+      <path d="M321 116Q355 108 365 146Q402 176 418 242L412 246Q390 188 352 171Q312 171 311 145Q311 126 321 116Z" fill="url(#shell)"/>
+      <path d="M353 168Q390 184 413 244M322 151Q331 169 353 165"/>
+      <path d="M345 125Q359 135 361 148L379 166" stroke="#f6ca7e" stroke-width="1.6"/>
+      <circle cx="334" cy="138" r="12" fill="#31281f" stroke="#e1af65"/>
+      <circle cx="338" cy="134" r="3.5" fill="#fff5d8" stroke="none"/>
+      <path d="M379 173L442 145 471 109M442 146l3-5M451 135l4-5M461 121l5-6"/>
+      <ellipse cx="476" cy="103" rx="4.5" ry="9" fill="#594331" transform="rotate(39 476 103)"/>
+    </g>
+    <circle cx="414" cy="254" r="11" fill="#cddab8" stroke="#37594a" stroke-width="1.4"/>
+    <path d="M406 262q8 7 17-1" stroke="#37594a"/>
+    <path d="M412 242q-6 3-4 9l7-6 6 5-3-10" fill="#382b22" stroke-width="1.7"/>
+
+    <!-- Near legs, with hooked feet -->
+    <g stroke-width="2" fill="#92502d">
+      <path d="M225 158Q204 168 184 195L175 235 181 244 195 247 191 252 176 248 165 238 176 188Q196 142 225 158Z"/>
+      <path d="M277 159Q253 145 220 175L238 226 249 237 265 238 261 232 249 231 244 224 232 180Q269 177 277 159Z"/>
+      <path d="M306 157Q326 177 333 205L318 245 329 251 344 251 341 245 328 243 344 204Q344 163 306 157Z"/>
+    </g>
+    <path d="M192 248l7-5m-7 8 8 3m63-20 9-5m-9 7 10 3m70 9 8-5m-8 7 9 3" stroke-width="2.4"/>
+    <path d="M181 189l-6-1m5 6-7 1m5 6-7 2m58-21 5-3m-2 10 4-3m-1 10 4-3m98 14 7 2m-10 5 7 3m-10 4 7 3M174 241l-3 6m11-3-3 6m70-20-4 6m11-5-3 7m74 4-4 7m12-4-2 6" stroke-width="1.4"/>
+    <path d="M190 174Q201 163 213 161M229 173Q244 164 261 162M324 173Q336 183 338 198" stroke="#edb275" stroke-width="2"/>
+  </g>
+</svg>

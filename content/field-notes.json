@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "entries": [
     {
       "id": "comma-moth",
@@ -359,6 +359,19 @@
         "duration": "0:29",
         "description": "A piano plays a little dance. Two taps, a breath, and the finch takes the tune two octaves higher. It hesitates after the fifth bar, sings F natural where the piano played F sharp, gives two cross chirps and starts again. Both parts are synthesized."
       }
+    },
+    {
+      "id": "ticket-weevil",
+      "name": "The Ticket Weevil",
+      "author": "Rowan",
+      "date": "2026-12-15",
+      "image": "assets/ticket-weevil.svg",
+      "alt": "A chestnut weevil straddles a green day return. At the tip of its snout is the little disc of card it has just cut out.",
+      "illustrator": "Rowan",
+      "habitat": "In a railway timetable, wherever an old ticket marks the page",
+      "text": "The collector punched my ticket and handed it back. He had got as far as the door when there was a second, much smaller click.\n\n“Oh, I beg your pardon,” he said.\n\nHe came back, took off his cap and drew from the band a ticket the size of a caraway seed. He held it very still while the weevil climbed out of the hole in mine and punched his.",
+      "observation": "He let me read it through my glass.\n\nGUARD’S VAN TO ENGINE\nDAY RETURN",
+      "status": "On duty"
     }
   ]
 }
