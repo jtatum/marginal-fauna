@@ -411,7 +411,15 @@
       "habitat": "Between two identical views of the pier",
       "text": "The man at the kiosk slipped the rubber band off a packet of WEST PIER, LOW WATER and told me to pick a nice one.\n\nThey all looked alike until I ran my thumb along the bottom edge.\n\nA gull flew down from the last lamp on the pier, took a chip from a gentleman in a deckchair and flew out to sea.",
       "observation": "I went back through them slowly and bought the one where they both had hold of the chip.",
-      "status": "Joint possession"
+      "status": "Joint possession",
+      "postcard": {
+        "message": "Dear Nell,\n\nBefore I left the kiosk I asked the man to show me the rest of the packet again, without this one.\n\nHe ran his thumb along the edge.\n\n“Funny,” he said. “Now it looks as if the gentleman gave it to him.”",
+        "address": [
+          "Nell",
+          "The Reading Room",
+          "East Pier"
+        ]
+      }
     }
   ]
 }

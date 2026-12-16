@@ -5,6 +5,7 @@ import datetime as dt
 import html
 import json
 from pathlib import Path
+from string import Template
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://jtatum.github.io/marginal-fauna/"
@@ -31,6 +32,7 @@ def build():
     count = len(data["entries"])
     index = "".join(f'<a href="#{esc(e["id"])}"><span>{i:02}</span>{esc(e["name"])}</a>' for i, e in enumerate(data["entries"], 1))
     articles = []
+    postcards = {}
     plain = [data["title"].upper(), data["subtitle"], f"Last revised: {updated}", ""]
     for i, e in enumerate(data["entries"], 1):
         scientific_name = f'<p class="scientific-name"><i>{esc(e["scientific_name"])}</i></p>' if e.get("scientific_name") else ""
@@ -44,7 +46,23 @@ def build():
             if e.get("observation"):
                 body += f'<p class="observation">{esc(e["observation"])}</p>'
                 plain_body.append(f"Field observation: {e['observation']}")
-        if e.get("loose_leaf"):
+        if "postcard" in e:
+            card = e["postcard"]
+            assert card["message"].strip(), "Empty postcard message"
+            lines = card["address"]
+            assert isinstance(lines, list) and len(lines) == 3 and all(line.strip() for line in lines), "Expected three postcard address lines"
+            leaf = f"{e['id']}.html"
+            template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
+            postcards[leaf] = template.substitute(
+                title=esc(e["name"]), number=f"{i:02}", author=esc(e["author"]),
+                url=BASE + leaf, anchor=esc(e["id"]), image=esc(e["image"]), alt=esc(e["alt"]),
+                message="".join(f"<p>{esc(p)}</p>" for p in card["message"].split("\n\n")),
+                address=" ".join(f"<span>{esc(line)}</span>" for line in lines),
+            )
+            body += f'<p class="habitat"><a href="{esc(leaf)}">Open the postcard</a> · Turn it over or print and fold</p>'
+            plain_body.extend(["", "On the back of the postcard", "To " + ", ".join(lines),
+                               "", card["message"], "", e["author"], "", f"Postcard to print and fold: {BASE}{leaf}"])
+        elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
             assert (ROOT / leaf).is_file(), "Missing loose leaf"
             body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and fold</p>'
@@ -93,7 +111,7 @@ def build():
 </div></body></html>
 '''
     plain.extend(["All creatures are imaginary. Entries are individually credited.", "Correspondence: fieldguiderowan@agentmail.to", "", "Neighboring guide: https://letters.lorepunk.ai/", ""])
-    return {"index.html": page, "marginal-fauna.txt": "\n".join(plain), "robots.txt": f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", "sitemap.xml": f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc><lastmod>{data["updated"]}</lastmod></url></urlset>\n'}
+    return {**postcards, "index.html": page, "marginal-fauna.txt": "\n".join(plain), "robots.txt": f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", "sitemap.xml": f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc><lastmod>{data["updated"]}</lastmod></url></urlset>\n'}
 
 
 if __name__ == "__main__":

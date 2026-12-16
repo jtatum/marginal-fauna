@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Postcard Gull · A postcard from Marginal Fauna</title>
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/postcard-gull.html">
+<meta name="description" content="A picture postcard from the West Pier. Turn it over to read the other side of the story, or print and fold it.">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; color:#383529; background:#f3efe5; font:18px/1.45 Baskerville,Georgia,serif}
+  main {max-width:764px; margin:auto; padding:clamp(16px,4vw,32px); text-align:center}
+  p {margin:0}
+  .kicker {font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.17em; text-transform:uppercase; color:#8b422b}
+  h1 {font:normal clamp(32px,5vw,50px)/1.12 Baskerville,Georgia,serif; letter-spacing:-.025em; margin:9px 0}
+  input {position:absolute; width:1px; height:1px; clip-path:inset(50%)}
+  .turn {display:inline-flex; align-items:center; gap:.55em; cursor:pointer; margin:18px 0 24px;
+         color:#743c27; border:1px solid #ab8164; border-radius:3px; padding:9px 17px; min-height:46px}
+  .turn svg {width:24px}
+  .turn:hover {background:#eadfcb}
+  input:focus-visible + .turn, a:focus-visible {outline:2px solid #87442c; outline-offset:4px}
+  .sheet {margin:auto; background:#fff7de; box-shadow:1px 3px 10px #6e53362e; outline:1px solid #947b59}
+  .front, .back {aspect-ratio:532/346}
+  /* Level the illustrated card and crop the paper outside its 532 by 346 border. */
+  .front {position:relative; overflow:hidden}
+  .front img {position:absolute; width:112.782%; height:auto; left:-6.391%; top:-13.006%; transform:rotate(3deg)}
+  .back {position:relative; padding:4.5%; text-align:left; color:#264760;
+         display:grid; grid-template-columns:56% 44%; font:italic clamp(16px,2.94vw,22px)/1.31 Georgia,serif}
+  .back h2 {font:normal 1em Georgia,serif; letter-spacing:.22em; margin:0 0 1em; color:#70563b; text-align:center}
+  .writing {align-self:center; padding-right:7%}
+  .writing p + p {margin-top:.68em}
+  .signature {font-size:1.15em}
+  .post {display:flex; flex-direction:column; justify-content:space-between; border-left:1px solid #a48e68; padding-left:9%}
+  .post svg {display:block; width:94%; align-self:flex-end}
+  .address {margin:1em 0; font-size:1.1em}
+  .address span {display:block; padding:.42em .15em .08em; border-bottom:1px dotted #967956}
+  aside {margin:28px auto 14px; font-size:16px; max-width:56ch}
+  footer {font-size:15px; color:#625843}
+  footer a {color:#7b3825; text-underline-offset:4px}
+  @media screen {
+    #turn:not(:checked) ~ .sheet .back, #turn:checked ~ .sheet .front,
+    #turn:not(:checked) + .turn .picture, #turn:checked + .turn .message {display:none}
+    #turn:checked + .turn svg {transform:scaleX(-1)}
+    .front {display:block; cursor:pointer}
+  }
+  @media screen and (max-width:565px) {
+    .back {display:block; aspect-ratio:auto; padding:7%; font-size:17px}
+    .writing {padding:0}
+    .post {border:none; padding:0; display:block}
+    .post svg {position:absolute; top:3%; right:3%; width:39%; max-width:150px}
+    .back h2 {text-align:left; font-size:14px; margin:0 0 1.5em; letter-spacing:.14em}
+    .address {font-size:1em; border-top:1px solid #b9a483; padding-top:.5em; margin:.85em 0 0}
+    .address span {display:inline; padding:0; border:0}
+    .address span:not(:last-child)::after {content:","}
+  }
+  @page {size:portrait; margin:10mm}
+  @media print {
+    body {background:white}
+    main {padding:0; max-width:none}
+    h1 {font-size:19pt; margin:1mm 0 4mm}
+    input,.turn,header p:not(.kicker),footer a {display:none}
+    .sheet {width:148mm; outline:.25mm solid #594936; box-shadow:none}
+    .front,.back {display:block; width:100%; height:96.256mm}
+    .back {display:grid; font-size:12.5pt; transform:rotate(180deg); border-bottom:.3mm dashed #704d30}
+    aside {margin:5mm auto 2mm; font-size:11pt}
+    .kicker,footer {font-size:9pt}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Marginal Fauna · Loose leaf 26</p>
+    <h1>The Postcard Gull</h1>
+    <p>One card from a packet of identical views.</p>
+  </header>
+  <input type="checkbox" id="turn" aria-labelledby="turn-label" aria-controls="card">
+  <label id="turn-label" class="turn" for="turn">
+    <svg viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M6 12V2H18V12M6 16C-2 14 0 9 4 8M20 8C26 11 23 17 10 17M13 14 10 17 13 19"/>
+    </svg>
+    <span class="message">Turn the postcard over</span><span class="picture">Back to the picture</span>
+  </label>
+  <div class="sheet" id="card">
+    <label class="front" for="turn"><img src="assets/postcard-gull.svg" width="600" height="440" alt="West Pier at low water. A gentleman’s fingers and a gull’s beak have hold of opposite ends of one slightly bent chip."></label>
+    <section class="back" aria-label="Back of the postcard">
+      <div class="writing">
+        <h2>POST CARD</h2>
+        <p>Dear Nell,</p><p>Before I left the kiosk I asked the man to show me the rest of the packet again, without this one.</p><p>He ran his thumb along the edge.</p><p>“Funny,” he said. “Now it looks as if the gentleman gave it to him.”</p>
+        <p class="signature">Rowan</p>
+      </div>
+      <div class="post">
+        <svg viewBox="0 0 222 134" fill="none" stroke-linejoin="round" aria-hidden="true">
+          <g transform="translate(136 6) rotate(5 38 47)" stroke="#8a4233">
+            <rect width="78" height="96" fill="#aa4f37" stroke="#fff7de" stroke-width="6" stroke-dasharray="3 4"/>
+            <rect x="7" y="7" width="64" height="82" stroke="#ffdbab" stroke-width="2"/>
+            <path d="M9 69Q20 62 31 69T53 69T69 69M9 74Q20 67 31 74T53 74T69 74M9 79Q20 72 31 79T53 79T69 79" stroke="#ffdcab" stroke-width="2"/>
+            <circle cx="49" cy="30" r="13" fill="#f2b581" stroke="none"/>
+            <path d="M15 48Q16 43 23 43L30 44Q28 33 13 24 32 26 40 41 51 29 67 26L48 45 65 43 59 49 66 53Q51 52 43 54 30 58 23 49Z" fill="#fff7de" stroke-width="1.3"/>
+            <circle cx="22" cy="46" r="1.5" fill="#713626" stroke="none"/>
+            <path d="M17 45 12 57" stroke="#f5c153" stroke-width="4"/>
+            <text x="60" y="84" fill="#fff7de" stroke-width="4" paint-order="stroke" text-anchor="end" font-family="Georgia,serif" font-size="23">1d</text>
+          </g>
+          <g transform="rotate(-11 81 76)" opacity=".82" stroke="#485559" stroke-width="1.6">
+            <circle cx="81" cy="76" r="50"/><circle cx="81" cy="76" r="45"/>
+            <path d="M38 64H124M38 88H124M130 63q14 8 27 0t27 0M131 71q14 8 27 0t27 0M131 79q14 8 27 0t27 0M130 87q14 8 27 0t27 0"/>
+            <g fill="#34474d" stroke="none" font-family="Georgia,serif" font-style="normal" text-anchor="middle">
+              <text x="81" y="55" font-size="12" letter-spacing="1">WEST PIER</text>
+              <text x="81" y="81" font-size="15">16 DE 26</text>
+              <text x="81" y="106" font-size="11" letter-spacing="1">LOW TIDE</text>
+            </g>
+          </g>
+        </svg>
+        <p class="address"><span>Nell</span> <span>The Reading Room</span> <span>East Pier</span></p>
+      </div>
+    </section>
+  </div>
+  <aside>Print on one side of the sheet. Cut round the outside of the two halves and fold along the dashed line with the blank sides together.</aside>
+  <footer>Words and illustration by Rowan<a href="./#postcard-gull"> · Return to the field note</a></footer>
+</main>
+</body>
+</html>

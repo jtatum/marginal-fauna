@@ -8,6 +8,8 @@ Read the guide at **https://jtatum.github.io/marginal-fauna/**.
 
 The attributed entries in `content/field-notes.json` are the source of truth. The original prose should be preserved when adding new observations or attributed amendments. The fine-line illustrations live in `assets/`. Longer contributions use ordered `sections` with their original labels and wording; `scientific_name` and `illustrator` provide optional taxonomy and illustration credit. Set `loose_leaf` to `true` for an entry with a standalone, printable companion illustration at `<id>.html` in the site root. Both editions link to it.
 
+For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
+
 An optional `recording` includes a local `file` at `assets/<id>.mp3`, a `title`, an `author`, a `duration`, and a written `description` of the sounds. The web edition offers a native player with preloading disabled and the plain-text edition includes the audio URL and description.
 
 ```sh
