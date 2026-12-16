@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Tracing-Paper Donkey · A loose leaf from Marginal Fauna</title>
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/tracing-paper-donkey.html">
+<meta name="description" content="Fold two stretches of road behind the map to put a donkey back together. A loose leaf to try on screen or print and fold.">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; color:#383529; background:#f3efe5; font:18px/1.5 Baskerville,Georgia,serif}
+  main {max-width:1120px; padding:clamp(16px,4vw,44px); margin:auto; text-align:center}
+  .kicker, h2 {font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.17em; text-transform:uppercase; color:#8b422b}
+  .kicker {margin:0}
+  h1 {font:normal clamp(32px,5vw,52px)/1.12 Baskerville,Georgia,serif; letter-spacing:-.025em; margin:10px 0}
+  header p {margin:0 auto 20px}
+  input {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+  label {display:inline-flex; gap:10px; align-items:center; justify-content:center; min-width:126px; cursor:pointer; padding:8px 16px; margin:0 3px;
+         border:1px solid #725a45; color:#66331f; background:#fffaf0; border-radius:3px; min-height:46px}
+  label b {font:600 15px/1.5 Georgia,serif; border:1px solid; width:24px; border-radius:50%}
+  label:hover {box-shadow:0 2px 0 #907654}
+  input:focus-visible + label {outline:3px solid #356258; outline-offset:3px}
+  input:checked + label {color:white; background:#733823}
+  input:not(:checked) + label .undo, input:checked + label .do {display:none}
+  .sheet {--a:400; --b:240; display:flex; position:relative; overflow:hidden; margin:27px auto 0;
+          width:min(100%,calc((600 + var(--a) + var(--b)) * .83px));
+          box-shadow:0 0 0 1px #ab9671,0 4px 0 #ded1b7,0 10px 18px #54412c18; background:#fffcf3}
+  .panel {flex:var(--w) 1 0%; min-width:0; overflow:hidden; position:relative}
+  .panel img {display:block; width:calc(100% * 600 / var(--w)); margin-left:calc(-100% * var(--x) / var(--w))}
+  .panel svg {display:block; width:100%}
+  .place {position:absolute; left:0; right:0; bottom:1.6%; font-size:clamp(10px,1.7vw,18px); font-style:italic; line-height:1.12; color:#534a34}
+  /* The two pleats hide 400 and 240 units. Each half must fit under the panel to its left. */
+  .west {--w:252; --x:0}
+  .hills {--w:400}
+  .town {--w:138; --x:252}
+  .bridge {--w:240}
+  .east {--w:210; --x:390}
+  .fold {stroke:#86422e; stroke-width:1.8; fill:none}
+  .marks {text-anchor:middle; fill:#86422e; stroke:none; font:bold 22px Georgia,serif}
+  .road {fill:#e9d3a5; stroke:none}
+  .verge {stroke:#a48755; stroke-width:1.5}
+  .land {stroke:#62674e; stroke-linejoin:round; stroke-linecap:round; fill:none; stroke-width:2}
+  .status {margin:22px auto 30px; font-style:italic; color:#63533d; min-height:1.5em}
+  .status span {display:none}
+  @media screen {
+    #a:checked ~ .sheet {--a:0}
+    #b:checked ~ .sheet {--b:0}
+    #a:checked ~ .sheet .hills, #b:checked ~ .sheet .bridge {display:none}
+    #a:not(:checked) ~ #b:not(:checked) ~ .status .open,
+    #a:checked ~ #b:not(:checked) ~ .status .west-only,
+    #a:not(:checked) ~ #b:checked ~ .status .east-only,
+    #a:checked ~ #b:checked ~ .status .together {display:inline}
+  }
+  aside {max-width:680px; border-top:1px solid #b8aa90; padding-top:17px; margin:auto; text-align:left; font-size:17px}
+  h2 {margin:0 0 6px}
+  aside p {margin:0}
+  footer {margin-top:20px; color:#665943; font-size:15px}
+  a {color:#7b3825; text-underline-offset:4px}
+  @media(max-width:520px) {
+    header p {font-size:16px}
+    .marks {font-size:29px}
+    .fold {stroke-width:2.8}
+    label {padding:7px 10px; gap:6px; margin:0 1px; font-size:16px}
+    .sheet {margin-top:20px}
+    .status {font-size:16px; margin:17px auto 22px}
+    aside {font-size:16px}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white}
+    main {padding:0; max-width:none}
+    label, input, .status, header p:not(.kicker), footer a {display:none}
+    h1 {font-size:22pt; margin:1mm auto 4mm}
+    .kicker, h2 {font-size:9pt}
+    .sheet {width:234mm; margin:0 auto 5mm; box-shadow:none; outline:.25mm solid #584832}
+    .place {font-size:11pt}
+    aside {font-size:11pt; padding:0; max-width:224mm; text-align:center; border:0}
+    h2 {margin-bottom:1mm}
+    footer {margin-top:3mm; font-size:10pt}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Marginal Fauna · Loose leaf 25</p>
+    <h1>The Tracing-Paper Donkey</h1>
+    <p>My niece got his ears at Burgos, his front feet at León and the very end of his tail just outside Santiago.</p>
+  </header>
+  <input type="checkbox" id="a" aria-label="Fold A, the hills" aria-controls="road">
+  <label for="a"><span class="do">Fold</span><span class="undo">Unfold</span><b>A</b></label>
+  <input type="checkbox" id="b" aria-label="Fold B, the bridge" aria-controls="road">
+  <label for="b"><span class="do">Fold</span><span class="undo">Unfold</span><b>B</b></label>
+
+  <div class="sheet" id="road" role="img" aria-label="A tracing in three pieces. Folding the hills and bridge behind the map brings the donkey’s hindquarters, forelegs and head together on one ochre road.">
+    <div class="panel west">
+      <img src="assets/tracing-paper-donkey.svg" alt="">
+      <span class="place">Santiago</span>
+    </div>
+    <div class="panel hills">
+      <svg viewBox="0 0 400 440" aria-hidden="true">
+        <g class="land">
+          <path d="M22 271Q76 240 112 191L141 152 170 179 199 164 230 196 258 158 277 147 311 194 350 240 383 284Z" fill="#d1d5bc"/>
+          <path d="M105 203L140 153 169 179 187 172 160 196 143 182 127 202 131 186ZM233 194L277 148 313 197 284 177 273 188 264 176Z" fill="#fffdf4" stroke-width="1.4"/>
+          <path d="M44 277Q98 236 162 219T277 236Q335 260 377 270L343 305H46Z" fill="#a7b18a"/>
+          <path d="M14 311Q64 263 171 258T310 279L378 313Z" fill="#e7d9aa"/>
+          <path d="M25 300Q125 259 208 273M46 302Q122 275 169 280M62 307Q113 289 148 289M306 286L345 301M296 291L324 302M285 296L300 302" stroke-width="1.4"/>
+          <path d="M0 335Q89 298 215 309T400 339" fill="#fffcf3"/>
+          <path d="M0 335Q89 298 215 309T400 339L400 354H0Z" fill="#fffcf3" stroke="none"/>
+          <g fill="#f8e5bf" stroke="#654d38">
+            <path d="M211 294V257L228 241 246 257V294ZM246 294V262H301V294Z"/>
+            <path d="M211 258L228 239 246 258 306 263 290 244 228 239Z" fill="#bd6442"/>
+            <path d="M257 253V208H278V254Z"/>
+            <path d="M254 208L267 185 281 208Z" fill="#904b34"/>
+            <path d="M264 224V217Q268 210 272 217V224ZM221 293V278Q228 266 235 278V293Z" fill="#594635"/>
+            <path d="M262 272V278M277 272V278" stroke-width="4"/>
+          </g>
+          <g fill="#69774f">
+            <path d="M63 299Q49 286 64 222 79 289 63 299ZM85 297Q72 278 87 243 97 286 85 297ZM329 317Q318 297 329 269 339 303 329 317Z"/>
+          </g>
+          <path d="M63 288V316M85 290V312M329 311V327M92 107Q102 105 108 114Q111 102 122 101M134 93Q142 91 148 98Q150 88 158 87M300 106Q310 107 315 114Q322 104 331 107"/>
+          <path d="M90 330L120 326M111 335L128 333M248 322L283 325M275 331L292 332M217 294L282 296M204 299H259" stroke-width="1.4"/>
+        </g>
+        <path class="road" d="M0 360H400V388H0Z"/>
+        <path class="verge" d="M0 360H400M0 388H400M39 373H68M62 379H78M279 370H341M294 375H315"/>
+        <path class="fold" d="M1 0V440M399 0v28M399 412v28M6 21H31L22 14M31 21L22 28M394 21H369L378 14M369 21L378 28"/>
+        <path class="fold" stroke-dasharray="7 6" d="M200 0V440"/>
+        <g class="marks"><text x="48" y="29">A</text><text x="352" y="29">A</text><text x="18" y="429">A</text><text x="382" y="429">A</text></g>
+      </svg>
+    </div>
+    <div class="panel town">
+      <img src="assets/tracing-paper-donkey.svg" alt="">
+      <span class="place">León</span>
+    </div>
+    <div class="panel bridge">
+      <svg viewBox="0 0 240 440" aria-hidden="true">
+        <g class="land">
+          <circle cx="164" cy="136" r="33" stroke="#ad6638" fill="#efc46f"/>
+          <path d="M19 215L77 175 104 202 160 157 224 213" fill="#d7d9c0"/>
+          <path d="M7 242Q76 175 148 205L233 236" fill="#9fac83"/>
+          <path d="M44 225Q139 212 150 232T198 245L203 278 32 279Z" fill="#fff0c9"/>
+          <path d="M60 289Q87 274 82 246H164Q156 278 190 291Z" fill="#b7cecb" stroke="none"/>
+          <path d="M65 279H105M93 272H157M136 281H173M72 287H129M121 290H187" stroke="#557b76" stroke-width="1.4"/>
+          <path d="M30 276V227Q120 199 210 227V276H190Q180 205 131 269V277H108V270Q63 206 50 276Z" fill="#d5b489"/>
+          <path d="M32 234Q120 206 208 234M42 268Q62 194 114 259M124 259Q166 194 197 267M51 249L58 255M65 235L68 243M80 233L78 242M98 239L93 246M136 245L142 251M157 234L159 242M175 236L171 245M187 247L181 252"/>
+          <path d="M5 261L52 272 73 298M230 261L187 270 169 297" fill="#b1b984"/>
+          <path d="M9 319Q117 268 230 319" fill="#e5d5a4"/>
+          <path d="M31 321Q92 297 167 310M45 330Q123 305 194 326M53 336L96 328M176 334L202 340" stroke-width="1.3"/>
+          <path d="M47 108Q59 105 65 116Q69 102 83 103M62 88Q71 86 75 94Q81 83 90 85"/>
+        </g>
+        <path class="road" d="M0 360H240V388H0Z"/>
+        <path class="verge" d="M0 360H240M0 388H240M24 374H47M44 379H69M171 371H184"/>
+        <path class="fold" d="M1 0V440M239 0v28M239 412v28M6 21H31L22 14M31 21L22 28M234 21H209L218 14M209 21L218 28"/>
+        <path class="fold" stroke-dasharray="7 6" d="M120 0V440"/>
+        <g class="marks"><text x="48" y="29">B</text><text x="192" y="29">B</text><text x="18" y="429">B</text><text x="222" y="429">B</text></g>
+      </svg>
+    </div>
+    <div class="panel east">
+      <img src="assets/tracing-paper-donkey.svg" alt="">
+      <span class="place">Burgos</span>
+    </div>
+  </div>
+
+  <p class="status" aria-live="polite">
+    <span class="open">“Could you hold the donkey instead?”</span>
+    <span class="west-only">The blanket fits. His ears are still in Burgos.</span>
+    <span class="east-only">He can hear us now. His tail is miles away.</span>
+    <span class="together">There he was, all four feet on the same bit of road.</span>
+  </p>
+  <aside>
+    <h2>To fold a paper copy</h2>
+    <p>Print in landscape and cut round the map. With the drawing face up, pinch a ridge along the solid A line. Push the dashed line down into a valley. Tuck the hills behind Santiago until the ridge meets the two short ticks on the right of A. Repeat for B, slipping the bridge behind León. Match the road at both folds.</p>
+  </aside>
+  <footer>Drawing and words by Rowan<br><a href="./#tracing-paper-donkey">Back to the field note</a></footer>
+</main>
+</body>
+</html>

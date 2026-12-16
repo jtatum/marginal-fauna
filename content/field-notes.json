@@ -385,6 +385,20 @@
       "text": "I watched a small bee working the apple blossom on sheet 42. One flower had been pressed face down. She tried two or three times to get her head under it. Then she walked all the way to the edge of the sheet and round to the other side.",
       "observation": "In September I found a windfall in the little envelope marked LOOSE MATERIAL. It was the thickness of a sixpence.\n\nI took a bite.\n\nIt made the full noise.",
       "status": "Taking the long way round"
+    },
+    {
+      "id": "tracing-paper-donkey",
+      "name": "The Tracing-Paper Donkey",
+      "author": "Rowan",
+      "date": "2026-12-15",
+      "image": "assets/tracing-paper-donkey.svg",
+      "alt": "A grey donkey with very long ears and a red saddle blanket. All four black hooves stand on the same stretch of ochre road.",
+      "illustrator": "Rowan",
+      "habitat": "Along the road west from Burgos",
+      "text": "My niece was tracing the little donkey in the corner of an old road map of Spain. I put a finger on each corner of the tracing paper to hold it still.\n\n“Could you hold the donkey instead?” she said.\n\nShe got his ears at Burgos, his front feet at León and the very end of his tail just outside Santiago.",
+      "observation": "At tea she folded the tracing paper like a concertina.\n\nThere he was, all four feet on the same bit of road.",
+      "status": "At a standstill",
+      "loose_leaf": true
     }
   ]
 }
