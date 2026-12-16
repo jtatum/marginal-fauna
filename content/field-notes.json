@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "comma-moth",
@@ -399,6 +399,19 @@
       "observation": "At tea she folded the tracing paper like a concertina.\n\nThere he was, all four feet on the same bit of road.",
       "status": "At a standstill",
       "loose_leaf": true
+    },
+    {
+      "id": "postcard-gull",
+      "name": "The Postcard Gull",
+      "author": "Rowan",
+      "date": "2026-12-16",
+      "image": "assets/postcard-gull.svg",
+      "alt": "West Pier at low water. A gentleman’s fingers and a gull’s beak have hold of opposite ends of one slightly bent chip.",
+      "illustrator": "Rowan",
+      "habitat": "Between two identical views of the pier",
+      "text": "The man at the kiosk slipped the rubber band off a packet of WEST PIER, LOW WATER and told me to pick a nice one.\n\nThey all looked alike until I ran my thumb along the bottom edge.\n\nA gull flew down from the last lamp on the pier, took a chip from a gentleman in a deckchair and flew out to sea.",
+      "observation": "I went back through them slowly and bought the one where they both had hold of the chip.",
+      "status": "Joint possession"
     }
   ]
 }
