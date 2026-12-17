@@ -420,6 +420,19 @@
           "East Pier"
         ]
       }
+    },
+    {
+      "id": "gutter-otter",
+      "name": "The Gutter Otter",
+      "author": "Rowan",
+      "date": "2026-12-16",
+      "image": "assets/gutter-otter.svg",
+      "alt": "An otter floats on his back with two fishing lines tied together between his paws. Above him, page eleven shows the same knot and little red arrow.",
+      "illustrator": "Rowan",
+      "habitat": "In the fold between pages 84 and 85 of Practical Angling",
+      "text": "On page 84 of Practical Angling a gentleman in a tweed cap is playing a very large fish. On page 85, from the opposite bank, so is a clergyman.\n\nBoth lines disappear into the binding.\n\nWhen I took the book to be rebound I asked if I might stay and watch. The binder snipped the threads, eased out the middle sheet and opened it flat.\n\nThere in the river, lying on his back, was a small otter. He had tied the two lines together.",
+      "observation": "I recognised the knot from page eleven. He had even put in the little arrow.",
+      "status": "Both anglers fully occupied"
     }
   ]
 }
