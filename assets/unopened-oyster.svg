@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none" stroke="#412f25" stroke-linejoin="round" stroke-linecap="round">
+  <title>The Unopened Oyster</title>
+  <desc>A closed atlas with two gold hemispheres on its cover, a pink spiral shell and a paper knife. A sleeve of pearl covers the very tip of the blade.</desc>
+  <defs>
+    <linearGradient id="calf" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#43291f"/><stop offset=".21" stop-color="#ad6340"/><stop offset=".42" stop-color="#79412b"/><stop offset=".53" stop-color="#573226"/><stop offset="1" stop-color="#8c4d34"/>
+    </linearGradient>
+    <linearGradient id="sea" x2=".6" y2="1">
+      <stop stop-color="#416f6b"/><stop offset=".62" stop-color="#2b5453"/><stop offset="1" stop-color="#193936"/>
+    </linearGradient>
+    <linearGradient id="gilt" x2="0" y2="1">
+      <stop stop-color="#ffecae"/><stop offset=".68" stop-color="#ddb770"/><stop offset="1" stop-color="#bb8747"/>
+    </linearGradient>
+    <pattern id="hatch" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+      <path d="M1 0V6" stroke-width="1.15"/>
+    </pattern>
+    <pattern id="grain" width="74" height="42" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <path d="M-1 8q13 -10 24 5C43 41 32 -8 57 7Q67 15 75 8M0 13q9 -8 21 4T40 20Q46 5 55 12T74 14M-1 30q10 -7 26 3t24 -4q8 -9 26 0M8 38q5 -5 18 1M53 35q7 9 17 0" stroke="#9bb297" stroke-width="1.1"/>
+      <path d="M4 24q7 -12 19 1t30 -4q0 8 -9 11Q29 40 17 25Q11 20 4 24M41 0q7 7 14 0M57 19l14 3" fill="#102f30" stroke="none"/>
+    </pattern>
+    <g id="globe" stroke="#e5c17c">
+      <circle r="54" stroke-width="2.1" fill="#325954"/>
+      <circle r="50"/>
+      <g stroke-width=".82" opacity=".88">
+        <ellipse rx="21" ry="50"/><ellipse rx="39" ry="50"/>
+        <path d="M0 -50V50M-50 0H50M-45 -20Q0 -30 45 -20M-34 -36Q0 -44 34 -36M-45 20Q0 30 45 20M-34 36Q0 44 34 36"/>
+      </g>
+    </g>
+    <g id="band">
+      <path d="M-1 0q8 -7 31 0v10q-23 -7 -31 0Z" fill="url(#calf)" stroke-width="1.6"/>
+      <path d="M2 2q10 -6 26 0M2 6q10 -6 26 0" stroke="#ddb46c" stroke-width="1.4"/>
+    </g>
+    <g id="star" stroke="#ebc980" stroke-width="1.2">
+      <path d="M-14 0H14M0 -12V12M-7 -7L7 7M-7 7L7 -7"/>
+      <path d="M-8 0Q-1 0 0 -10Q0 0 8 0Q0 0 0 10Q-1 0 -8 0Z" fill="#f3d186"/>
+    </g>
+  </defs>
+  <path d="M86 339L282 274 490 298 499 319 120 381Z" fill="#816549" stroke="none" opacity=".17"/>
+  <g id="atlas" transform="translate(37 98) rotate(-10) skewX(3)">
+    <path fill="#562f26" stroke-width="2.8" d="M-4 238L396 232 393 283 24 283Q-20 284 -4 238Z"/>
+    <path fill="#dfc389" stroke-width="2" d="M18 231H392Q385 246 389 274L19 276Z"/>
+    <path fill="#f7e4b8" stroke="none" d="M16 251H389L388 269H16Z"/>
+    <path d="M35 251H389M103 257h131m-207 1h49m212 0h96M33 261h77m123 -1h84M79 266h193m55 -2h56M38 271h257" stroke="#876137" stroke-width="1.25"/>
+    <path d="M30 239L395 240 389 256 22 250Z" fill="url(#hatch)" stroke="none" opacity=".42"/>
+    <path fill="url(#sea)" stroke-width="2.6" d="M18 0H399L396 241 31 243Q-8 242 -10 267L-8 26Q-8 0 18 0Z"/>
+    <path d="M37 2H397L394 239H37Z" fill="url(#grain)" opacity=".38" stroke="none"/>
+    <path fill="url(#calf)" stroke-width="2.3" d="M54 0L53 243Q13 243 22 282Q-10 284 -10 259L-8 20Q-7 0 18 0Z"/>
+    <path fill="url(#hatch)" stroke="none" opacity=".64" d="M-9 255q7 -13 36 -11 -11 13 -4 36 -29 0 -32 -25"/>
+    <path d="M24 3L23 239M48 1V242" stroke="#dbab62" stroke-width="1.6"/>
+    <path d="M398 2L339 1 398 55ZM397 185L340 240 396 240Z" fill="#83462d" stroke-width="1.8"/>
+    <path d="M353 2L397 43M353 239l44 -42" stroke="#e7b96f" stroke-width="1.8"/>
+    <use href="#band" transform="translate(-8 24)"/><use href="#band" transform="translate(-8 63)"/>
+    <use href="#band" transform="translate(-9 173)"/><use href="#band" transform="translate(-9 216)"/>
+    <path fill="#4f2d22" d="M-6 80Q7 75 20 79V162Q6 158 -7 164Z"/>
+    <text transform="translate(12 121) rotate(-90)" text-anchor="middle" font-family="Georgia,serif" letter-spacing="2" font-size="14" fill="#f2cf85" stroke="none">ATLAS</text>
+    <g stroke="#e5be73">
+      <path d="M65 14H331L382 61V178L335 226H65Z" stroke-width="2.4"/>
+      <path d="M70 19H329L377 64V175L333 221H70Z"/>
+      <path d="M115 67H327M146 72H296M174 201H268"/>
+    </g>
+    <text x="227" y="58" text-anchor="middle" font-family="Georgia,serif" letter-spacing="10" font-size="36" font-weight="bold" stroke="none" fill="url(#gilt)">ATLAS</text>
+    <g transform="translate(161 137)">
+      <use href="#globe"/>
+      <path d="M-44 -21l10 -11 5 3 10 -12 7 2 -1 8 10 -8 13 8 -6 9 6 4 -12 7 -3 9 4 3 7 7 -13 -5 -14 -12 -4 -8 -6 -4ZM8 5l12 3 13 8 -6 6 -4 9 -6 0 -2 8 -6 8 -1 -15 -6 -11 -2 -8ZM5 -43l18 2 -9 13Z" fill="url(#gilt)" stroke="#efd28e"/>
+    </g>
+    <g transform="translate(282 137)">
+      <use href="#globe"/>
+      <path d="M-42 -7l8 -9 10 2 8 -4 10 9 6 8 -9 7 -4 12 -7 9 -6 -7 1 -6 -5 -9 -10 -1ZM-34 -21l6 -7 6 1 3 -9 11 6 15 -10 7 5 12 -1 13 11 -8 5 -6 11 -7 1 0 10 -9 -11 -5 11 -6 -16 -10 7 -4 -11 -9 3ZM20 16l10 -5 6 9 -5 9 -7 -4 -11 1 -1 -5ZM-7 14l-3 7M26 1l7 3 2 -3" fill="url(#gilt)" stroke="#efd28e"/>
+    </g>
+    <use href="#star" transform="translate(95 47) scale(.7)"/>
+    <use href="#star" transform="translate(349 78) scale(.65)"/>
+    <use href="#star" transform="translate(95 202) scale(.7)"/>
+    <use href="#star" transform="translate(221 201) scale(.7)"/>
+    <path d="M90 128v19M83 137h14" stroke="#d4b16d"/>
+  </g>
+  <!-- Miss Bell's shell -->
+  <defs>
+    <linearGradient id="lip" x2="1" y2=".25">
+      <stop stop-color="#bd6143"/><stop offset=".22" stop-color="#ffceb0"/><stop offset=".41" stop-color="#fff5cf"/><stop offset=".7" stop-color="#edb075"/><stop offset="1" stop-color="#a85a34"/>
+    </linearGradient>
+    <radialGradient id="inside" cx=".36" cy=".36" r=".63">
+      <stop stop-color="#4b2c2a"/><stop offset=".33" stop-color="#853f37"/><stop offset=".66" stop-color="#e9816a"/><stop offset="1" stop-color="#ffd9b0"/>
+    </radialGradient>
+    <path id="ridge" d="M-44 2Q-39 -17 -20 -19L7 -25Q24 -27 36 -11L41 -9 38 -1Q0 -11 -36 9Z"/>
+    <g id="whorl" stroke-width="1.7">
+      <use href="#ridge" fill="url(#lip)"/>
+      <use href="#ridge" fill="url(#hatch)" opacity=".25"/>
+      <path d="M-29 -15l-3 10m12 -13 -5 13m17 -17 -4 14m18 -15 -4 14m18 -11 -2 11m13 -5 -1 7" stroke="#9a492d" stroke-width="4"/>
+      <path d="M-38 -6Q-2 -22 34 -10M-25 -15Q4 -25 26 -17" stroke="#ffe8ad"/>
+    </g>
+  </defs>
+  <ellipse cx="460" cy="356" rx="112" ry="22" fill="#987653" opacity=".19" stroke="none"/>
+  <g id="shell" transform="translate(472 263) rotate(25)" stroke-width="2.1">
+    <path fill="url(#lip)" d="M-59 -36L-5 -156Q-1 -164 4 -150L59 -41Q16 -4 -59 -36Z"/>
+    <use href="#whorl" transform="translate(-1 -133) scale(.30 .59)"/>
+    <use href="#whorl" transform="translate(-1 -122) scale(.48 .66)"/>
+    <use href="#whorl" transform="translate(0 -108) scale(.67 .8)"/>
+    <use href="#whorl" transform="translate(0 -90) scale(.91 .96)"/>
+    <use href="#whorl" transform="translate(0 -67) scale(1.19 1.16)"/>
+    <use href="#whorl" transform="translate(1 -39) scale(1.54 1.42)"/>
+    <path d="M-20 131Q-15 94 -38 74C-88 42 -105 4 -78 -41L-79 -57 -58 -52 -47 -71 -31 -60 -4 -76 8 -63 32 -75 41 -57 62 -64 63 -46Q103 -28 97 12Q94 68 38 86Q9 95 0 128Z" fill="url(#lip)" stroke-width="2.8"/>
+    <path fill="#ad5331" stroke="none" d="M-70 -39Q-94 13 -59 51Q-100 22 -80 -31ZM-54 -38Q-81 29 -29 72Q-77 38 -66 -19ZM-32 -40Q-57 13 -20 64Q-65 22 -32 -40ZM-17 -42Q-30 16 -2 49Q-41 14 -17 -42Z"/>
+    <path d="M-85 -18Q-48 -55 23 -59M-76 -40Q-20 -64 40 -64M-82 -26Q-58 -51 -7 -52M-82 -5Q-63 -37 -15 -38M-73 15Q-49 -16 -19 -16M-59 37Q-47 20 -23 21M-51 51Q-39 38 -21 39" stroke="#fbe7b8" stroke-width="2.4"/>
+    <path fill="url(#hatch)" stroke="none" opacity=".46" d="M-88 -4Q-72 30 -42 40Q-16 53 -8 107L-18 125Q-18 94 -39 71Q-92 41 -88 -4Z"/>
+    <path d="M-11 124Q-7 89 -21 71C-48 39 -54 -23 -9 -47Q33 -67 68 -43C36 -53 -15 -36 -16 -4Q-21 18 -3 37Q10 68 -1 109Z" fill="#fff3cf" stroke-width="1.5"/>
+    <path d="M-6 120Q9 83 -2 53C-25 16 -25 -30 21 -46C48 -57 80 -42 87 -7Q99 62 34 80Q5 87 -6 120Z" fill="url(#inside)" stroke-width="2"/>
+    <path d="M-3 42C-14 -5 -8 -20 26 -36Q-6 -12 8 29Q19 56 8 78Z" fill="#f4af8f" stroke="#9e5440" stroke-width="1.6"/>
+    <path d="M-5 19Q-10 -6 2 -17M6 36Q13 54 10 63M24 77Q85 57 86 12M68 -27Q80 -14 79 4" stroke="#fff5d8" stroke-width="3"/>
+    <g stroke-width="1.45" stroke="#aa5944">
+      <path d="M38 -38l19 -4M49 -33l19 -2M59 -27l16 -1M66 -18l18 3M69 -8l17 4M70 3l18 5M69 13l18 6M66 24l19 7M61 33l17 9M55 42l18 10M48 48l15 12M40 54l15 13M32 60l10 12M23 65l7 12"/>
+      <path d="M-52 -56l-1 6M-37 -58l-1 6M-21 -61v7M-3 -68l3 9M16 -63l3 8M29 -68l4 9M46 -56l4 6" stroke-width="3.3"/>
+    </g>
+    <path d="M-27 47Q-13 65 -12 75M-28 63Q-14 79 -15 90M-21 97l-3 12m23 -2 -7 17" stroke-width="1.3"/>
+  </g>
+  <defs>
+    <linearGradient id="rosewood" x2="0" y2="1">
+      <stop stop-color="#381e1a"/><stop offset=".17" stop-color="#8d3f2c"/><stop offset=".38" stop-color="#c6774a"/><stop offset=".54" stop-color="#84391f"/><stop offset="1" stop-color="#3c221c"/>
+    </linearGradient>
+    <linearGradient id="blade" x2=".04" y2="1">
+      <stop stop-color="#8e8472"/><stop offset=".28" stop-color="#fdf4da"/><stop offset=".59" stop-color="#eee0bc"/><stop offset=".61" stop-color="#a89271"/><stop offset="1" stop-color="#f4deb6"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1=".15" y1=".12" x2=".84" y2=".93">
+      <stop stop-color="#e99d8b"/><stop offset=".19" stop-color="#fff3dd"/><stop offset=".34" stop-color="#9fcaca"/><stop offset=".49" stop-color="#fafbf0"/><stop offset=".66" stop-color="#edacac"/><stop offset=".81" stop-color="#fff9e1"/><stop offset="1" stop-color="#97bfb1"/>
+    </linearGradient>
+  </defs>
+  <g id="knife" transform="translate(36 322) rotate(13.5)" stroke-width="2.1">
+    <path fill="#59402b" opacity=".25" stroke="none" d="M5 9Q-2 23 19 26L141 23Q326 29 359 6L117 3Z"/>
+    <path d="M129 -16Q268 -12 317 -11L355 -1Q324 22 131 15Z" fill="url(#blade)"/>
+    <path d="M137 2Q226 8 316 0" stroke="#796047" stroke-width="1.45"/>
+    <path d="M144 -9l120 3m-101 17 60 1" stroke="#fffbee" stroke-width="2"/>
+    <path d="M287 -13Q313 -17 332 -11Q384 -3 344 9Q318 16 287 15Q281 11 287 8Q291 6 284 2Q278 -1 286 -5Q291 -7 287 -13Z" fill="url(#pearl)"/>
+    <path d="M298 -12q4 20 -6 25m13 -25q3 19 -7 25m14 -24q1 17 -7 23m15 -23q1 15 -8 21m16 -20q0 13 -8 18m15 -16q0 10 -7 15" stroke="#986463" stroke-width="1.3" opacity=".7"/>
+    <path d="M293 -8q23 -4 49 5M345 2l8 -3M308 9l12 -2" stroke="#fffef1" stroke-width="2.8"/>
+    <path d="M15 -18C62 -12 102 -8 127 -16L130 13Q80 8 17 19Q-4 18 0 -3Q2 -16 15 -18Z" fill="url(#rosewood)"/>
+    <path d="M15 -12Q81 -2 115 -10M21 -6Q45 -2 86 -4" stroke="#f2a261" stroke-width="1.4"/>
+    <path d="M16 12Q68 3 103 5M30 5l32 -2m-24 -3 25 1" stroke-width="1.3"/>
+    <path fill="url(#gilt)" d="M15 -18Q1 -1 16 19Q-5 20 -5 1Q-5 -17 15 -18ZM115 -14Q109 1 116 14L137 17V-17Z"/>
+    <path d="M121 -14Q117 2 121 14M129 -15V15" stroke-width="1.7"/>
+    <circle cx="32" cy="0" r="4.5" fill="url(#gilt)"/>
+    <path d="M48 0H100" stroke="#c9864d"/>
+  </g>
+</svg>

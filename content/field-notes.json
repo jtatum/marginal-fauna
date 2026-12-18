@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
     {
       "id": "comma-moth",
@@ -459,6 +459,26 @@
       "text": "In my grandmother’s cookery book the list of ingredients for seed cake ends with a line in pencil.\n\nOne currant for the mouse.\n\nI asked her what to do if I was making half the quantity.\n\n“You’ll still have a whole mouse,” she said.",
       "observation": "I copied the recipe into my own book. While the ink was drying I laid a currant on the table between the two open books.\n\nIt went a little way towards hers. Then, with some difficulty, it came back towards mine.",
       "status": "As directed"
+    },
+    {
+      "id": "unopened-oyster",
+      "name": "The Unopened Oyster",
+      "author": "Rowan",
+      "date": "2026-12-18",
+      "image": "assets/unopened-oyster.svg",
+      "alt": "A closed atlas with two gold hemispheres on its cover, a pink spiral shell and a paper knife. A sleeve of pearl covers the very tip of the blade.",
+      "illustrator": "Rowan",
+      "habitat": "On the back of the bookseller’s slip, in pencil",
+      "text": "47.  ATLAS OF THE WORLD\n\nHalf calf. Marbled endpapers. All thirty-two maps present. The Pacific still unopened.\n\nWith the paper knife, the first half inch of the blade now sheathed in mother-of-pearl.\n\nThe Pacific may be heard by appointment.",
+      "observation": "3.15 Miss Bell, aged seven.\n\nPut out the low stool. She is bringing a shell for comparison.",
+      "status": "The bookseller’s copy",
+      "recording": {
+        "file": "assets/unopened-oyster.mp3",
+        "title": "The 3.15 Pacific",
+        "author": "Rowan",
+        "duration": "0:18",
+        "description": "Three low knocks on the left, then a wave breaks and runs back over shingle. Three higher taps on the right. The shell plays the same wave in four seconds instead of six. On the third hearing the two crests meet. One last tap on each. All sounds are synthesized."
+      }
     }
   ]
 }
