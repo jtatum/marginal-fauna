@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none" stroke="#443426" stroke-linejoin="round" stroke-linecap="round">
+  <title>The Seed-Cake Mouse</title>
+  <desc>A brown mouse sits on an open cookery book, holding one wrinkled currant beside the pencilled addition to the recipe.</desc>
+  <defs>
+    <linearGradient id="paper">
+      <stop stop-color="#ecddb6"/><stop offset=".17" stop-color="#fdf4d9"/>
+      <stop offset=".4" stop-color="#f7ebcb"/><stop offset=".486" stop-color="#c6ab79"/>
+      <stop offset=".53" stop-color="#f0dfbc"/><stop offset=".79" stop-color="#fff7df"/><stop offset="1" stop-color="#efe1bd"/>
+    </linearGradient>
+    <radialGradient id="fur" cx=".3" cy=".24" r=".77">
+      <stop stop-color="#d6a063"/><stop offset=".58" stop-color="#ac7042"/><stop offset="1" stop-color="#6e4631"/>
+    </radialGradient>
+    <radialGradient id="ear" cx=".58" cy=".66" r=".69">
+      <stop stop-color="#974b35"/><stop offset=".72" stop-color="#df9277"/><stop offset="1" stop-color="#f1bc94"/>
+    </radialGradient>
+    <pattern id="lines" width="3.6" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+      <path d="M1 0V5" stroke-width="1"/>
+    </pattern>
+    <g id="ornament" stroke="#954835" stroke-width="1.5">
+      <path d="M0 0H61M12 0q12 -13 25 0T52 0M2 0Q12 10 19 0"/>
+      <path fill="#954835" d="M20 -4Q8 -12 7 -7Q10 -1 20 -4ZM36 4Q26 2 24 8Q32 11 36 4Z"/>
+    </g>
+  </defs>
+  <g transform="rotate(-4 300 220)">
+    <!-- Cloth boards, the edges of the leaves, and a tape to keep the place. -->
+    <path d="M33 77L282 86 561 70 574 368 302 385Q286 402 263 384L27 374Z" fill="#ab8a5a" opacity=".28" stroke="none"/>
+    <path d="M32 69Q158 49 282 81Q404 53 562 66L570 360 305 378Q280 396 258 378L25 365Z" fill="#47665a" stroke-width="2.8"/>
+    <path d="M35 357L257 369Q281 387 305 369L559 354" stroke="#dbb25e" stroke-width="1.8"/>
+    <path d="M42 64L283 84 552 60 558 350Q412 335 293 373L272 373Q180 346 36 355Z" fill="#c3a575" stroke-width="1.8"/>
+    <path d="M41 347Q177 338 270 367M43 342Q154 331 248 359M300 366Q383 338 554 345M318 356Q419 332 553 341" stroke="#735633" stroke-width="1.1"/>
+    <path d="M275 344Q278 376 264 415L277 407 286 418Q297 378 290 342Z" fill="#a3422d" stroke-width="1.5"/>
+    <path d="M285 366Q286 383 282 403M280 391l-3 11" stroke="#e88e59" stroke-width="1.8"/>
+    <path d="M44 54Q173 29 284 77Q394 32 547 54L554 331Q411 312 282 361Q173 316 41 336Z" fill="url(#paper)" stroke-width="1.9"/>
+    <path d="M284 77Q278 219 282 361M288 80Q284 211 286 352" stroke="#957143" stroke-width="1.3"/>
+    <path d="M60 69Q146 49 256 85M61 76Q151 56 256 92M63 309Q154 294 257 328M62 314Q153 301 257 334M307 86Q427 49 531 68M308 91Q427 54 530 73M313 329Q409 298 536 309M314 334Q427 302 537 314" stroke="#95613b" stroke-width="1.1"/>
+    <g opacity=".29" stroke="#8a6441">
+      <path d="M78 106Q144 94 231 117M75 118Q150 108 229 129M75 130Q147 120 229 141M74 142Q158 137 218 150M74 154L118 153" stroke-width="2.2" stroke-dasharray="11 5 18 4 4 3 15 3 9 5"/>
+      <path d="M76 172h32m-32 12h21m-19 12h14m-16 11h13" stroke-width="1.7"/>
+      <path d="M480 318q17 -17 33 -8m-15 -15q13 0 22 12" stroke="#bb8344" stroke-width="5" opacity=".48"/>
+    </g>
+    <path fill="#d2b171" stroke="none" opacity=".34" d="M45 58l20 -2 -2 14 -10 12 -7 -4ZM489 49q-9 12 6 19t24 -17ZM43 318q18 -8 29 15H42Z"/>
+    <path d="M519 328Q546 331 554 331L553 300Q544 315 519 328Z" fill="#d3b583" stroke-width="1.2"/>
+    <path d="M519 328Q529 312 553 300Q546 324 519 328Z" fill="#fff7dd" stroke-width="1.1"/>
+
+    <g transform="rotate(-2 417 204)">
+      <g fill="#85412e" stroke="none" font-family="Georgia,serif" text-anchor="middle">
+        <text x="416" y="111" font-size="23" letter-spacing="3">SEED CAKE</text>
+        <text x="421" y="321" font-size="12">73</text>
+      </g>
+      <use href="#ornament" transform="translate(340 124)"/>
+      <use href="#ornament" transform="translate(492 124) scale(-1 1)"/>
+      <path d="M410 124l6 -5 6 5 -6 5Z" stroke="#954835" fill="#954835"/>
+      <g font-family="Georgia,serif" font-size="16" fill="#5d4a36" stroke="none">
+        <text x="326" y="151">Flour</text><text x="326" y="172">Butter</text>
+        <text x="326" y="193">Caster sugar</text><text x="326" y="214">Eggs</text>
+        <text x="326" y="235">Caraway seeds</text>
+        <g text-anchor="end">
+          <text x="508" y="151">8 oz.</text><text x="508" y="172">6 oz.</text>
+          <text x="508" y="193">6 oz.</text><text x="508" y="214">3</text>
+          <text x="508" y="235">1 tsp.</text>
+        </g>
+      </g>
+      <path stroke-dasharray=".3 6" stroke-width="1.6" stroke="#956f4b" d="M374 150H464M380 171H464M418 192H464M367 213H493M433 234H462"/>
+      <!-- The last ingredient was added in pencil. -->
+      <g transform="translate(316 264) rotate(-1.4) scale(.815 1.05) skewX(-14)" stroke="#53524b" stroke-width="1.7" aria-label="One currant for the mouse.">
+        <path d="M8 -14C0 -14 -2 3 6 1C14 0 16 -17 7 -13Q0 -10 7 -6T16 -8L15 0Q21 -14 22 -6T27 -2Q34 -6 31 -8C28 -10 23 3 34 -1L37 -3"/>
+        <path d="M49 -6Q49 -11 45 -7C40 1 46 3 52 -5L54 -9C49 5 55 0 60 -8Q58 5 64 -4Q68 -14 65 0Q68 -11 72 -7L75 -8 74 0Q77 -11 81 -6M90 -7Q85 -11 82 -4T90 -6Q88 4 94 -3L96 -9 95 0Q102 -13 102 -6Q102 4 107 -3L110 -15Q104 5 115 -3M104 -9l12 -1"/>
+        <path d="M120 -6C134 -8 134 -20 129 -16C125 -13 126 9 123 7Q120 5 125 -2L132 -6C128 4 140 0 139 -6C139 -12 128 -6 138 -5L145 -9 144 0Q148 -10 151 -7"/>
+        <path d="M157 -8l11 -1M162 -15Q157 7 167 -3C179 -18 170 -21 169 -10L167 0Q175 -14 175 -5Q175 2 180 -2Q190 -9 184 -9C180 -9 177 4 190 -2"/>
+        <path d="M197 -8l-1 8Q202 -15 202 -1Q210 -14 209 -5T215 -4C213 4 224 0 222 -7Q221 -11 216 -6Q218 -1 227 -7C224 3 228 2 234 -8Q233 5 241 -6L244 -9C244 -6 250 2 239 0Q245 1 250 -3Q257 -9 253 -9C248 -8 245 5 259 -3M263 0l.6 -.8"/>
+      </g>
+      <path d="M370 288h36m18 0h37m-54 0q8 -9 16 0 -8 8 -16 0Z" stroke="#97442c"/>
+    </g>
+
+    <g id="mouse" transform="translate(-7 0)">
+      <path fill="#70502e" opacity=".18" stroke="none" d="M70 290Q102 262 177 275T297 263Q313 277 275 283L253 290Q263 311 216 311Q105 305 70 290Z"/>
+      <!-- A fine tapering tail, curled back on the margin -->
+      <path d="M117 266C74 256 66 266 62 282C55 310 112 319 170 318C208 317 232 328 215 336C244 329 219 312 170 313C118 313 66 302 69 283C72 271 91 270 114 278Z" fill="#d88b72" stroke-width="1.7"/>
+      <path d="M105 267Q77 260 69 272M75 298Q91 311 145 314" stroke="#ffce9c" stroke-width="1.8"/>
+      <path d="M98 263l-2 8m-6 -9 -2 8m-5 -8 -1 8m-7 -5 2 8m-10 -2 5 6m-10 2 7 4m-6 5 6 -1m-2 9 6 -4m2 9 5 -5m5 10 5 -5m8 9 3 -5m10 8 3 -5m9 7 2 -5m9 6 1 -5m11 6 1 -4m13 5 1 -4" stroke-width=".9" opacity=".75"/>
+
+      <!-- Far ear, hind foot and palm -->
+      <path d="M196 163C189 136 205 106 229 114C249 120 247 147 229 170Z" fill="url(#fur)" stroke-width="2.4"/>
+      <path d="M203 153Q200 123 223 121Q249 124 227 161Z" fill="url(#ear)" stroke-width="1.5"/>
+      <path d="M209 136q7 -14 17 -11M230 128q6 6 1 16" stroke="#ffdbad" stroke-width="1.6"/>
+      <path d="M192 282Q211 278 220 289Q238 283 247 290Q253 288 255 294L248 296Q247 300 235 297L213 300Q194 301 192 282ZM223 240Q233 255 256 255L268 243Q280 236 286 244L298 245Q307 247 304 251L290 255Q287 265 267 264Q242 284 216 260Z" fill="#b8785c" stroke-width="2"/>
+
+      <path d="M193 157C133 143 93 182 91 234C85 275 112 299 156 296L153 299Q180 297 192 290C215 286 234 270 236 238Q249 236 263 229Q278 234 290 221Q276 204 266 186Q240 135 193 157Z" fill="url(#fur)" stroke-width="2.7"/>
+      <path d="M171 292Q204 263 192 228Q221 245 239 214L239 218Q253 202 270 210L266 212L286 219Q281 228 270 228Q264 226 259 229Q244 238 230 238L234 240Q231 269 203 282L204 283Z" fill="#fae2b3" stroke="none"/>
+      <path d="M99 225Q94 279 147 274Q177 271 165 238L196 221Q205 256 184 284Q210 284 230 256Q213 293 163 295L133 293Q78 278 99 225Z" fill="url(#lines)" opacity=".62" stroke="none"/>
+      <path d="M132 249C141 210 190 210 197 248Q201 275 173 279Q188 293 209 290Q224 280 231 289L227 292Q243 291 240 299L230 300Q229 305 217 302L191 303Q147 304 141 283" fill="url(#fur)" stroke-width="2.1"/>
+      <path d="M171 294Q200 299 208 290Q220 280 231 289L223 292Q242 290 240 299L230 300Q229 305 219 302L197 304 177 302Z" fill="#e6a583" stroke-width="1.65"/>
+      <path d="M209 298q18 -6 21 2m-17 -5 10 -3m-23 8h12M145 275q4 13 20 15m-24 -34q3 14 13 19m-8 -27q1 12 8 18m0 -23 4 12m-2 16 10 9m23 -34q6 17 -11 24" stroke-width="1.4"/>
+      <path fill="url(#lines)" d="M112 271Q132 301 177 297L173 285Q147 292 112 271ZM186 229Q211 258 180 276L165 278Q193 257 186 229Z" stroke="none"/>
+
+      <!-- Guard hairs and the near ear -->
+      <g stroke-width="1.3">
+        <path d="M93 220l-4 8m7 -19 -9 10m14 -21 -8 8m12 -16 -5 4m13 -16 -9 6m23 -18 -12 4m22 -8 -5 -1M118 289l5 6m11 -3 7 7m-25 -24 -13 -6m29 11 -8 -5m2 -9 -12 -9m6 -8 -6 -10m-6 3 -4 -12m19 5 -2 -10m9 5 1 -15m9 6 3 -11m5 4 3 -11m6 10 4 -9m7 12 1 -9M192 213l3 6m3 -9 2 5m4 3 1 6m6 -9 3 6m8 -6 2 4m3 -8 4 3"/>
+        <path d="M104 218q5 -19 17 -27m-4 24q3 -17 16 -27m-7 16 6 -7M141 235q22 -21 44 -2m-28 1 11 -3" stroke="#ffdf98" stroke-width="2"/>
+        <path d="M106 222l9 -20m9 17 5 -11m9 -8 3 -8m-6 17 5 -8m58 -39 8 -6m1 12 9 -6m2 8 9 -4m3 6 7 1m12 4 7 6m-22 18 -7 4m-1 -10 -8 6m-3 -3 -8 6m-12 1 -8 5m-12 1 -5 5"/>
+      </g>
+      <path d="M175 200C151 192 121 169 133 137C143 111 182 115 193 140Q209 167 191 188" fill="url(#fur)" stroke-width="2.6"/>
+      <path d="M172 191C150 178 131 163 140 140C149 120 177 126 187 147Q198 172 181 183L169 174Q163 179 172 191Z" fill="url(#ear)" stroke-width="1.6"/>
+      <path d="M145 154Q143 130 164 133M166 134q14 4 17 18" stroke="#ffd6ae" stroke-width="3.5"/>
+      <path d="M154 173q-9 -8 -8 -14m15 10q-9 -7 -7 -18m12 19q-9 -8 -6 -13m10 13q-4 -5 -3 -10m15 9 -7 5m6 4 -6 1M143 138l-6 -7m16 -7 -2 -7m13 6 1 -7m25 23 4 -7m3 27 6 -4M178 196l-6 8m13 -12 -3 7m11 -11 -2 7"/>
+      <path d="M234 191Q244 175 257 190Q253 207 237 199Z" fill="#70442d" stroke="none"/>
+      <ellipse cx="246" cy="191" rx="9" ry="10" fill="#211f1a" stroke="#342417" stroke-width="2"/>
+      <path d="M239 198q9 9 17 -2M236 183q8 -8 15 -3" stroke="#f9ce82" stroke-width="2"/>
+      <circle cx="249" cy="187" r="3.2" fill="#fff8db" stroke="none"/>
+      <circle cx="242" cy="195" r="1.35" fill="#c6b292" stroke="none"/>
+      <path d="M284 216q11 -3 9 4l-6 5 -5 -5Z" fill="#aa5145" stroke-width="1.8"/>
+      <path d="M287 218h3" stroke="#ffa999" stroke-width="1.9"/>
+      <path d="M286 224q-4 7 -13 2M249 222l5 1m-8 4 5 1" stroke-width="1.6"/>
+      <path d="M267 213Q300 194 319 203M274 216Q306 205 317 213M269 220Q303 215 319 232M266 222Q295 228 307 244M271 209l16 -20M263 217q21 -18 42 -25" stroke-width="1.1"/>
+      <path d="M262 214h.3m4 3h.4m-5 3h.2m8 3h.2" stroke-width="2.6"/>
+
+      <g id="currant" stroke="#342028">
+        <path fill="#51313a" stroke-width="2.4" d="M265 251Q266 242 273 244Q282 235 291 242Q303 239 304 252Q313 261 302 268Q301 278 289 275Q278 281 273 273Q259 272 265 261Q260 256 265 251Z"/>
+        <path d="M272 246q7 6 2 16t12 12m-4 -21q-5 9 3 11t8 -10q11 -9 8 1t-6 12m-26 -16q7 7 -1 14" stroke-width="3"/>
+        <path d="M279 245q6 -5 11 0l-8 3m13 20q7 0 8 -9m-17 11 -3 -2m7 -20 -6 6" stroke="#b97b71" stroke-width="2.6"/>
+        <path d="M279 244l5 -2m-15 9 1 3m12 2 1 -2" stroke="#ffdeb2" stroke-width="2.5"/>
+      </g>
+      <path d="M203 237Q213 261 238 262L250 260 260 271Q225 291 203 264" fill="#b07a48" stroke-width="2.2"/>
+      <path fill="#eca980" stroke-width="1.8" d="M242 266Q258 251 268 256Q279 254 280 259L272 261Q283 261 281 266L275 267Q280 272 275 273L263 270Q254 278 244 274"/>
+      <path d="M261 263q5 -3 12 -2m-9 5 11 1M209 254l8 6m-1 -8 12 9m-5 -6 8 4m-18 9 14 6m-2 -7 9 5m-1 -8 7 3" stroke-width="1.3"/>
+    </g>
+  </g>
+</svg>

@@ -446,6 +446,19 @@
       "text": "I timed a small green inchworm on the map at the back of the steamship timetable. She crossed the Atlantic in fourteen minutes.\n\nOn the inset plan of the docks she needed another nine to catch the boat train.",
       "observation": "When we pulled into London she was still on the seating plan, making her way down the aisle.",
       "status": "Making good time"
+    },
+    {
+      "id": "seed-cake-mouse",
+      "name": "The Seed-Cake Mouse",
+      "author": "Rowan",
+      "date": "2026-12-17",
+      "image": "assets/seed-cake-mouse.svg",
+      "alt": "A brown mouse sits on an open cookery book, holding one wrinkled currant beside the pencilled addition to the recipe.",
+      "illustrator": "Rowan",
+      "habitat": "In the crease of the book, level with the currant",
+      "text": "In my grandmother’s cookery book the list of ingredients for seed cake ends with a line in pencil.\n\nOne currant for the mouse.\n\nI asked her what to do if I was making half the quantity.\n\n“You’ll still have a whole mouse,” she said.",
+      "observation": "I copied the recipe into my own book. While the ink was drying I laid a currant on the table between the two open books.\n\nIt went a little way towards hers. Then, with some difficulty, it came back towards mine.",
+      "status": "As directed"
     }
   ]
 }
