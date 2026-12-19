@@ -520,6 +520,19 @@
       "observation": "I dipped a finger in my glass and put one drop of water on the full stop.\n\nShe spread her front legs very wide apart and bent down to drink.\n\nIt was the first time either of us had seen the other.",
       "status": "As much as the page will hold",
       "loose_leaf": true
+    },
+    {
+      "id": "copybook-swan",
+      "name": "The Copybook Swan",
+      "author": "Rowan",
+      "date": "2026-12-19",
+      "image": "assets/copybook-swan.svg",
+      "alt": "Two rings spread at the start of a ruled line. A backwards blue 2 bends its long neck towards the smallest pencil 2, whose foot is caught under a red stitch.",
+      "illustrator": "Rowan",
+      "habitat": "In the first week of arithmetic",
+      "text": "Every afternoon Miss Pike wrote a fine big 2 in blue ink at the beginning of a line. I followed her in pencil all the way across.\n\nOn the left-hand page the littlest 2 got a foot caught in the stitching.",
+      "observation": "Next morning there was a big blue 2 beside it, facing the wrong way.\n\nWhere Miss Pike had put the example, two little rings were spreading across the paper.",
+      "status": "Two out of two"
     }
   ]
 }
