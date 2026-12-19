@@ -492,6 +492,20 @@
       "text": "At ten to six the librarian takes down the encyclopædia, volume by volume, and slides the two halves of the brass dachshund together.\n\nHe turns round three times and lies down.",
       "observation": "I was first in this morning. I asked for the volume containing Alaska.\n\nThe librarian bent down and had a look under the desk.\n\n“What would you like to know about Alaska?” she whispered.",
       "status": "In alphabetical order"
+    },
+    {
+      "id": "flip-book-hare",
+      "name": "The Flip-Book Hare",
+      "author": "Rowan",
+      "date": "2026-12-18",
+      "image": "assets/flip-book-hare.svg",
+      "alt": "On page 47 of a Latin grammar a brown hare with long black-tipped ears has lowered her nose to a carrot drawn in orange crayon.",
+      "illustrator": "Rowan",
+      "habitat": "At the foot of the third declension",
+      "text": "My father drew a hare in the bottom corner of every right-hand page of his Latin grammar. Let the pages slip past your thumb and she comes out of a furrow, clears a five-barred gate and disappears into a wood.\n\nIt used to take her a little under two seconds.",
+      "observation": "My daughter has drawn a carrot on page forty-seven.\n\nMy thumb sticks there now.\n\n“You can go on when the crunching stops,” she said.",
+      "status": "A little longer on page 47",
+      "loose_leaf": true
     }
   ]
 }

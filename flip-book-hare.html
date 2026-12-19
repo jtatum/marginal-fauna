@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Flip-Book Hare · A loose leaf from Marginal Fauna</title>
+<meta name="description" content="Follow a hare across nineteen right-hand pages of a Latin grammar. Print a pocket flip-book on one sheet.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/flip-book-hare.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#f3efe5; color:#343429; font:18px/1.45 Baskerville,Georgia,serif }
+  main { margin:auto; max-width:752px; text-align:center; padding:clamp(14px,4vw,36px) }
+  h1 { font:normal clamp(30px,6.8vw,52px)/1.1 Baskerville,Georgia,serif; letter-spacing:-.03em; margin:9px 0 24px }
+  p, fieldset { margin:0 }
+  .kicker { color:#92452b; font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.15em; text-transform:uppercase }
+  fieldset { padding:0; border:0; min-width:0 }
+  .ink { position:absolute; width:0; height:0; overflow:hidden }
+  input, legend { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  label { display:inline-flex; align-items:center; font-size:clamp(15px,3vw,18px); min-height:44px; padding:6px clamp(7px,2vw,18px);
+          border:1px solid #9d8965; border-radius:3px; cursor:pointer; color:#264f42 }
+  label:hover { background:#eae1c9 }
+  input:checked + label { background:#2b5147; color:white; border-color:#2b5147 }
+  input:focus-visible + label, a:focus-visible { outline:3px solid #9c4527; outline-offset:3px }
+  .window { width:100%; aspect-ratio:2; overflow:hidden; margin:24px 0;
+            background:#fff8e2; border-radius:2px 6px 6px 2px; outline:1px solid #b4996b;
+            box-shadow:0 3px #f3e2bb, 0 4px #b99c72, 0 7px #f7e7c5, 0 8px #b99c72, 0 12px #284e43, 0 16px 20px #66442922 }
+  .strip { height:100%; display:grid; grid-auto-rows:100%; grid-template-columns:100% }
+  .strip svg { display:block; width:100%; height:100% }
+  .binding { display:none }
+  .line { min-height:3em; font-size:clamp(17px,3vw,21px); font-style:italic; margin:auto; max-width:47ch }
+  .line span { display:none }
+  #furrow:checked ~ .line .first, #gate:checked ~ .line .middle, #wood:checked ~ .line .last { display:block }
+  aside { border-top:1px solid #bdb096; padding-top:18px; margin:16px auto 18px; max-width:58ch; font-size:16px }
+  aside p { margin:6px 0 }
+  footer { font-size:16px }
+  a { color:#853e25; text-underline-offset:4px }
+  @media screen {
+    #gate:checked ~ .window .strip { transform:translateY(-1200%) }
+    #wood:checked ~ .window .strip { transform:translateY(-1800%) }
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    #gate:checked ~ .window .strip { animation:over 1.2s steps(12) }
+    #wood:checked ~ .window .strip { animation:away .6s steps(6) }
+    @keyframes over { from {transform:translateY(0)} to {transform:translateY(-1200%)} }
+    @keyframes away { from {transform:translateY(-1200%)} to {transform:translateY(-1800%)} }
+  }
+  @page { size:portrait; margin:10mm }
+  @media print {
+    body { background:white }
+    main { display:flex; flex-direction:column; padding:0; max-width:none }
+    header { order:-2 }
+    h1 { font-size:16pt; margin:0 0 1mm }
+    .kicker { font-size:8pt }
+    aside { order:-1; margin:0 auto 3mm; padding:0; border:0; max-width:172mm; font:10pt/1.24 Georgia,serif }
+    aside p { margin:0 }
+    label, input, .line, footer, .screen { display:none }
+    .window { width:180mm; aspect-ratio:auto; background:white; margin:auto; box-shadow:none; outline:none; overflow:visible }
+    .strip { height:auto; grid-template-columns:repeat(3,60mm); grid-auto-rows:30mm; outline:.2mm dashed #6b614a }
+    .strip svg { outline:.16mm dashed #6b614a; outline-offset:-.08mm }
+    .strip .binding { display:block; grid-column:span 2 }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>The Flip-Book Hare</h1>
+  </header>
+
+  <svg class="ink" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <g id="oak" fill="#94a16c" stroke="#40563e" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M-6 0L-4 -63L-23 -92L-3 -73L0 -115L6 -66L20 -81L4 -53L8 0Z" fill="#8b6040"/>
+        <path d="M-12 -74Q-40 -61 -37 -87Q-54 -91 -41 -112Q-50 -127 -27 -138Q-23 -165 -4 -158Q19 -184 26 -145Q47 -143 37 -119Q53 -101 36 -96Q43 -71 19 -76Q9 -56 -12 -74Z"/>
+        <path d="M-30 -100Q-37 -120 -17 -121Q-24 -137 -9 -140M12 -148Q24 -145 20 -128M9 -89Q23 -83 29 -99" fill="none" stroke="#506641"/>
+        <path d="M-18 -93L-3 -73M2 -69L14 -100M-4 -82L-1 -119M-1 -105L-11 -112M-2 -12L0 -48" fill="none"/>
+      </g>
+      <g id="field" fill="none" stroke="#786747" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M41 10V230M45 10V230" stroke="#b69061" stroke-width="1"/>
+        <path d="M56 151Q100 127 174 139Q255 101 330 138Q360 116 462 120V187H56Z" fill="#eeebcc" stroke="#abb287"/>
+        <path d="M62 161Q142 131 247 147T456 149M246 122L278 124M264 127L286 130" stroke="#b3b98d"/>
+        <path d="M56 188Q187 177 330 186L464 186V198H56Z" stroke="none" fill="#d6d2a4"/>
+        <path d="M56 190L145 187M92 194L173 191M182 190H317M297 193L400 188M62 199L115 196M360 197L454 193"/>
+        <g fill="#b28758" stroke="#68462f" stroke-width="1.5">
+          <path d="M183 136H239V141H183ZM183 147H239V151H183ZM183 157H239V161H183ZM183 167H239V171H183ZM183 177H239V181H183Z"/>
+          <path d="M183 177L237 135L240 139L185 182Z"/>
+          <path d="M178 188V129L182 125L187 129V188ZM234 188V129L239 125L243 129V188Z"/>
+        </g>
+        <path d="M171 188L164 181L174 185L171 172M244 188L252 175L249 185L258 181M130 190L126 179L134 187L141 182M344 189L351 183" stroke="#5a7142" stroke-width="2"/>
+        <use href="#oak" transform="translate(410 185) scale(.78)"/>
+        <use href="#oak" transform="translate(439 189) scale(.65 .92)"/>
+      </g>
+      <g id="hedge" stroke="#505e39" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M373 191Q362 179 380 174Q372 156 389 159Q386 139 400 144Q403 123 420 134Q435 118 440 146Q463 145 456 166Q476 181 457 191Z" fill="#738454"/>
+        <path d="M376 190L384 181L390 184M395 168Q403 153 415 165M427 182L441 177M412 151L418 143L424 146M449 167L452 164" fill="none" stroke="#b7bb81" stroke-width="2.6"/>
+        <path d="M60 187L56 175L68 183L64 166L75 182L82 174L80 185Q103 180 112 189Z" fill="#998354"/>
+      </g>
+      <g id="rabbit" fill="#b47843" stroke="#422d22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-21 -5Q-30 -14 -39 -9Q-34 4 -24 3" fill="#fff1ce"/>
+        <path d="M-25 8Q-31 -13 -15 -18Q-3 -24 16 -13L26 -12L23 7Q9 16 -8 13Z"/>
+        <path d="M-7 10Q9 14 21 2L22 6Q10 17 -7 12" stroke="none" fill="#ffeab9"/>
+        <path d="M-16 -12L-11 -14M-6 -14L0 -13M3 -10L9 -8" stroke="#f8ce88" stroke-width="1.8"/>
+      </g>
+      <g id="head" stroke="#402a20" stroke-width="2" fill="#ba7a41" stroke-linejoin="round">
+        <path d="M-6 -7Q-34 -41 -26 -44Q-18 -45 0 -11M-8 -6Q-45 -28 -39 -34Q-33 -41 -2 -12"/>
+        <path d="M-30 -37Q-34 -51 -20 -41L-25 -40L-23 -36ZM-32 -26Q-50 -37 -33 -36L-36 -33L-31 -33Z" fill="#37271c" stroke="none"/>
+        <path d="M-31 -30L-10 -15M-24 -37L-9 -16" stroke="#e6ab85" fill="none" stroke-width="2.7"/>
+        <path d="M-10 4Q-14 -13 -1 -13Q8 -15 13 -5L22 2Q22 9 9 10L-3 8"/>
+        <path d="M1 4L17 1L20 6Q11 12 1 4" stroke="none" fill="#ffedc8"/>
+        <circle cx="6" cy="-4" r="3.3" fill="#31231e" stroke="none"/>
+        <circle cx="7" cy="-5" r="1" fill="white" stroke="none"/>
+        <path d="M19 2H22L21 4Z" fill="#512e22"/>
+      </g>
+      <g id="feet" fill="#b57a43" stroke="#462e20" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-22 -8Q-34 15 -17 21L6 21Q9 15 -12 14Q1 8 -4 -6Q-10 -16 -18 -11"/>
+        <path d="M14 5L20 21H42Q44 15 28 15L24 3"/>
+      </g>
+      <g id="rest">
+        <use href="#rabbit"/><use href="#feet"/>
+        <use href="#head" transform="translate(24 -13) rotate(-9)"/>
+      </g>
+      <g id="nibble">
+        <use href="#rabbit"/><use href="#feet"/>
+        <use href="#head" transform="translate(27 3) rotate(34)"/>
+      </g>
+      <g id="spring">
+        <use href="#rabbit"/>
+        <path d="M-18 -11Q-32 -6 -26 8L-33 20H-15Q-7 17 -21 15L-9 9Q4 1 -10 -9M12 5L23 14L42 9Q44 4 30 6L21 2" fill="#b57943" stroke="#432c1e" stroke-width="2.2"/>
+        <use href="#head" transform="translate(27 -12) rotate(7)"/>
+      </g>
+      <g id="bound" fill="#af6e3b" stroke="#422d22" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-17 -2L-42 6L-57 3Q-61 9 -42 13L-18 11M16 7L45 17L53 16Q55 12 44 11L23 2" fill="#80502d"/>
+        <use href="#rabbit" transform="scale(1.15 .88)"/>
+        <path d="M-18 -12Q-33 -12 -35 1L-60 7Q-67 13 -46 12L-22 10Q-5 10 -9 -4M14 3Q18 14 30 11L61 6Q62 1 46 2L28 3"/>
+        <use href="#head" transform="translate(34 -12) rotate(-20)"/>
+      </g>
+      <g id="tuck" fill="#b47843" stroke="#422d22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-15 -5L-30 14L-17 20Q-11 21 -10 17L-20 12L-12 5M13 8L25 16L41 12L40 8" fill="#87532e"/>
+        <use href="#rabbit" transform="scale(1.09 .94)"/>
+        <path d="M-14 -13Q-27 -12 -30 5L-43 10Q-47 16 -34 15L-17 12Q-3 10 -7 -5M14 4Q16 14 26 12L45 5Q47 1 40 2L26 6"/>
+        <use href="#head" transform="translate(31 -11) rotate(-14)"/>
+      </g>
+      <g id="land">
+        <use href="#rabbit"/>
+        <path d="M-17 -12Q-29 -11 -29 5L-44 5Q-50 11 -31 13L-13 14Q0 7 -8 -7M12 6L30 26L40 27Q46 22 36 20L24 1" fill="#b57841" stroke="#422d22" stroke-width="2.2" stroke-linejoin="round"/>
+        <use href="#head" transform="translate(24 -10) rotate(-6)"/>
+      </g>
+      <g id="root" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M351 184L370 174L373 182Z" stroke="#b64721" fill="#e67a27" stroke-width="2"/>
+        <path d="M371 175L376 167M372 177L381 173M372 178L378 179" stroke="#47743b" stroke-width="2.6"/>
+      </g>
+    </defs>
+  </svg>
+
+  <fieldset>
+    <legend>Choose a passage of the hare’s run</legend>
+    <input type="radio" name="run" id="furrow" checked><label for="furrow">Furrow</label>
+    <input type="radio" name="run" id="gate"><label for="gate">To page 47</label>
+    <input type="radio" name="run" id="wood"><label for="wood">Into the wood</label>
+    <div class="window" aria-hidden="true">
+      <div class="strip">
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="91" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#rest" transform="translate(91 168) rotate(0)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">23</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="105" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#spring" transform="translate(105 165) rotate(-6)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">25</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="121" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#spring" transform="translate(121 153) rotate(-20)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">27</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="136" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#tuck" transform="translate(136 125) rotate(-28)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">29</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="153" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#bound" transform="translate(153 100) rotate(-20)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">31</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="180" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#bound" transform="translate(180 86) rotate(-9)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">33</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="207" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#bound" transform="translate(207 80) rotate(0)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">35</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="234" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#bound" transform="translate(234 85) rotate(11)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">37</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="258" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#tuck" transform="translate(258 101) rotate(18)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">39</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="284" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#land" transform="translate(284 123) rotate(20)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">41</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="298" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#land" transform="translate(298 154) rotate(14)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">43</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="302" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#rest" transform="translate(302 168) rotate(0)"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">45</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="302" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#nibble" transform="translate(302 168) rotate(0)"/>
+          <use href="#root" x="-9"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">47</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="308" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#rest" transform="translate(308 168) rotate(0)"/>
+          <path d="M349 184l3 1m7 -3l2 -1" stroke="#cd5c22" stroke-width="4" stroke-linecap="round"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">49</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="327" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#spring" transform="translate(327 163) rotate(-9)"/>
+          <path d="M349 184l3 1m7 -3l2 -1" stroke="#cd5c22" stroke-width="4" stroke-linecap="round"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">51</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="350" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#bound" transform="translate(350 140) rotate(-12)"/>
+          <path d="M349 184l3 1m7 -3l2 -1" stroke="#cd5c22" stroke-width="4" stroke-linecap="round"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">53</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="379" cy="188" rx="29" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#tuck" transform="translate(379 133) rotate(0)"/>
+          <path d="M349 184l3 1m7 -3l2 -1" stroke="#cd5c22" stroke-width="4" stroke-linecap="round"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">55</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <ellipse cx="411" cy="188" rx="38" ry="3.5" fill="#7d6442" opacity=".38"/>
+          <use href="#land" transform="translate(411 149) rotate(10)"/>
+          <path d="M349 184l3 1m7 -3l2 -1" stroke="#cd5c22" stroke-width="4" stroke-linecap="round"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">57</text>
+        </svg>
+        <svg viewBox="0 0 480 240">
+          <use href="#field"/>
+          <path d="M349 184l3 1m7 -3l2 -1" stroke="#cd5c22" stroke-width="4" stroke-linecap="round"/>
+          <use href="#hedge"/>
+          <text x="252" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#803d2a">59</text>
+        </svg>
+        <svg class="binding" viewBox="0 0 960 240" font-family="Georgia,serif" text-anchor="middle" fill="#324c3a">
+          <path d="M480 0V240" stroke="#745d41" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <path d="M21 21H455V219H21ZM505 21H939V219H505ZM511 27H933V213H511Z" fill="none" stroke="#48634b" stroke-width="2"/>
+          <use href="#root" transform="translate(-230 -135) scale(1.28)"/>
+          <text x="238" y="137" font-size="21" font-style="italic">Allow a little longer on page 47.</text>
+          <text x="238" y="182" font-size="16">jtatum.github.io/marginal-fauna/</text>
+          <use href="#bound" transform="translate(722 90) scale(1.13)"/>
+          <text x="722" y="153" font-size="34">The Flip-Book Hare</text>
+          <text x="722" y="188" font-size="19" letter-spacing="2">MARGINAL FAUNA · ROWAN</text>
+        </svg>
+      </div>
+    </div>
+    <p class="line" aria-live="polite">
+      <span class="first">Page 23. Two black tips rise out of the furrow.</span>
+      <span class="middle">Page 47. Over the gate and straight to the carrot.</span>
+      <span class="last">Page 59. Two orange crumbs beside the hedge.</span>
+    </p>
+  </fieldset>
+  <aside>
+    <p class="kicker">A pocket edition</p>
+    <p><span class="screen">Print this page on one side of a sheet of A4 or Letter paper. </span>Cut along the dashes. Keep the two cover panels together. Stack the nineteen pictures face up with 23 on top and 59 underneath. Fold the cover round the left edge at the dotted line. Clip the spine, open the cover and let the right edges slip past your thumb.</p>
+  </aside>
+  <footer><a href="./#flip-book-hare">Return to the field note</a></footer>
+</main>
+</body>
+</html>
