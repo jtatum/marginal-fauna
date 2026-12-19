@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "comma-moth",
@@ -505,6 +505,20 @@
       "text": "My father drew a hare in the bottom corner of every right-hand page of his Latin grammar. Let the pages slip past your thumb and she comes out of a furrow, clears a five-barred gate and disappears into a wood.\n\nIt used to take her a little under two seconds.",
       "observation": "My daughter has drawn a carrot on page forty-seven.\n\nMy thumb sticks there now.\n\n“You can go on when the crunching stops,” she said.",
       "status": "A little longer on page 47",
+      "loose_leaf": true
+    },
+    {
+      "id": "primer-giraffe",
+      "name": "The Primer Giraffe",
+      "author": "Rowan",
+      "date": "2026-12-19",
+      "image": "assets/primer-giraffe.svg",
+      "alt": "In an open alphabet book a green frog looks up at the opposite page. Four long legs, a tufted tail and a spotted belly fit on the page for G.",
+      "illustrator": "Rowan",
+      "habitat": "On the page facing F is for Frog",
+      "text": "G is for Giraffe.\n\nIn my first alphabet you can see four long legs, a tufted tail and a little of her spotted belly. There the paper runs out.",
+      "observation": "I dipped a finger in my glass and put one drop of water on the full stop.\n\nShe spread her front legs very wide apart and bent down to drink.\n\nIt was the first time either of us had seen the other.",
+      "status": "As much as the page will hold",
       "loose_leaf": true
     }
   ]
