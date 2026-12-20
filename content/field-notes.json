@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "entries": [
     {
       "id": "comma-moth",
@@ -547,6 +547,19 @@
       "observation": "The black ink rose in a neat little heap in the margin.\n\nI put in the O. A small pink nose came up through it.\n\nI rubbed it out and drew him a bigger one.",
       "status": "One Down, four letters",
       "loose_leaf": true
+    },
+    {
+      "id": "dressmakers-hedgehog",
+      "name": "The Dressmaker’s Hedgehog",
+      "author": "Rowan",
+      "date": "2026-12-20",
+      "image": "assets/dressmakers-hedgehog.svg",
+      "alt": "A hedgehog stands on a green pattern book with his paws held out. A single red-headed pin fastens his silk waistcoat. The bride holds up the matching hem with her fingers.",
+      "illustrator": "Rowan",
+      "habitat": "On the worktable, under the tissue paper",
+      "text": "The hedgehog on the cover of Aunt Vi’s pattern book gets smaller and smaller as a fitting goes on.\n\nMy sister’s wedding dress took every pin he had.",
+      "observation": "I cut him a waistcoat from the little half-moon of silk that came out of the neck.\n\nAll through his first fitting the bride stood on a kitchen chair holding up one side of her hem.\n\nWe needed the pin.",
+      "status": "Made to measure"
     }
   ]
 }
