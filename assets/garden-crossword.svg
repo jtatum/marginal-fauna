@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440" fill="none" stroke="#393326" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Crossword Mole</title>
+  <desc>On the gardening page a little black mole has pushed his nose and one broad pink paw through the pencilled O where SOIL crosses MOLE. A heap of ink lies under the peas.</desc>
+  <view id="small" viewBox="600 0 120 120"/>
+  <view id="large" viewBox="720 0 120 120"/>
+  <view id="heap" viewBox="600 120 120 48"/>
+  <defs>
+    <linearGradient id="paper" x2=".93" y2=".15">
+      <stop stop-color="#e6d5b0"/><stop offset=".08" stop-color="#fcf3d8"/><stop offset=".55" stop-color="#fff8e4"/>
+      <stop offset=".62" stop-color="#efe0bf"/><stop offset=".66" stop-color="#fff4d5"/><stop offset="1" stop-color="#e6d1a4"/>
+    </linearGradient>
+    <linearGradient id="fur" x1=".2" y1=".05" x2=".76" y2=".9">
+      <stop stop-color="#8a8070"/><stop offset=".3" stop-color="#5f5953"/><stop offset=".7" stop-color="#423b36"/><stop offset="1" stop-color="#241f1b"/>
+    </linearGradient>
+    <linearGradient id="skin" x1=".4" y1=".15" x2=".6" y2=".98">
+      <stop stop-color="#ffccab"/><stop offset=".55" stop-color="#e79478"/><stop offset="1" stop-color="#a4574d"/>
+    </linearGradient>
+    <pattern id="type" width="61" height="21" patternUnits="userSpaceOnUse">
+      <path d="M0 3H18M22 3H29M33 3H55M58 3H61M0 10H8M12 10H35M39 10H49M53 10H61M0 17H30M34 17H40M44 17H61" stroke="#60533f" stroke-width="2.8"/>
+    </pattern>
+    <g id="soil" fill="#312b23" stroke="none">
+      <path d="M4 36l15-4 7-10 8 1 8-11 9 1 7-8 11 4 2 6 11 2 6 8 8-1 7 10 14 3Q53 44 4 36Z"/>
+      <path d="M9 24h6v6H9zM24 41h4v4h-4zM83 9l4-2 2 4-4 2zM109 30h4v4h-4zM29 13l5 1-1 5-5-1z"/>
+      <path d="M32 30l4-4m9-5 5-4m6-2 4-4m-21 22 5-6m9 4 3-6m6-5 3-3m-1 13 2-3m10 5 4-5m-2-6 4 1m9 9 1-2" stroke="#fff5dc" stroke-width="2.2"/>
+    </g>
+    <g id="letter" stroke="#354b58">
+      <path d="M64 8C16 3-9 98 46 110C106 123 123 1 64 8Z" fill="#251f1d" stroke-width="6"/>
+      <path d="M42 112C8 104 8 54 29 27M73 105C104 88 113 31 86 11M25 58C27 34 39 18 60 12" stroke-width="1.8"/>
+    </g>
+    <g id="nose" stroke-width="1.8">
+      <path d="M38 65C39 51 72 45 76 60Q79 69 59 81Q41 79 38 65Z" fill="url(#skin)"/>
+      <path d="M43 62Q46 57 55 56" stroke="#ffdfbe" stroke-width="2.7"/>
+      <path d="M58 74V80M55 70L53 67M60 69L61 65" stroke="#ac584a" stroke-width="1.3"/>
+      <ellipse cx="49" cy="67" rx="4" ry="2.8" fill="#6e3c34"/>
+      <ellipse cx="66" cy="64" rx="4" ry="2.8" fill="#6e3c34"/>
+    </g>
+    <g id="visitor" stroke-width="2" stroke="#2c231e">
+      <use href="#letter"/>
+      <path d="M17 77Q12 58 26 41L22 42L32 31L29 30L43 25L39 22L56 20L52 16L67 19L66 16Q90 18 95 43L98 38L98 52L101 50Q100 88 77 100Q48 119 17 77Z" fill="url(#fur)"/>
+      <path d="M31 59Q42 77 50 54Q57 38 68 53Q78 66 87 51C86 88 67 96 55 96Q34 91 31 59Z" fill="#a48971" stroke="none"/>
+      <path d="M25 51l5-8m2-4 5-5m-3 12 9-13m1 7 4-9m3 4 6-11m-2 17 6-11m5 8 1-11m8 8-2-9m9 7 3 6M23 61l-1 7m6-9 1 7M94 53l-2 9M86 75l-6 9M44 80l5 7m25-10-3 6m-17 8 3 3" stroke="#c7b298" stroke-width="1.55"/>
+      <path d="M38 41l-5 9m16-9 1 7m21-7 2 6m14-4 2 6M25 69l4 6m60-13-1 7m-6 13-6 8m-28 3 6 7m7 1 6-5" stroke-width="1.6"/>
+      <circle cx="40" cy="53" r="5" fill="#171916"/><circle cx="79" cy="48" r="5" fill="#171916"/>
+      <path d="M38 51h1m38-5h1" stroke="#fff8db" stroke-width="2.4"/>
+      <path d="M50 79Q56 88 66 78" stroke-width="2"/>
+      <g stroke-width="1.4">
+        <path d="M40 70Q19 57 6 55M39 73L2 71M42 77L13 84M75 65Q92 52 113 51M77 69L117 65M75 73Q93 71 112 80" stroke="#211d1b"/>
+        <path d="M38 68L23 60M42 75L19 79M74 63L95 52M77 68L96 64" stroke="#fde6bb"/>
+      </g>
+      <use href="#nose"/>
+      <path d="M9 93Q11 80 21 79Q32 77 42 89Q48 96 42 100L35 98L29 103L22 102L14 99Z" fill="url(#skin)"/>
+      <path d="M10 92Q7 97 11 104L16 94Q13 89 10 92ZM17 95Q13 101 17 109L23 96Q20 93 17 95ZM25 97Q21 105 26 113L31 98Q28 94 25 97ZM33 95Q31 104 36 109L39 96Q36 92 33 95ZM41 91L47 98Q48 91 41 87" fill="#f9dfac" stroke-width="1.55"/>
+      <path d="M17 84Q25 80 31 86M21 90L23 86M28 91L29 88M36 90L35 87" stroke="#a35b48" stroke-width="1.4"/>
+    </g>
+    <g id="pea" stroke="#3a4a2b">
+      <circle r="10" fill="#93a658" stroke-width="1.9"/>
+      <path d="M-6 -3Q-5 -7 1 -7" stroke="#e7e4a2" stroke-width="2.3"/>
+      <path d="M7 2L3 7M3 3L1 6"/>
+    </g>
+  </defs>
+  <g transform="translate(600 0)">
+    <use href="#letter" transform="translate(29 22) scale(.52 .63)"/>
+    <path d="M43 61Q40 34 59 36Q76 36 72 59L58 70Z" fill="#8c7664"/>
+    <use href="#nose" transform="translate(8 4) scale(.87)"/>
+  </g>
+  <use href="#visitor" x="720"/>
+  <use href="#soil" x="600" y="120"/>
+  <g transform="rotate(-4 300 220)">
+    <path d="M46 379L59 408L566 395L577 66L477 80Z" fill="#805e34" stroke="none" opacity=".14"/>
+    <path d="M40 52L552 60L564 380L365 394L47 389Z" fill="#c2a67e" stroke-width="2.3"/>
+    <path d="M45 56L555 47L560 373L373 389L46 384Z" fill="#f5e5c7" stroke-width="1.9"/>
+    <path d="M38 43L354 37L556 50L551 370L365 384L37 379Z" fill="url(#paper)" stroke-width="2.6"/>
+    <path d="M350 42L366 382M355 42L370 382M361 42L375 381" stroke="#b4976d" opacity=".5"/>
+    <path d="M53 58H334M53 63H334M53 82H334M55 363H335M386 66L536 73M392 333L535 325M392 338L535 330" stroke-width="1.5"/>
+    <path d="M57 73H122M134 73H213M224 73H260M271 73H331" stroke-width="5" opacity=".6"/>
+    <g transform="translate(66 95)" stroke="#2d3027">
+      <path d="M0 0H256V256H0Z" fill="#fffbeb" stroke-width="3"/>
+      <path d="M0 0H64V64H0ZM128 0H192V64H128ZM0 128H64V192H0ZM128 128H192V192H128Z" fill="#34362e"/>
+      <path d="M64 0V256M128 0V256M192 0V256M0 64H256M0 128H256M0 192H256" stroke-width="2"/>
+      <path d="M0 0H256V256H0Z" stroke-width="3"/>
+      <g font-family="Georgia,serif" font-size="15" fill="#2e302a" stroke="none" font-weight="bold">
+        <text x="68" y="17">1</text><text x="196" y="17">2</text><text x="4" y="80">3</text><text x="4" y="208">4</text>
+      </g>
+      <g stroke="#394f59" stroke-width="4.5">
+        <path d="M79 43L87 10L97 34L113 8L111 42M47 84C26 65 13 93 33 99C56 106 32 126 19 112M153 77L174 76M166 78L158 114M146 115H170M217 77L211 114H239M85 149L82 182L108 181M109 208L87 210L81 244L106 243M85 226H104"/>
+      </g>
+      <use href="#visitor" transform="translate(34 34) scale(1.04)"/>
+    </g>
+    <g transform="translate(381 83) rotate(2)">
+      <text x="78" y="14" font-family="Georgia,serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#34362e" stroke="none">GARDENING</text>
+      <path d="M4 23H153M4 26H153" stroke-width="1.4"/>
+      <path d="M119 75Q134 27 147 59C151 74 134 69 141 58M121 61Q122 41 100 37" stroke="#536136" stroke-width="2.3"/>
+      <path d="M124 62C129 30 89 47 74 33C75 57 95 64 124 62Z" fill="#769358" stroke-width="2"/>
+      <path d="M121 60L87 43M112 56L109 48M102 51L100 47M105 53L94 54" stroke="#334f30" stroke-width="1.5"/>
+      <path d="M7 117C60 118 57 40 126 61C128 94 69 144 7 117Z" fill="#7f9a52" stroke-width="2.4"/>
+      <path d="M12 117C57 109 74 55 123 64Q73 135 12 117Z" fill="#e3d786" stroke="#37452c" stroke-width="1.9"/>
+      <use href="#pea" x="44" y="111" transform="translate(8 17) scale(.82)"/>
+      <use href="#pea" x="62" y="102"/><use href="#pea" x="79" y="90"/><use href="#pea" x="96" y="77"/>
+      <path d="M13 118Q80 134 122 66Q91 128 13 118Z" fill="#9caa55" stroke-width="1.7"/>
+      <path d="M4 143H154V179H4ZM4 186H70V232H4ZM80 186H154V218H80Z" stroke="none" fill="url(#type)" opacity=".68"/>
+      <path d="M4 136H155M76 185V234" stroke="#695d48"/>
+    </g>
+    <use href="#soil" transform="translate(396 322) scale(1.06)"/>
+  </g>
+</svg>

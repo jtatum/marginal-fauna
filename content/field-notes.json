@@ -533,6 +533,20 @@
       "text": "Every afternoon Miss Pike wrote a fine big 2 in blue ink at the beginning of a line. I followed her in pencil all the way across.\n\nOn the left-hand page the littlest 2 got a foot caught in the stitching.",
       "observation": "Next morning there was a big blue 2 beside it, facing the wrong way.\n\nWhere Miss Pike had put the example, two little rings were spreading across the paper.",
       "status": "Two out of two"
+    },
+    {
+      "id": "garden-crossword",
+      "name": "The Crossword Mole",
+      "author": "Rowan",
+      "date": "2026-12-19",
+      "image": "assets/garden-crossword.svg",
+      "alt": "On the gardening page a little black mole has pushed his nose and one broad pink paw through the pencilled O where SOIL crosses MOLE. A heap of ink lies under the peas.",
+      "illustrator": "Rowan",
+      "habitat": "On the gardening page of the evening paper",
+      "text": "One Down wanted four letters. There was a black square where the second one ought to go.\n\nI took the rubber off the end of my pencil.\n\n“Give him a minute,” said Dad.",
+      "observation": "The black ink rose in a neat little heap in the margin.\n\nI put in the O. A small pink nose came up through it.\n\nI rubbed it out and drew him a bigger one.",
+      "status": "One Down, four letters",
+      "loose_leaf": true
     }
   ]
 }

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; form-action 'none'">
+<title>The little crossword · Marginal Fauna</title>
+<meta name="description" content="Four garden clues and a loose black square. Solve the evening paper’s little crossword or print a copy to fold.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/garden-crossword.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#e8e1d0; color:#292e25; font:18px/1.45 Georgia,serif }
+  main { margin:clamp(0px,4vw,46px) auto; max-width:790px; padding:clamp(16px,4vw,40px);
+         background:#fff9e9; box-shadow:0 5px 25px #5841231a }
+  h1, p, h2 { margin:0 }
+  header, footer { display:flex; justify-content:space-between; gap:12px; border-block:3px double;
+                   padding:8px 0; font:600 12px/1.4 'Avenir Next',sans-serif; letter-spacing:.09em; text-transform:uppercase }
+  h1 { text-align:center; font-size:clamp(30px,6vw,50px); font-weight:normal; letter-spacing:-.04em;
+       margin:18px 0 8px; line-height:1.1 }
+  .intro { margin:0 auto 24px; max-width:46ch; text-align:center; font-size:16px }
+  .puzzle { display:grid; grid-template-columns:1fr 1.1fr; align-items:center; gap:5% }
+  .board { width:min(100%,314px); margin:auto }
+  .grid { border:2px solid #292e25; display:grid; grid-template-columns:repeat(4,1fr);
+          grid-template-rows:repeat(4,1fr); aspect-ratio:1; background:#292e25; gap:2px }
+  .cell { display:grid; place-items:center; position:relative; background:#fffbef;
+          font:italic clamp(30px,4.5vw,38px)/1 Georgia,serif; color:#374d59 }
+  .cell b { position:absolute; left:4px; top:2px; color:#292e25; font:bold 13px Georgia,serif }
+  .cell span, .heap { visibility:hidden }
+  .heap { display:block; width:30%; height:auto; margin:0 0 0 8% }
+  .visitor { display:none; position:absolute; inset:0; width:100%; height:100% }
+  .switch { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  .tile { cursor:pointer; position:relative }
+  #lift + span { position:absolute; inset:0 }
+  #lift:not(:checked) + span { visibility:visible; background:#292e25 }
+  #lift:not(:checked) + span::after { content:""; position:absolute; right:0; bottom:0;
+      border:8px solid transparent; border-right-color:#eee0be; border-bottom-color:#eee0be }
+  .tile:hover, .tile:focus-within, #lift:focus-visible + span, .tile:hover #lift:not(:checked) + span { outline:3px solid #ba602b; outline-offset:-3px }
+  form:has(#lift:checked) .heap { visibility:visible }
+  form:has(#lift:not(:checked)) .tile .letter { display:none }
+  .clues { display:grid; gap:14px }
+  h2 { font-weight:normal; font-size:19px; font-style:italic; border-bottom:1px solid #afa991; padding-bottom:2px }
+  .clue { display:grid; grid-template-columns:auto 1fr 5.2em; align-items:center; gap:9px;
+          padding:8px 0; font-size:16px; line-height:1.3; cursor:text }
+  .clue b { color:#854127; font-size:.9em }
+  input[type=text] { font:20px/1.4 Georgia,serif; width:100%; border:1px solid #948870; border-radius:2px; padding:6px 2px 6px 6px;
+                     background:#fffdf4; letter-spacing:.13em; text-transform:uppercase; color:#374d59; text-align:center }
+  input[type=text]:valid { border-bottom:3px solid #426757; padding-bottom:4px }
+  input[type=text]:invalid:not(:placeholder-shown):not(:focus) { border-bottom:3px dashed #994127; padding-bottom:4px }
+  :where(input[type=text],button,a):focus-visible, #more:focus-visible + label { outline:3px solid #9c4b22; outline-offset:3px }
+  .reading { text-align:center; font-style:italic; margin:12px auto; max-width:48ch; min-height:2.9em }
+  .reading span, .grow, .less, .paper { display:none }
+  .reading .retry { color:#853e29; font-size:16px }
+  .actions { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:12px; margin-bottom:22px }
+  button, .grow label { background:none; font:600 15px/1.35 'Avenir Next',sans-serif; padding:11px 13px;
+                       border:1px solid #375147; border-radius:3px; cursor:pointer; color:#264d3e }
+  .grow label { display:block; background:#375147; color:white }
+  button:hover { background:#e9eddf }
+  a { color:#853e29; text-underline-offset:3px }
+  @media screen {
+    form:has(#a3:valid) .across3, form:has(#a4:valid) .across4,
+    form:has(#d1:valid) .down1, form:has(#d2:valid) .down2 { visibility:visible }
+    form:has(#a3:focus) .cell:has(.across3), form:has(#a4:focus) .cell:has(.across4),
+    form:has(#d1:focus) .cell:has(.down1), form:has(#d2:focus) .cell:has(.down2) { background-color:#e6ecd9 }
+    form:has(input[type=text]:invalid:not(:placeholder-shown):not(:focus)) .retry { display:block }
+    form:has(#lift:not(:checked)) .waiting, form:invalid:has(#lift:checked) .digging,
+    form:valid:has(#more:not(:checked)) .peek, form:valid:has(#more:checked) .out,
+    #more:checked + label .less { display:inline }
+    form:valid .grow, form:valid:has(#more:not(:checked)) .small, form:valid:has(#more:checked) .large { display:block }
+    form:valid .tile .letter, #more:checked + label .bigger { display:none }
+  }
+  @media screen and (max-width:685px) {
+    main { margin:0 auto }
+    .puzzle { display:block }
+    .board { width:min(100%,250px) }
+    .clues { gap:7px; max-width:410px; margin:auto }
+    .clue { padding:5px 0; font-size:16px }
+    header, footer { font-size:10px; letter-spacing:.05em }
+    .intro, .reading { font-size:16px; margin-bottom:12px }
+    h2 { font-size:17px }
+  }
+  @media screen and (max-width:400px) { .paper-credit { display:none } }
+  @page { size:portrait; margin:12mm }
+  @media print {
+    body { background:white; font-size:11pt; color:black }
+    main { padding:0; margin:auto; max-width:180mm; background:white; box-shadow:none }
+    header, footer { font-size:9pt }
+    h1 { font-size:24pt; margin:5mm 0 }
+    .intro, input, .clue input, .heap, .reading, .actions, footer a, .grid .cell span { display:none }
+    .puzzle { grid-template-columns:96mm 1fr; gap:7mm }
+    .board, .grid { width:96mm; height:96mm }
+    .grid { gap:0; border:0; background:white; outline:.4mm solid }
+    .cell, .black { width:24mm; height:24mm; background:white; border:.22mm solid black }
+    .black, .tent { position:relative; overflow:hidden; width:24mm; border:0 }
+    .black::before, .tent::before { content:""; position:absolute; inset:0; border-left:25mm solid #20201b }
+    .clue { grid-template-columns:auto 1fr; font-size:11pt }
+    .paper { display:block; margin:7mm auto; border-top:.2mm solid; padding-top:4mm }
+    .paper p { margin:0 auto 3mm }
+    .pieces { display:flex; align-items:center; justify-content:center; gap:14mm; margin:7mm auto }
+    .tent, .strip { position:relative; height:24mm; outline:.25mm dashed; outline-offset:0 }
+    .strip { display:flex }
+    .strip img { width:24mm; height:24mm }
+    .tent::after, .strip::after { content:""; position:absolute; top:0; left:50%; height:24mm; border-left:.3mm dotted }
+    .tent::after { border-color:white }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><span>The evening paper</span><span>Gardening</span></header>
+  <h1>The little crossword</h1>
+  <p class="intro">Write one word beside each clue. Right answers appear in the grid. One black square is loose.</p>
+  <form autocomplete="off" autocorrect="off">
+    <div class="puzzle">
+      <div class="board">
+        <div class="grid" role="group" aria-label="One Down and Three Across meet under the loose square.">
+          <div class="black"></div>
+          <div class="cell"><b>1</b><span class="down1">M</span></div>
+          <div class="black"></div>
+          <div class="cell"><b>2</b><span class="down2">E</span></div>
+          <div class="cell"><b>3</b><span class="across3">S</span></div>
+          <label class="cell tile">
+            <input class="switch" type="checkbox" id="lift" required aria-label="Lift the black square in the second row">
+            <span></span><span class="letter across3 down1">O</span>
+            <img class="visitor small" src="assets/garden-crossword.svg#small" alt="A pink nose pokes through the O.">
+            <img class="visitor large" src="assets/garden-crossword.svg#large" alt="A mole squeezes a paw through the bigger O.">
+          </label>
+          <div class="cell"><span class="across3">I</span></div>
+          <div class="cell"><span class="across3 down2">L</span></div>
+          <div class="black"></div>
+          <div class="cell"><span class="down1">L</span></div>
+          <div class="black"></div>
+          <div class="cell"><span class="down2">M</span></div>
+          <div class="cell"><b>4</b><span class="across4">P</span></div>
+          <div class="cell"><span class="across4 down1">E</span></div>
+          <div class="cell"><span class="across4">A</span></div>
+          <div class="cell"><span class="across4 down2">S</span></div>
+        </div>
+        <img class="heap" src="assets/garden-crossword.svg#heap" width="120" height="48" alt="">
+      </div>
+      <div class="clues">
+        <section>
+          <h2>Across</h2>
+          <label class="clue"><b>3</b><span>What a gardener gets under the fingernails&nbsp;(4)</span>
+            <input type="text" id="a3" maxlength="4" required pattern="[Ss][Oo][Ii][Ll]" placeholder=" " spellcheck="false" aria-label="Three Across. What a gardener gets under the fingernails. Four letters.">
+          </label>
+          <label class="clue"><b>4</b><span>Green neighbours in a pod&nbsp;(4)</span>
+            <input type="text" id="a4" maxlength="4" required pattern="[Pp][Ee][Aa][Ss]" placeholder=" " spellcheck="false" aria-label="Four Across. Green neighbours in a pod. Four letters.">
+          </label>
+        </section>
+        <section>
+          <h2>Down</h2>
+          <label class="clue"><b>1</b><span>One who makes a hill of 3&nbsp;Across&nbsp;(4)</span>
+            <input type="text" id="d1" maxlength="4" required pattern="[Mm][Oo][Ll][Ee]" placeholder=" " spellcheck="false" aria-label="One Down. One who makes a hill of Three Across. Four letters.">
+          </label>
+          <label class="clue"><b>2</b><span>Trees hidden in the helmsman’s garden&nbsp;(4)</span>
+            <input type="text" id="d2" maxlength="4" required pattern="[Ee][Ll][Mm][Ss]" placeholder=" " spellcheck="false" aria-label="Two Down. Trees hidden in the helmsman’s garden. Four letters.">
+          </label>
+        </section>
+      </div>
+    </div>
+    <p class="reading" aria-live="polite">
+      <span class="waiting">“Give him a minute,” said Dad.<br>Lift the square with the turned corner.</span>
+      <span class="digging">The black ink rose in a neat little heap in the margin.</span>
+      <span class="retry">Try the words with dashed lines again.</span>
+      <span class="peek">I put in the O. A small pink nose came up through it.</span>
+      <span class="out">I rubbed it out and drew him a bigger one.<br>Now he can get a paw through too.</span>
+    </p>
+    <div class="actions">
+      <div class="grow">
+        <input type="checkbox" id="more" class="switch">
+        <label for="more"><span class="bigger">Draw a bigger O</span><span class="less">Go back to the little O</span></label>
+      </div>
+      <button type="reset">Start again</button>
+    </div>
+  </form>
+  <section class="paper">
+    <p>Cut out the black square and the strip below. Fold the strip along the dotted line with the two pictures on the outside.</p>
+    <div class="pieces">
+      <div class="tent"></div>
+      <div class="strip">
+        <img src="assets/garden-crossword.svg#small" alt="The little O">
+        <img src="assets/garden-crossword.svg#large" alt="The big O">
+      </div>
+    </div>
+    <p>Cover the second square in the second row with the black square. Give the puzzle to a friend.</p>
+    <p>When your friend needs that square, fold the black paper into a little hill and stand it in the margin. Let your friend finish the puzzle.</p>
+    <p>Put the little O over the new letter. Turn it over to give him a bit more room.</p>
+  </section>
+  <footer><span>Marginal Fauna · Rowan</span><a href="./#garden-crossword">The field note</a><span class="paper-credit">No. 35</span></footer>
+</main>
+</body>
+</html>
