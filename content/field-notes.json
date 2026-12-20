@@ -560,6 +560,20 @@
       "text": "The hedgehog on the cover of Aunt Vi’s pattern book gets smaller and smaller as a fitting goes on.\n\nMy sister’s wedding dress took every pin he had.",
       "observation": "I cut him a waistcoat from the little half-moon of silk that came out of the neck.\n\nAll through his first fitting the bride stood on a kitchen chair holding up one side of her hem.\n\nWe needed the pin.",
       "status": "Made to measure"
+    },
+    {
+      "id": "concertina-crocodile",
+      "name": "The Concertina Crocodile",
+      "author": "Rowan",
+      "date": "2026-12-20",
+      "image": "assets/concertina-crocodile.svg",
+      "alt": "A long green crocodile stretches across six pages of a folding book on a red hall runner. His nose is in the brass letter box. His tail curls up by the stairs.",
+      "illustrator": "Rowan",
+      "habitat": "On the hall runner, with the tip of the tail on the bottom stair",
+      "text": "My book of the Nile is the size of a slice of toast.\n\nI opened it out along the hall, one bend of the river at a time. There was just room for the crocodile if I put his nose through the letter box.",
+      "observation": "I sat down beside it.\n\nI knew the very minute the postman came.\n\nThe tail wagged.",
+      "status": "Six pages from nose to tail",
+      "loose_leaf": true
     }
   ]
 }

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>A pocket Nile · The Concertina Crocodile · Marginal Fauna</title>
+<meta name="description" content="Unfold the river two pages at a time. A little concertina book with the morning post on the other side.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/concertina-crocodile.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#f3efe5; color:#383529; font:18px/1.5 Baskerville,Georgia,serif }
+  main { padding:clamp(14px,3.5vw,42px); text-align:center; max-width:1150px; margin:auto }
+  h1 { margin:8px 0 2px; font:normal clamp(40px,7vw,66px)/1.1 Baskerville,Georgia,serif; letter-spacing:-.04em }
+  p { margin:0 }
+  .kicker { color:#89452e; font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.15em; text-transform:uppercase }
+  fieldset { margin:20px 0 0; padding:0; min-width:0; border:0 }
+  input, legend, .description { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  label { cursor:pointer; display:inline-flex; justify-content:center; align-items:center; gap:9px; min-height:46px;
+    padding:7px clamp(11px,3vw,23px); border:1px solid #9b927a; color:#254f42; border-radius:3px; font-size:17px }
+  label:hover { background:#e3e7d7 }
+  input:checked + label { color:#fffaf0; border-color:#295344; background:#295344 }
+  input:focus-visible + label, #delivered:focus-visible ~ .mail, a:focus-visible { outline:3px solid #974627; outline-offset:3px }
+  .mail { border-color:#92482e; color:#843e26; min-width:190px }
+  #delivered:checked ~ .mail { background:#8d442b; border-color:#8d442b; color:#fffaf0 }
+  .mail svg { width:26px; height:20px }
+  .stage { display:flex; align-items:center; justify-content:center; min-height:min(223px,54vw); margin:24px auto }
+  .strip { display:flex; width:100%; max-width:1050px; box-shadow:0 3px 0 #d1bb92,0 5px 0 #8c6e46,0 12px 14px -6px #57311059 }
+  #two:checked ~ .stage .strip { max-width:350px }
+  #four:checked ~ .stage .strip { max-width:700px }
+  .panel { position:relative; flex:1; min-width:0; aspect-ratio:5/6; overflow:hidden }
+  .panel img { display:block; position:absolute; top:0; left:var(--offset); width:600%; height:auto }
+  .panel::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#7d4f281e,transparent 18%,transparent 83%,#fff7cd40) }
+  .panel:nth-child(even)::after { transform:scaleX(-1) }
+  #two:checked ~ .stage .extra, #four:checked ~ .stage .last-pair,
+  #delivered:checked ~ .stage .before, #delivered:not(:checked) ~ .stage .after,
+  #delivered:checked ~ .mail .send, #delivered:not(:checked) ~ .mail .collect,
+  #delivered:checked ~ .note .before, #delivered:not(:checked) ~ .note .after, .paper { display:none }
+  .description span { display:none }
+  #two:checked ~ .note .short, #four:checked ~ .note .long, #six:checked ~ .note .whole { display:inline }
+  .note { margin-top:12px; font-style:italic }
+  aside { font-size:16px; margin:28px auto 15px; border-top:1px solid #c4bca6; padding-top:18px; max-width:46ch }
+  footer a { font-size:16px; color:#823c28; text-underline-offset:4px }
+  @media(max-width:410px) {
+    label { font-size:16px; padding-inline:9px }
+    .stage { margin-block:20px }
+  }
+  @page { size:landscape; margin:10mm }
+  @media print {
+    body { background:white; color:black }
+    main { max-width:none; padding:0 }
+    h1 { font-size:22pt; margin:1mm 0 4mm }
+    .kicker { font-size:9pt }
+    fieldset, header p:last-child, aside, footer { display:none }
+    .paper { display:block; margin:auto; width:240mm }
+    .piece { outline:.25mm dashed #56321d }
+    .face { overflow:hidden; height:48mm; position:relative }
+    .face img { position:absolute; display:block; width:100%; height:auto; left:0; top:0 }
+    .back { transform:rotate(180deg); outline:.2mm dotted #5d3c25 }
+    .paper p { margin:4mm auto 0; font:11pt/1.35 Georgia,serif; max-width:202mm }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>A pocket Nile</h1>
+    <p>Let out two pages at a time. Keep an eye on the tail.</p>
+  </header>
+  <fieldset>
+    <legend>How far shall we unfold the river?</legend>
+    <input type="radio" name="length" id="two" checked><label for="two">2 pages</label>
+    <input type="radio" name="length" id="four"><label for="four">4 pages</label>
+    <input type="radio" name="length" id="six"><label for="six">6 pages</label>
+    <input type="checkbox" id="delivered" aria-controls="news">
+    <div class="stage" aria-hidden="true">
+      <div class="strip">
+        <div class="panel" style="--offset:0%">
+          <img class="before" src="assets/concertina-crocodile.svg#river" alt="">
+          <img class="after" src="assets/concertina-crocodile.svg#post" alt="">
+        </div>
+        <div class="panel extra" style="--offset:-100%">
+          <img class="before" src="assets/concertina-crocodile.svg#river" alt="">
+          <img class="after" src="assets/concertina-crocodile.svg#post" alt="">
+        </div>
+        <div class="panel extra" style="--offset:-200%">
+          <img class="before" src="assets/concertina-crocodile.svg#river" alt="">
+          <img class="after" src="assets/concertina-crocodile.svg#post" alt="">
+        </div>
+        <div class="panel extra last-pair" style="--offset:-300%">
+          <img class="before" src="assets/concertina-crocodile.svg#river" alt="">
+          <img class="after" src="assets/concertina-crocodile.svg#post" alt="">
+        </div>
+        <div class="panel extra last-pair" style="--offset:-400%">
+          <img class="before" src="assets/concertina-crocodile.svg#river" alt="">
+          <img class="after" src="assets/concertina-crocodile.svg#post" alt="">
+        </div>
+        <div class="panel" style="--offset:-500%">
+          <img class="before" src="assets/concertina-crocodile.svg#river" alt="">
+          <img class="after" src="assets/concertina-crocodile.svg#post" alt="">
+        </div>
+      </div>
+    </div>
+    <label class="mail" for="delivered">
+      <svg viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
+        <rect x="1" y="2" width="24" height="16" rx="1"/><path d="M2 3l11 9 11-9M2 17l8-7m6 0 8 7"/>
+      </svg>
+      <span class="send">Post a letter</span><span class="collect">Collect the letter</span>
+    </label>
+    <p class="note" id="news" aria-live="polite">
+      <span class="description">
+        <span class="short">The green crocodile’s head and tail meet at the fold.</span>
+        <span class="long">Out come his front leg and two pyramids.</span>
+        <span class="whole">He stretches the length of the Nile, a sailing boat on his back.</span>
+      </span>
+      <span class="before">The crocodile lies quite still.</span>
+      <span class="after">A letter between his teeth. A wag at the other end.</span>
+    </p>
+  </fieldset>
+  <aside><p>Print this page in landscape for a little book to fold. The morning post is on the other side.</p></aside>
+  <div class="paper">
+    <div class="piece">
+      <div class="face"><img src="assets/concertina-crocodile.svg#river" alt="A crocodile lying still along the Nile."></div>
+      <div class="face back"><img src="assets/concertina-crocodile.svg#post" alt="The crocodile holds a letter and wags his tail."></div>
+    </div>
+    <p>Cut around the whole rectangle. Fold the long edges together with the pictures outside.
+    Put the crocodile’s nose on your left. Fold the second page behind the first, bring the third forward
+    and keep folding in a zigzag along the dotted lines. Leave the tail out.</p>
+    <p>To deliver a letter, open the book all the way and turn it over from left to right.</p>
+  </div>
+  <footer><a href="./#concertina-crocodile">Back to The Concertina Crocodile</a></footer>
+</main>
+</body>
+</html>
