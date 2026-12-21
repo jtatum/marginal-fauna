@@ -574,6 +574,19 @@
       "observation": "I sat down beside it.\n\nI knew the very minute the postman came.\n\nThe tail wagged.",
       "status": "Six pages from nose to tail",
       "loose_leaf": true
+    },
+    {
+      "id": "syllable-glow-worm",
+      "name": "The Syllable Glow-worm",
+      "author": "Rowan",
+      "date": "2026-12-20",
+      "image": "assets/syllable-glow-worm.svg",
+      "alt": "Under a blue quilt stitched with stars, a little glow-worm has lit five spots under the word hippopotamus. The hippo in the picture looks down at her.",
+      "illustrator": "Rowan",
+      "habitat": "Under the blankets, halfway through H",
+      "text": "In bed I read by the light of a glow-worm. She walks along the line just ahead of me.\n\nWhen I stick at a word she goes back and does it in little hops, one to a syllable.",
+      "observation": "I’ve been able to read hippopotamus since Tuesday.\n\nI haven’t told her.",
+      "status": "Five hops to the end of the line"
     }
   ]
 }

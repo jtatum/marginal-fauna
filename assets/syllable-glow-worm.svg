@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     stroke="#292738" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Syllable Glow-worm</title>
+  <desc>Under a blue quilt stitched with stars, a little glow-worm has lit five spots under the word hippopotamus. The hippo in the picture looks down at her.</desc>
+  <defs>
+    <radialGradient id="leaf" cx=".68" cy=".77" r=".82">
+      <stop stop-color="#fff6a6"/><stop offset=".29" stop-color="#ffefc0"/>
+      <stop offset=".62" stop-color="#e4d6b4"/><stop offset=".86" stop-color="#b0b2ac"/><stop offset="1" stop-color="#8b969a"/>
+    </radialGradient>
+    <linearGradient id="binding">
+      <stop stop-color="#1c2639"/><stop offset=".44" stop-color="#787779"/><stop offset=".76" stop-color="#ded3ac"/><stop offset="1" stop-color="#84796a"/>
+    </linearGradient>
+    <linearGradient id="quilt" x2=".46" y2=".96">
+      <stop stop-color="#14263b"/><stop offset=".44" stop-color="#2a4860"/><stop offset=".76" stop-color="#38647a"/><stop offset="1" stop-color="#223650"/>
+    </linearGradient>
+    <linearGradient id="hippo" x2=".17" y2="1">
+      <stop stop-color="#bea9ac"/><stop offset=".58" stop-color="#877590"/><stop offset="1" stop-color="#524e6a"/>
+    </linearGradient>
+    <linearGradient id="nose" x2="0" y2="1">
+      <stop stop-color="#cab1b3"/><stop offset=".68" stop-color="#e3b59b"/><stop offset="1" stop-color="#b27f77"/>
+    </linearGradient>
+    <radialGradient id="shine">
+      <stop stop-color="#fffed1"/><stop offset=".18" stop-color="#f9ff77"/>
+      <stop offset=".42" stop-color="#f4f965" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#e8eb55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x2=".2" y2="1">
+      <stop stop-color="#afd389"/><stop offset=".6" stop-color="#5a9473"/><stop offset="1" stop-color="#255256"/>
+    </linearGradient>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="8" patternTransform="rotate(27)">
+      <path d="M1 0V8" stroke-width="1.15"/>
+    </pattern>
+    <path id="star" d="M0-11Q1-2 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11Z" fill="#ffdf8a" stroke="none"/>
+    <g id="thread" stroke="#e4b970" stroke-width="1.4">
+      <path d="M-7-5L7 5M-6 6L6-6M0-9V9"/>
+    </g>
+    <g id="reeds" stroke-width="1.7">
+      <path d="M0 0Q-13-51-42-61Q-14-39 0 0Q-1-55 23-76Q11-55 0 0Q14-37 35-40Q16-26 0 0Z" fill="#729276"/>
+      <path d="M-5-2Q-6-41-22-80M2-6Q3-50-7-69"/>
+      <path d="M-22-79l-6-16m21 27-3-15" stroke="#6b4332" stroke-width="6"/>
+    </g>
+    <g id="lily" stroke-width="1.6">
+      <path d="M-34 0Q-6-9 27-3Q45 2 19 5L2 1L10 6Q-31 7-34 0Z" fill="#769472"/>
+      <path d="M0 1Q-15-1-20-15L-9-11L-11-21L-4-16L0-26L5-15L13-21L11-11L21-16Q18-1 0 1Z" fill="#f7dfb5"/>
+      <path d="M-13-12L-3-3M0-4L-3-15M1-4L5-15M5-3L15-12" stroke="#ad7063"/>
+    </g>
+  </defs>
+  <g id="quilt-edge">
+    <path d="M29 234Q6 201 19 165T23 103Q21 54 76 59Q122 11 206 30Q249 35 282 19Q337-4 396 29Q447 13 483 40Q543 28 555 101Q611 140 578 199Q602 244 561 279L541 365L42 350Z" fill="url(#quilt)" stroke-width="2.6"/>
+    <path d="M41 130Q35 62 79 70Q131 28 209 41Q258 50 292 31Q336 9 387 39Q439 25 476 52Q538 45 546 111Q594 138 568 195" stroke="#85a2a9" stroke-dasharray="4 6" stroke-width="1.7"/>
+    <path d="M76 59Q94 59 118 87M204 30Q198 56 167 79M397 29Q373 43 363 78M483 40Q497 46 510 82M555 101Q536 100 527 121M578 199Q559 170 541 179" stroke-width="2"/>
+    <use href="#thread" x="61" y="89"/><use href="#star" x="145" y="51"/>
+    <use href="#star" x="319" y="41"/><use href="#thread" x="344" y="32"/>
+    <use href="#thread" x="437" y="47"/><use href="#star" x="518" y="68"/>
+    <use href="#star" x="567" y="145"/>
+  </g>
+  <g id="book" transform="rotate(-3 300 220)">
+    <path d="M45 78L535 69L562 384Q376 376 182 398L61 404Z" fill="#7a3a32" stroke-width="3"/>
+    <path d="M57 82L526 78L555 374Q400 367 70 395Z" fill="#ba9663" stroke-width="2.3"/>
+    <path d="M107 383Q239 371 387 368L540 368M515 99L537 354M149 388Q291 373 395 374" stroke="#695448" stroke-width="1.4"/>
+    <path d="M54 68Q90 60 105 79L118 377Q83 366 59 374Z" fill="url(#binding)" stroke-width="2"/>
+    <path d="M76 64Q287 48 523 64L544 361Q309 352 92 383Q107 229 76 64Z" fill="url(#leaf)" stroke-width="2.4"/>
+    <path d="M82 68Q108 206 97 378M515 70L536 354Q362 348 107 375" stroke="#806953" stroke-width="1.2" opacity=".8"/>
+    <path d="M111 90Q177 84 273 84M327 84Q419 83 495 91M111 94Q163 88 275 88M325 88Q412 87 495 95" stroke="#865043" stroke-width="1.4"/>
+    <path d="M281 87L285 83L289 87L285 91ZM315 86L319 82L323 86L319 90Z" fill="#865043" stroke="none"/>
+    <text x="302" y="93" fill="#713d34" font-family="Georgia,serif" font-size="26" stroke="none" text-anchor="middle">H</text>
+    <g id="picture">
+      <path d="M122 202Q155 169 222 175L378 170Q465 168 501 199Q468 226 316 227Q183 228 122 202Z" fill="#6aa09b" stroke="none" opacity=".7"/>
+      <path d="M121 197L169 196M160 205h63M410 181h51M435 203h61M118 212h42M415 213h58M225 225h27M283 229h74" stroke="#364f59" stroke-width="2"/>
+      <use href="#reeds" transform="translate(171 195) scale(.84 .87)"/>
+      <use href="#reeds" transform="translate(455 188) scale(-.8 .71)"/>
+      <path d="M187 187C203 160 242 147 281 160L346 176L357 191Q250 208 187 187Z" fill="url(#hippo)" stroke-width="2.3"/>
+      <path d="M195 186Q218 166 235 172L253 183L233 192Z" fill="url(#hatch)" stroke="none" opacity=".6"/>
+      <path d="M210 169Q224 160 242 161M199 178l5-5" stroke="#efcead" stroke-width="2.2"/>
+      <g id="hippo-head" transform="rotate(8 322 164)" stroke-width="2.5">
+        <path d="M268 144Q244 149 232 129C221 105 244 96 254 114Q257 125 270 131M371 145Q396 141 402 119C409 95 379 97 377 118L365 130" fill="url(#hippo)"/>
+        <path d="M259 139Q240 133 238 119Q241 108 248 121ZM380 133Q399 119 393 111Q387 105 383 120Z" fill="#df937f" stroke-width="1.5"/>
+        <path d="M270 195Q248 187 254 151L262 137C258 111 279 105 292 121Q315 116 339 122C354 102 375 116 370 137Q389 154 380 182Q378 194 364 204Z" fill="url(#hippo)"/>
+        <path d="M300 133Q317 126 334 133M302 139Q315 134 329 138" stroke="#5d5067" stroke-width="1.8"/>
+        <path d="M268 125Q271 115 282 118M346 121Q352 115 361 120" stroke="#fae5bc" stroke-width="2.4"/>
+        <path d="M254 156Q261 179 278 166L283 191Q254 198 254 156M365 144L379 150Q393 182 367 198Z" fill="url(#hatch)" stroke="none" opacity=".6"/>
+        <g fill="#fff1c5" stroke-width="2">
+          <ellipse cx="283" cy="140" rx="11.5" ry="14"/>
+          <ellipse cx="352" cy="139" rx="11.5" ry="14"/>
+        </g>
+        <g fill="#322939" stroke="none">
+          <circle cx="286" cy="146" r="7.5"/><circle cx="355" cy="145" r="7.5"/>
+          <circle cx="288" cy="144" r="2" fill="#fff"/><circle cx="357" cy="143" r="2" fill="#fff"/>
+        </g>
+        <path d="M269 134Q278 120 290 131M341 132Q351 120 363 131" stroke-width="2.8"/>
+        <path d="M272 188Q275 225 338 216Q369 214 369 188" fill="#61404a"/>
+        <path d="M284 195L288 209Q296 215 302 209L302 199M344 199L345 208Q350 212 357 204L359 196" fill="#fff5ce" stroke-width="2"/>
+        <path d="M316 155C293 145 256 154 261 181Q264 205 316 201Q377 206 378 180C379 152 343 146 316 155Z" fill="url(#nose)"/>
+        <path d="M279 173C273 160 289 157 293 170Q293 178 285 178Q281 178 279 173ZM340 170C341 160 354 158 356 169Q355 179 346 177Z" fill="#805e64" stroke-width="1.8"/>
+        <path d="M280 163Q291 155 297 167M336 166Q343 155 354 161" stroke="#f4d8ba" stroke-width="2.5"/>
+        <path d="M272 184l-2 5m7-2-1 6m5-4v4m80-8v5m5-7 1 5m3-8 2 5" stroke="#7b5051" stroke-width="1.4"/>
+        <path d="M308 183l1 1m5-6h1m6 7 1-1m5-3h1" stroke="#905d5e" stroke-width="2.4"/>
+      </g>
+      <use href="#lily" transform="translate(411 210) scale(.93)"/>
+      <use href="#lily" transform="translate(214 213) scale(.72)"/>
+      <path d="M235 205h31m5 8h19m26 8h52m7 2h18M150 201h32m262-4h31m-9 11h13M304 226h31M238 190h22" stroke="#fff3c7" stroke-width="2.2"/>
+      <path d="M125 230h67m243 0h57M184 236h22m170-8h42" stroke="#437075" stroke-width="1.6"/>
+    </g>
+    <g id="five-hops">
+      <ellipse cx="467" cy="320" rx="86" ry="70" fill="url(#shine)" opacity=".52" stroke="none"/>
+      <g fill="url(#shine)" stroke="none">
+        <ellipse cx="159" cy="309" rx="42" ry="34"/>
+        <ellipse cx="233" cy="309" rx="39" ry="36"/>
+        <ellipse cx="307" cy="309" rx="42" ry="36"/>
+        <ellipse cx="363" cy="309" rx="28" ry="32"/>
+        <ellipse cx="432" cy="309" rx="47" ry="40"/>
+      </g>
+      <text x="302" y="284" text-anchor="middle" font-size="59" font-family="Georgia,'Times New Roman',serif"
+            fill="#322a33" stroke="none" textLength="363" lengthAdjust="spacingAndGlyphs">hippopotamus</text>
+      <path d="M159 312q34 45 74 0q35 43 74 0q26 31 56 0q30 37 69 0" stroke="#926435" stroke-dasharray="1 6" stroke-width="2.3"/>
+      <g stroke="#ac8132" stroke-width="1.7" fill="#ffffdc">
+        <ellipse cx="159" cy="311" rx="11" ry="4"/>
+        <ellipse cx="233" cy="311" rx="11" ry="4"/>
+        <ellipse cx="307" cy="311" rx="11" ry="4"/>
+        <ellipse cx="363" cy="311" rx="11" ry="4"/>
+      </g>
+    </g>
+    <g id="reader" transform="translate(12 2)" stroke-width="2.6">
+      <ellipse cx="453" cy="337" rx="54" ry="6" stroke="none" fill="#966b31" opacity=".33"/>
+      <path d="M452 320l-4 14-8 2M467 320l1 15 7 1M482 323l6 11 8 1" stroke-width="3.2"/>
+      <path d="M430 316Q433 296 451 297Q464 298 470 310L481 309L484 325Q467 333 457 324Q447 314 441 329L427 326Z" fill="#eaac47"/>
+      <path d="M438 309Q444 287 461 297Q466 304 461 317L451 315Q447 311 440 316Z" fill="url(#shell)"/>
+      <path d="M454 298Q471 290 480 309L473 324Q460 324 457 320Q464 307 454 298Z" fill="url(#shell)"/>
+      <path d="M426 302Q434 298 448 304Q441 310 444 322L441 329Q428 331 421 320Z" fill="#c9d75d"/>
+      <path d="M423 302Q438 303 433 317Q430 327 418 323C404 319 404 302 423 302Z" fill="#ffffa0" stroke="#a07a35"/>
+      <ellipse cx="419" cy="312" rx="20" ry="16" fill="url(#shine)" stroke="none"/>
+      <ellipse cx="419" cy="311" rx="8" ry="6.5" fill="#fffde4" stroke="none"/>
+      <path d="M470 304C476 283 500 284 505 300Q510 318 494 324Q470 331 466 314Z" fill="#b07843"/>
+      <path d="M472 304Q477 293 488 294Q507 301 498 315Q485 329 472 315Z" fill="#f8be69" stroke="none"/>
+      <path d="M481 293q-6-8-16-3M491 290q8-18 17-17"/>
+      <circle cx="465" cy="290" r="3" fill="#b96737"/>
+      <circle cx="508" cy="273" r="3" fill="#b96737"/>
+      <ellipse cx="478" cy="303" rx="3" ry="4.8" fill="#30253a" stroke="none"/>
+      <ellipse cx="491" cy="302" rx="3" ry="4.8" fill="#30253a" stroke="none"/>
+      <path d="M478 301h.4M491 300h.4" stroke="#fffee8" stroke-width="1.8"/>
+      <path d="M479 313q4 4 9-1" stroke-width="2"/>
+      <path d="M492 310l4-2m-2 5 4-2" stroke="#b3563c" stroke-width="1.7"/>
+      <path d="M432 305l4 2m10-6 5-2m12 2 4 3" stroke="#e4f4ac" stroke-width="2.5"/>
+      <path d="M478 322q-9 9-13-3M459 322l-2 16-7 1M445 323l-11 10-6-2" stroke-width="3"/>
+      <path d="M396 308l-5-2m9-5-6-6m18 1-2-4" stroke="#b37d32" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="blanket" stroke-width="2.5">
+    <path d="M39 115Q4 156 29 222Q-3 276 30 301Q8 401 100 407Q159 438 274 412Q341 394 439 404Q578 429 573 343Q608 305 567 206Q526 264 549 326Q490 370 371 362Q259 356 149 377Q107 380 81 361Q92 336 72 294Q93 248 56 212Q36 179 39 115Z" fill="url(#quilt)"/>
+    <path d="M35 130Q15 195 49 229Q77 254 57 293Q86 361 70 372Q100 409 223 383Q295 371 391 378Q526 384 563 329Q540 274 567 224" stroke="#d0a965" stroke-width="7"/>
+    <path d="M34 130Q14 195 48 229Q76 254 56 293Q85 361 69 372Q99 409 222 383Q294 371 390 378Q525 384 562 329Q539 274 566 224" stroke="#ffe7a3" stroke-width="2"/>
+    <path d="M25 173Q28 226 42 235Q64 257 48 293Q74 367 58 374Q90 425 222 391Q292 381 395 386Q529 392 572 332Q548 274 570 239" stroke="#94b1b9" stroke-width="1.4" stroke-dasharray="4 5"/>
+    <path d="M29 222Q37 260 47 272M30 301Q28 284 45 262M100 407Q118 405 128 411M272 413Q310 390 336 390M573 343Q541 372 516 393" stroke="#17263b"/>
+    <use href="#star" x="51" y="346"/><use href="#thread" x="34" y="280"/>
+    <use href="#star" x="204" y="409"/><use href="#thread" x="462" y="398"/>
+    <use href="#star" x="577" y="293"/><use href="#thread" x="541" y="376"/>
+  </g>
+</svg>
