@@ -602,6 +602,19 @@
       "status": "One turn of the world",
       "loose_leaf": true,
       "paper_action": "roll"
+    },
+    {
+      "id": "phrase-book-parrot",
+      "name": "The Phrase-Book Parrot",
+      "author": "Rowan",
+      "date": "2026-12-21",
+      "image": "assets/phrase-book-parrot.svg",
+      "alt": "A boy in a sailor suit sits on the handle of a silver teaspoon balanced across a red pencil. On the facing page a green parrot dips its beak into the water.",
+      "illustrator": "Rowan",
+      "habitat": "In Lesson Six of French for Travellers",
+      "text": "« J’ai soif », says the little boy in the sailor suit on page twenty.\n\n“I’m thirsty,” says the green parrot on page twenty-one.\n\nAt the top of the page it says REPEAT ALOUD.",
+      "observation": "By the fourth time I wanted a drink myself.\n\nHalfway back from the kitchen I remembered there were three of us.\n\nI laid a pencil down the fold and balanced a teaspoonful of water across it. The boy sat on the handle while the parrot drank. Then they changed places.\n\n« Merci », said the parrot.\n\n“Thank you,” said the boy.",
+      "status": "For two voices and a teaspoon"
     }
   ]
 }
