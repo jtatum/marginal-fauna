@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "entries": [
     {
       "id": "comma-moth",
@@ -587,6 +587,21 @@
       "text": "In bed I read by the light of a glow-worm. She walks along the line just ahead of me.\n\nWhen I stick at a word she goes back and does it in little hops, one to a syllable.",
       "observation": "I’ve been able to read hippopotamus since Tuesday.\n\nI haven’t told her.",
       "status": "Five hops to the end of the line"
+    },
+    {
+      "id": "pocket-whale",
+      "name": "The Pocket Whale",
+      "author": "Rowan",
+      "date": "2026-12-21",
+      "image": "assets/pocket-whale.svg",
+      "alt": "A blue whale swims across the seam of a rolled world map. A brass paper clip holds the Pacific together. The map stands on a red volume stamped XII in gold.",
+      "illustrator": "Rowan",
+      "habitat": "At both ends of the Pacific",
+      "text": "There’s a map of the world in a pocket at the back of Volume Twelve of our encyclopaedia.\n\nOn the left a blue whale is just coming into the picture. On the right she’s just going out.",
+      "observation": "I rolled the map loosely round my arm and joined the two blues with a paper clip.\n\nShe gave one stroke of her tail and the world began to turn.\n\nWhen my arm got tired my little brother fetched the other eleven volumes and built a pier under my wrist.",
+      "status": "One turn of the world",
+      "loose_leaf": true,
+      "paper_action": "roll"
     }
   ]
 }

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Both ends of the Pacific · The Pocket Whale · Marginal Fauna</title>
+<meta name="description" content="Join the two halves of a blue whale with a paper clip. A small world map to turn on screen or cut out and roll.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/pocket-whale.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#f3efe5; color:#383529; font:18px/1.5 Baskerville,Georgia,serif }
+  main { max-width:1100px; padding:clamp(14px,3.5vw,42px); text-align:center; margin:auto }
+  h1 { margin:8px 0; font:normal clamp(38px,6vw,66px)/1.05 Baskerville,Georgia,serif; letter-spacing:-.04em; text-wrap:balance }
+  p { margin:0 }
+  .kicker { color:#89452e; font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.15em; text-transform:uppercase }
+  fieldset { margin:20px 0 0; padding:0; min-width:0; border:0 }
+  input, legend { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  label { cursor:pointer; display:inline-flex; justify-content:center; align-items:center; min-height:46px;
+    padding:7px clamp(10px,3vw,24px); border:1px solid #9b927a; color:#254f42; border-radius:3px; font-size:17px }
+  label:hover { background:#e3e7d7 }
+  input:checked + label { color:#fffaf0; border-color:#295344; background:#295344 }
+  input:focus-visible + label, a:focus-visible { outline:3px solid #974627; outline-offset:3px }
+  .window { position:relative; margin:26px auto 20px; width:min(100%,508px); aspect-ratio:5/4; overflow:hidden;
+    box-shadow:0 1px 1px #603f26,0 9px 16px -6px #52392152; border-radius:50% / 5% }
+  .window::after { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(90deg,#112e3a99,#213d411a 15%,transparent 38%,#fff5c922 73%,#14273580) }
+  .world { display:block; width:400%; height:auto; position:relative; left:-250% }
+  .sheet { display:none; width:100%; height:auto }
+  #flat:checked ~ .window { width:100%; aspect-ratio:5/2; border-radius:0 }
+  #flat:checked ~ .window::after { display:none }
+  #flat:checked ~ .window .world { display:none }
+  #flat:checked ~ .window .sheet { display:block }
+  #turn:checked ~ .window .world { animation:swim 16s linear infinite }
+  @keyframes swim { to { transform:translateX(50%) } }
+  .note { font-style:italic; text-wrap:balance }
+  .note span, .paper { display:none }
+  #flat:checked ~ .note .edges, #join:checked ~ .note .whole, #turn:checked ~ .note .lap { display:inline }
+  aside { max-width:44ch; margin:24px auto 15px; border-top:1px solid #c4bca6; padding-top:16px; font-size:16px }
+  footer a { color:#823c28; font-size:16px; text-underline-offset:4px }
+  @media(max-width:400px) {
+    label { font-size:16px; padding-inline:8px }
+    .window { margin-block:20px 16px }
+  }
+  @page { size:landscape; margin:10mm }
+  @media print {
+    body { color:black; background:white }
+    main { max-width:none; padding:0 }
+    h1 { font-size:22pt; margin:1mm 0 6mm }
+    .kicker { font-size:9pt }
+    fieldset, header p:last-child, aside, footer { display:none }
+    .paper { display:block; width:248mm; margin:auto }
+    .piece { display:flex; outline:.25mm dashed #573424 }
+    .map { width:240mm; height:96mm; overflow:hidden }
+    .map img { width:100%; height:auto; display:block }
+    .tab { width:8mm; border-left:.2mm dotted #573424; writing-mode:vertical-rl;
+      font:10pt/7mm Georgia,serif; letter-spacing:.5mm; text-transform:uppercase }
+    .paper p { margin:6mm auto 0; font:11pt/1.38 Georgia,serif; max-width:195mm }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>Both ends of the Pacific</h1>
+    <p>Find her nose. Find her tail. Roll up the world between them.</p>
+  </header>
+  <fieldset>
+    <legend>How shall we look at the map?</legend>
+    <input type="radio" name="view" id="flat" checked><label for="flat">Flat map</label>
+    <input type="radio" name="view" id="join"><label for="join">Rolled up</label>
+    <input type="radio" name="view" id="turn"><label for="turn">Let her swim</label>
+    <div class="window" aria-hidden="true">
+      <img class="sheet" src="assets/pocket-whale.svg#chart" alt="">
+      <img class="world" src="assets/pocket-whale.svg#voyage" alt="">
+    </div>
+    <p class="note" aria-live="polite">
+      <span class="edges">A smiling head on the left, a tail in the air on the right.</span>
+      <span class="whole">One blue whale, with a sailing boat on either side.</span>
+      <span class="lap">Round she goes, once every sixteen seconds. Choose “Rolled up” to bring her to rest.</span>
+    </p>
+  </fieldset>
+  <aside>For a paper whale, print this page in landscape on A4 or US Letter. You’ll need scissors and a paper clip.</aside>
+  <footer><a href="./#pocket-whale">Back to The Pocket Whale</a></footer>
+  <div class="paper">
+    <div class="piece">
+      <div class="map"><img src="assets/pocket-whale.svg#chart" alt="A world map with half a blue whale at each end of the Pacific."></div>
+      <div class="tab">Tuck under</div>
+    </div>
+    <p>Cut around the dashed outline, keeping the white tab. Curl the map with the sea outside.
+      Slip the tab under the left edge until the two halves of the whale meet.
+      Fasten the top with a paper clip. A little tape inside the bottom edge will keep her belly together.</p>
+    <p>Slip a hand through the world and give it a gentle turn.</p>
+  </div>
+</main>
+</body>
+</html>

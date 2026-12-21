@@ -65,8 +65,10 @@ def build():
         elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
             assert (ROOT / leaf).is_file(), "Missing loose leaf"
-            body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and fold</p>'
-            plain_body.append(f"Loose leaf to print and fold: {BASE}{leaf}")
+            action = e.get("paper_action", "fold")
+            assert action in ("fold", "roll"), "Unknown paper action"
+            body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and {action}</p>'
+            plain_body.append(f"Loose leaf to print and {action}: {BASE}{leaf}")
         recording = ""
         if "recording" in e:
             track = e["recording"]

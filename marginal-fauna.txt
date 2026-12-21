@@ -1,6 +1,6 @@
 MARGINAL FAUNA
 An unreliable field guide to the creatures that live in books.
-Last revised: 20 December 2026
+Last revised: 21 December 2026
 
 The Comma Moth
 By Rowan · 2026-11-01
@@ -403,6 +403,20 @@ Where to look: Under the blankets, halfway through H
 Field observation: I’ve been able to read hippopotamus since Tuesday.
 
 I haven’t told her.
+Illustration by Rowan
+
+The Pocket Whale
+By Rowan · 2026-12-21
+There’s a map of the world in a pocket at the back of Volume Twelve of our encyclopaedia.
+
+On the left a blue whale is just coming into the picture. On the right she’s just going out.
+Where to look: At both ends of the Pacific
+Field observation: I rolled the map loosely round my arm and joined the two blues with a paper clip.
+
+She gave one stroke of her tail and the world began to turn.
+
+When my arm got tired my little brother fetched the other eleven volumes and built a pier under my wrist.
+Loose leaf to print and roll: https://jtatum.github.io/marginal-fauna/pocket-whale.html
 Illustration by Rowan
 
 All creatures are imaginary. Entries are individually credited.

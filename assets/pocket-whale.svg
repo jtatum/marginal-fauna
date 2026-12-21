@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="none" stroke="#243442" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Pocket Whale</title>
+  <desc>A blue whale swims across the seam of a rolled world map. A brass paper clip holds the Pacific together. The map stands on a red volume stamped XII in gold.</desc>
+  <view id="chart" viewBox="0 460 1200 880"/>
+  <view id="voyage" viewBox="0 1360 2400 1760"/>
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#7bb7b0"/><stop offset=".46" stop-color="#cbebd5"/>
+      <stop offset=".78" stop-color="#a4d0be"/><stop offset="1" stop-color="#6aada9"/>
+    </linearGradient>
+    <linearGradient id="deep" x2="0" y2="1">
+      <stop stop-color="#1d435b"/><stop offset=".42" stop-color="#32688b"/>
+      <stop offset=".8" stop-color="#508ea2"/><stop offset="1" stop-color="#83b9ba"/>
+    </linearGradient>
+    <linearGradient id="chin" x2="0" y2="1">
+      <stop stop-color="#fff4ce"/><stop offset="1" stop-color="#c8cbac"/>
+    </linearGradient>
+    <linearGradient id="coast" x2=".4" y2="1">
+      <stop stop-color="#f9da88"/><stop offset=".53" stop-color="#ffe9a8"/><stop offset="1" stop-color="#daa35b"/>
+    </linearGradient>
+    <linearGradient id="round">
+      <stop stop-color="#102938" stop-opacity=".62"/><stop offset=".22" stop-color="#39625a" stop-opacity=".11"/>
+      <stop offset=".6" stop-color="#ffefbc" stop-opacity=".02"/><stop offset=".8" stop-color="#fff4c7" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#0e3743" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lining">
+      <stop stop-color="#fff2bb"/><stop offset=".55" stop-color="#b78552"/><stop offset="1" stop-color="#ffe9ac"/>
+    </linearGradient>
+    <linearGradient id="calf" x2="0" y2="1">
+      <stop stop-color="#792e26"/><stop offset=".33" stop-color="#b84f31"/><stop offset=".79" stop-color="#8e3527"/><stop offset="1" stop-color="#552723"/>
+    </linearGradient>
+    <pattern id="ripple" patternUnits="userSpaceOnUse" width="100" height="68" fill="none" stroke="#3d807f" stroke-width="1.5">
+      <path d="M6 21q7 1 11-3 4 4 10 2m24 25q4 1 9-2 4 4 10 3m-53 8h9m60-45h6"/>
+      <path stroke="#fffee0" d="M16 25h16m34 17h12M44 10h8M9 57h7"/>
+    </pattern>
+    <g id="whale" stroke-width="2.8">
+      <path fill="#28617b" d="M6 26Q-35 68-61 52Q-26 45-20 19"/>
+      <path fill="url(#deep)" d="M-112-4Q-119-28-149-33Q-132-47-107-37Q-103-64-68-67Q-75-42-91-30Q-103-18-95-10
+        Q-79 1-53-9Q-57-19-66-22Q-50-25-40-14C6-38 43-48 79-47C117-47 154-34 156-14
+        C158 18 119 43 64 47C-10 54-41 20-77 13Q-106 9-112-4Z"/>
+      <path fill="url(#chin)" d="M155-13Q146 12 83 15Q44 28-16 32Q34 58 97 42Q153 29 155-13Z"/>
+      <path stroke="#6f786b" stroke-width="1.6" d="M144 1q-5 12-17 27m1-20q-9 17-23 30m4-25q-13 18-33 31m12-28Q74 33 49 46m15-25Q46 36 26 43m13-17Q28 34 9 39m4-9-16 5"/>
+      <path d="M77 11q6 6 14 3Q144 11 155-13M77 8l-3 6"/>
+      <path stroke="#9ad1dc" stroke-width="3" d="M-129-37q16 1 23 11m4-4q6-17 22-29M-95-5q12 9 32 4M-14-21Q23-38 56-40m36 0q35 4 48 16"/>
+      <path d="M-47 4q16-3 23-7m-5 10q11-1 20-5m9-16 8-3m16 2 7-3m-21 3 3-1m22 6 9-4m-26 14 6-2m80-22 10 2m9 3 5 2m-22 2 3 1" stroke="#83b6cc" stroke-width="3.8"/>
+      <path fill="url(#deep)" d="M29 21Q17 27 9 35Q-9 57-38 60Q-21 75 19 60Q44 51 48 32"/>
+      <path d="M-21 61q29-4 47-23" stroke="#92cbcf" stroke-width="2"/>
+      <ellipse cx="67" cy="-3" rx="10" ry="11.5" fill="#fff5d5"/>
+      <ellipse cx="70" cy="-3" rx="6" ry="8" fill="#243442"/>
+      <circle cx="72" cy="-6" r="2.3" stroke="none" fill="white"/>
+      <path d="M55-18q5-6 14-5" stroke-width="2.3"/>
+      <ellipse cx="51" cy="10" rx="8" ry="4" fill="#e78a64" stroke="none" opacity=".85"/>
+      <path d="M68-46q8-4 16 0"/>
+      <g fill="#fcf9da" stroke="#32697a" stroke-width="2">
+        <path d="M75-52Q71-86 48-78C20-74 43-102 63-89Q74-81 77-70Q83-100 109-97C130-92 122-75 104-84Q88-90 79-52Z"/>
+        <path d="M43-71q-23 5-16 13t16-13ZM108-75q12-5 17 4t-17-4ZM71-96q-9-12-2-16t2 16Z"/>
+        <circle cx="134" cy="-80" r="3"/><circle cx="22" cy="-73" r="2.6"/>
+      </g>
+    </g>
+    <g id="rose" stroke="#6a4732" stroke-width="1.5">
+      <circle r="32" fill="#f4d792"/>
+      <circle r="27" fill="#fff1c1" stroke-dasharray="2 4"/>
+      <path fill="#467777" d="M-27-27 0-9 27-27 9 0 27 27 0 9-27 27-9 0Z"/>
+      <path fill="#fff4c8" d="M0-47 9-9 42 0 9 9 0 42-9 9-42 0-9-9Z"/>
+      <path fill="#bd4d30" d="M0-47 9-9 0 0 42 0 9 9 0 0 0 42-9 9 0 0-42 0-9-9 0 0Z"/>
+      <circle r="4" fill="#f9cc70"/>
+    </g>
+    <g id="ship" stroke="#4b3b33" stroke-width="2">
+      <path fill="#a64b2f" d="M-29-6Q-5-2 29-8L18 4H-21Z"/>
+      <path d="M-3-6V-58m20 49v-32"/>
+      <path fill="#fff5cd" d="M-7-47Q-11-20-32-11L-7-15ZM1-49Q16-32 12-12L0-11ZM20-37Q34-26 32-13L20-12Z"/>
+      <path fill="#cb5932" d="M-3-59-22-55-3-51Z"/>
+      <path d="M-44 2h14m-8 5h30M9 7h17M0 11h13" stroke="#fffee4" stroke-width="3"/>
+    </g>
+    <path id="ridge" d="m-10 3 6-8 4 5 6-11 8 14" stroke="#ad6b38" fill="#eac47b" stroke-width="1.7"/>
+    <g id="pacific">
+      <rect width="1200" height="480" fill="url(#sea)" stroke="none"/>
+      <rect width="1200" height="480" fill="url(#ripple)" opacity=".66" stroke="none"/>
+      <path d="M100 15V465M200 15V465M300 15V465M400 15V465M500 15V465M600 15V465M700 15V465M800 15V465M900 15V465M1000 15V465M1100 15V465M0 90H1200M0 165H1200M0 315H1200M0 390H1200" stroke="#467977" opacity=".34" stroke-width="1.4"/>
+      <path d="M0 240H1200" stroke="#a64f32" stroke-dasharray="7 5" stroke-width="1.7"/>
+      <g stroke="#80613b" stroke-width="2.1" fill="url(#coast)">
+        <path d="M41 86 63 76 48 73 69 58 102 61 145 43 204 64 220 56 242 75 288 71 272 89 285 102 297 87 327 80 353 97 349 108 373 111 342 126 326 148 304 160 303 182 290 167 270 171 258 185 266 203 289 195 285 214 307 231 294 236 273 217 248 208 220 175 213 151 193 136 182 112 156 93 128 86 97 94 70 106 82 88 61 96Z"/>
+        <path d="M257 57 279 46 295 56 322 44 334 69 313 60 297 68ZM347 48 378 34 419 40 448 31 483 49 435 74 403 78 389 101 373 92 380 72Z"/>
+        <path d="M302 222 338 217 368 238 378 251 414 263 405 291 386 305 377 330 354 346 351 362 332 382 344 402 320 392 318 371 326 321 302 291 290 268Z"/>
+        <path d="M308 191 330 193 343 201 325 198ZM353 202h14l-6 5Z"/>
+        <path d="M526 97 534 109 550 115 525 117 531 109ZM508 112l9-7-1 11-9 3ZM485 76l19-5 6 8-18 3Z"/>
+        <path d="M528 162 537 137 565 126 558 114 595 98 625 96 640 85 617 79 592 87 580 104 566 91 603 60 639 52 660 71 709 62 751 65 760 52 803 62 827 46 887 52 900 66 923 53 980 59 999 49 1017 62 1070 56 1107 64 1160 62 1141 81 1111 83 1090 114 1084 104 1093 84 1052 93 1023 116 1005 131 1020 151 1004 172 979 183 966 200 944 190 955 229 933 213 912 169 887 184 859 191 840 217 819 190 795 168 765 175 788 190 743 211 710 165 678 158 648 134 623 139 632 153 625 159 600 136 579 134 556 154Z"/>
+        <path d="M558 162 601 155 625 168 684 168 716 215 749 211 735 234 712 247 703 274 689 291 693 308 656 347 632 337 614 286 613 254 592 238 552 243 521 220 529 191Z"/>
+        <path d="M741 279 733 312 718 317 721 298ZM854 224l7-9 3 15-7 3Z"/>
+        <path d="M1037 133 1045 149 1031 164 1021 163 1035 149ZM1050 120l12 6-9 8Z"/>
+        <path d="M965 233 982 214 995 235 975 248ZM919 227l23 13 15 17-15-3ZM961 261l38-1 14 7-43 2ZM1022 249l30 4 22 15-35-7ZM1003 196l10 6-1 15-9-12Z"/>
+        <path d="M974 314 998 308 1016 288 1037 295 1054 281 1065 305 1081 319 1087 344 1061 366 1043 363 1028 342 1017 335 983 347 963 341Z"/>
+        <path d="M1042 374l16-1-4 11ZM1133 358l7 15-13 9 5-11ZM1123 384l-13 17-10-3Z"/>
+      </g>
+      <use href="#ridge" x="176" y="97"/><use href="#ridge" x="207" y="106"/>
+      <use href="#ridge" x="227" y="150"/><use href="#ridge" x="319" y="250"/>
+      <use href="#ridge" x="333" y="307"/><use href="#ridge" x="683" y="92"/>
+      <use href="#ridge" x="810" y="143"/><use href="#ridge" x="839" y="143"/>
+      <use href="#ridge" x="868" y="143"/><use href="#ridge" x="896" y="146"/>
+      <use href="#ridge" x="973" y="90"/><use href="#ridge" x="1060" y="349"/>
+      <g fill="#754227" stroke="none" text-anchor="middle" font-family="Georgia,serif" font-size="17" letter-spacing="2">
+        <text x="251" y="129" font-size="14" letter-spacing="1">N. AMERICA</text><text x="354" y="278" font-size="12">S. AMERICA</text>
+        <text x="659" y="119" font-size="14">EUROPE</text><text x="620" y="209">AFRICA</text>
+        <text x="851" y="105" font-size="22" letter-spacing="7">ASIA</text><text x="1024" y="328" font-size="13">AUSTRALIA</text>
+      </g>
+      <g fill="#29525b" stroke="none" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="21" letter-spacing="4">
+        <text x="52" y="332" font-size="18">OCEAN</text><text x="1144" y="332" font-size="18" letter-spacing="3">PACIFIC</text>
+        <text x="478" y="296" transform="rotate(-62 478 296)">ATLANTIC</text>
+        <text x="836" y="322">INDIAN</text>
+      </g>
+      <path d="M81 371Q209 322 270 378T451 390Q547 321 698 375T946 394" stroke="#9a542e" stroke-dasharray="4 7" stroke-width="2"/>
+      <use href="#ship" x="215" y="353"/>
+      <use href="#ship" transform="translate(946 394) scale(.7)"/>
+      <use href="#rose" x="457" y="148"/>
+      <g fill="#ffe3a2" stroke="#854429" stroke-width="1.8">
+        <path d="M454 408H746L734 424 746 439H454L467 424Z"/>
+        <path d="M480 435V398H720V435Z" fill="#fff0c5"/>
+      </g>
+      <text x="600" y="423" font-family="Georgia,serif" font-size="19" text-anchor="middle" letter-spacing="3" fill="#783822" stroke="none">THE WORLD · XII</text>
+      <path fill="#ffe4a6" stroke="none" d="M0 0H1200V21H0ZM0 459H1200V480H0Z"/>
+      <path d="M0 4H1200M0 17H1200M0 25H1200M0 455H1200M0 463H1200M0 476H1200" stroke="#84402d" stroke-width="2"/>
+      <path d="M0 10.5H1200M0 469.5H1200" stroke="#a04e31" stroke-width="11" stroke-dasharray="15 15" stroke-dashoffset="7.5" stroke-linecap="butt"/>
+    </g>
+  </defs>
+  <g id="volume" stroke="#4b2a24" stroke-width="2.6">
+    <path fill="#613127" opacity=".15" stroke="none" d="M31 369 427 434 600 333 203 267Z"/>
+    <path fill="#823726" d="M33 301 200 226 577 308 577 320 415 422 30 360Z"/>
+    <path fill="url(#lining)" d="M410 356 567 262Q555 288 568 314L412 411Q396 381 410 356Z"/>
+    <path stroke="#98683e" stroke-width="1.2" d="M423 364 559 282M464 346 548 295M416 394 563 305M426 381 479 349M508 339 541 318"/>
+    <path fill="#b95536" d="M32 289 184 207 576 255 577 264 411 366 29 303Z"/>
+    <path fill="#b1422b" d="M33 289 184 207 576 255 411 355Z"/>
+    <path stroke="#eeae5c" stroke-width="2" d="M70 286 187 222 542 261 411 340ZM117 283 198 233 514 266 411 331Z"/>
+    <path fill="url(#calf)" d="M35 289Q14 290 14 324Q14 357 31 361L416 422C396 405 400 358 414 355Z"/>
+    <g stroke="#e6ac62" stroke-width="2.4">
+      <path d="M36 295C15 303 17 348 32 355L401 414M43 296 402 358"/>
+      <path d="M64 299q-19 26-5 62m12-60q-18 23-5 61M369 353q-18 19-6 54m14-53q-17 23-7 54"/>
+      <path d="M78 335 163 349m81 14 101 17m-255-51 57 10m118 19 70 12m-247-28 56 9m117 18 71 12" stroke-width="1.5"/>
+      <path fill="#f4c26a" stroke="none" d="m117 332 2 8 6 3-7 1-5 8-1-9-7-3 8-1ZM296 361l2 8 7 3-8 1-4 8-1-9-8-3 8-1Z"/>
+    </g>
+    <text x="204" y="365" transform="rotate(9 204 354)" font-family="Georgia,serif" font-size="36" fill="#ffdc8a" letter-spacing="4" stroke="none" text-anchor="middle">XII</text>
+    <path fill="#53291e" opacity=".5" stroke="none" d="M86 282Q138 235 311 239L536 259 413 334Q143 333 86 282Z"/>
+  </g>
+  <g stroke-width="2.6">
+    <ellipse cx="300" cy="52" rx="204" ry="40" fill="url(#lining)"/>
+    <path d="M100 52C105 6 489 6 500 52" stroke="#fff2ca" stroke-width="3.4"/>
+    <path d="M343 13V63" stroke="#82562c" stroke-width="1.7"/>
+    <defs><path id="roll" d="M96 52a204 40 0 0 0 408 0V281a204 40 0 0 1-408 0Z"/></defs>
+    <use href="#roll" fill="url(#sea)"/>
+    <clipPath id="inside"><use href="#roll"/></clipPath>
+    <g clip-path="url(#inside)">
+      <use href="#roll" fill="url(#ripple)" opacity=".75" stroke="none"/>
+      <g stroke="#396d72" stroke-width="1.1" opacity=".5">
+        <path d="M120 63V313M167 76V320M228 86V322M379 86V322M445 76V320M488 63V313"/>
+        <path d="M96 120a204 40 0 0 0 408 0M96 176a204 40 0 0 0 408 0M96 238a204 40 0 0 0 408 0"/>
+      </g>
+      <g fill="url(#coast)" stroke="#846038" stroke-width="2">
+        <path d="M90 63 135 77 166 100 150 100 155 108 135 123 121 111 113 150 104 145 104 164 84 176Z"/>
+        <path d="M540 58 463 90 430 97 419 110 398 116 433 118 447 108 475 126 482 144 498 149 509 171 520 86Z"/>
+        <path d="M80 217 113 224 118 219 136 231 119 237 109 232 100 240 137 248 143 238 160 241 167 233 190 263 177 284 155 290 143 274 123 269 112 277 83 253Z"/>
+        <path d="M190 285l17-13 2 11-19 12ZM210 267l6-11 4 10-7 4Z"/>
+        <path d="M481 227 503 212 517 213 511 289 498 292 497 271 483 260 471 245Z"/>
+      </g>
+      <use href="#ridge" x="131" y="103"/><use href="#ridge" x="155" y="261"/>
+      <use href="#ridge" x="485" y="121"/><use href="#ridge" x="493" y="248"/>
+      <path stroke="#885733" stroke-width="18" d="M96 60a204 40 0 0 0 408 0M96 273a204 40 0 0 0 408 0"/>
+      <path stroke="#ffe4a6" stroke-width="14" d="M96 60a204 40 0 0 0 408 0M96 273a204 40 0 0 0 408 0"/>
+      <path stroke="#a4452b" stroke-width="8" stroke-dasharray="10 10" stroke-linecap="butt" d="M96 60a204 40 0 0 0 408 0M96 273a204 40 0 0 0 408 0"/>
+      <use href="#ship" transform="translate(254 172) scale(.74)"/>
+      <use href="#whale" transform="translate(296 222) scale(1.08 .96)"/>
+      <path d="M300 91V325" stroke-width="9" stroke="#483421" opacity=".18"/>
+      <path d="M303 91V325" stroke-width="1.3" stroke="#534630" opacity=".75"/>
+      <path d="M305 91V325" stroke-width="1.1" stroke="#fff3c9" opacity=".66"/>
+      <path d="M135 208q-17-9-18-22m3 29q-16-7-18-18" stroke="#faf4c5" stroke-width="2.5"/>
+    </g>
+    <use href="#roll" fill="url(#round)"/>
+    <defs><path id="clip" d="M278 104V81C278 61 311 62 311 81V133C311 149 287 148 287 133V90C287 80 302 80 302 90V123"/></defs>
+    <use href="#clip" stroke-width="8" stroke="#523623"/>
+    <use href="#clip" stroke="#e9a345" stroke-width="5.2"/>
+    <use href="#clip" stroke="#ffeb90" stroke-width="1.7" transform="translate(-1 -1)"/>
+  </g>
+  <svg y="460" width="1200" height="480" viewBox="0 0 1200 480" overflow="hidden">
+    <use href="#pacific"/>
+    <use href="#whale" x="0" y="232"/>
+    <use href="#whale" x="1200" y="232"/>
+  </svg>
+  <!-- Leave half a window beyond each end of the journey for rounding at small sizes. -->
+  <svg y="1360" width="2400" height="480" viewBox="0 0 2400 480" overflow="hidden">
+    <rect width="2400" height="480" fill="url(#sea)" stroke="none"/>
+    <use href="#pacific" x="-600"/>
+    <use href="#pacific" x="600"/>
+    <use href="#pacific" x="1800"/>
+    <use href="#whale" x="600" y="232"/>
+    <use href="#whale" x="1800" y="232"/>
+  </svg>
+</svg>
