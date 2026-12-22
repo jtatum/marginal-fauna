@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Tracks in Soft Mud · The Raccoon on Plate Eight · Marginal Fauna</title>
+<meta name="description" content="Hold a raccoon’s print to the light, or print the plate and trace your own hand on the other half.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/raccoon-on-plate-eight.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#f3efe5; color:#363328; font:18px/1.45 Baskerville,Georgia,serif; text-align:center }
+  main { padding:clamp(16px,3vw,30px) 14px }
+  h1 { margin:6px 0 14px; font:normal clamp(34px,6vw,54px)/1.08 Baskerville,Georgia,serif; letter-spacing:-.04em }
+  p { margin:0; text-wrap:balance }
+  .credit, .running { font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.14em; color:#83412f; text-transform:uppercase }
+  input { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  label { display:block; width:fit-content; margin:auto; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent }
+  .switch { display:inline-block; padding:10px 20px; background:#245046; color:#fffdf4; border-radius:3px; line-height:24px }
+  label:hover .switch, label:active .switch { background:#153e34 }
+  input:focus-visible + label .switch, a:focus-visible { outline:3px solid #974627; outline-offset:4px }
+  .leaf { display:block; position:relative; width:min(calc(100vw - 40px),max(244px,39vh),388px);
+    aspect-ratio:124/168; margin:19px auto 16px; color:#383529;
+    background:linear-gradient(90deg,#e1d5b5,#fff9e7 6%,#f9f1da);
+    box-shadow:1px 2px 2px #53472859,4px 3px #fff9ec,5px 4px 2px #59462435,6px 8px 14px #54432d26 }
+  .running { display:flex; justify-content:space-between; align-items:baseline; position:absolute; inset:3% 6% auto;
+    padding-bottom:1%; border-bottom:1px solid #a99d80; font-size:11px; color:#70432f }
+  .running strong { font:normal 17px Georgia,serif; letter-spacing:.15em; color:#25483e }
+  .paw { position:absolute; width:48.3871%; height:35.71429%; top:45.2381%; left:25.80645% }
+  .tracing { position:absolute; inset:0; width:100%; height:100%; opacity:0 }
+  .raised, .paper { display:none }
+  input:checked + label .raised, input:checked ~ .note .raised { display:inline }
+  input:checked + label .lowered, input:checked ~ .note .lowered { display:none }
+  input:checked + label .leaf { background:#fffef0; box-shadow:0 0 22px #fffdf2,0 2px 4px #4f452e55 }
+  input:checked + label .tracing { opacity:1 }
+  @media (prefers-reduced-motion:no-preference) { .tracing { transition:opacity .45s ease } }
+  .note { margin:auto; font-style:italic; color:#633923; max-width:38ch }
+  aside { margin:18px auto 12px; padding-top:12px; max-width:47ch; font-size:16px; border-top:1px solid #b9b19c }
+  a { color:#823c28; font-size:16px; text-underline-offset:4px }
+  @page { size:landscape; margin:10mm }
+  @media print {
+    body { background:white; color:black }
+    main { padding:0 }
+    main > :not(.paper) { display:none }
+    .paper { display:flex; position:relative; width:248mm; height:168mm; margin:0 auto; outline:.2mm solid #877b62 }
+    .paper::after { content:""; position:absolute; left:50%; height:100%; border-left:.25mm dashed #736855 }
+    .leaf { width:124mm; height:168mm; margin:0; background:none; box-shadow:none }
+    .running { font-size:9pt }
+    .running strong { font-size:14pt }
+    .cross { position:absolute; top:112mm; left:62mm; transform:translate(-50%,-50%); width:4mm; height:4mm }
+    .cross::before, .cross::after { content:""; position:absolute; background:none }
+    .cross::before { left:0; top:50%; width:100%; border-top:.3mm solid }
+    .cross::after { top:0; left:50%; height:100%; border-left:.3mm solid }
+    .directions { position:absolute; inset:auto 7mm 5mm; font:10pt/1.35 Georgia,serif }
+    .rule { display:block; width:50mm; height:2mm; margin:0 auto 2mm; border:solid currentColor; border-width:0 .25mm .25mm }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="credit">Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>Tracks in Soft Mud</h1>
+  </header>
+  <input type="checkbox" id="light" aria-label="Hold the plate to the light" aria-describedby="observation">
+  <label for="light">
+    <span class="switch"><span class="lowered">Hold to the light</span><span class="raised">Lower the plate</span></span>
+    <span class="leaf">
+      <span class="running"><strong>Raccoon</strong> Plate VIII</span>
+      <svg class="tracing" viewBox="0 0 124 168" fill="none" stroke="#665846" stroke-linecap="round" aria-hidden="true">
+        <defs>
+          <path id="pencil" d="M45 144Q45 131 40 126C32 119 28 110 19 103L9 95
+            C4 90 7 84 12 84Q17 84 22 89L33 95Q39 98 36 87
+            L30 57Q28 45 27 38C26 29 35 27 38 36Q42 48 45 62
+            Q49 78 51 69L50 43Q50 28 51 24C52 17 62 18 63 26
+            L65 64Q66 77 69 69L76 35C79 25 88 28 88 37
+            Q87 48 85 55L82 76Q82 84 86 78L99 56
+            M111 59C111 64 106 72 104 79Q98 93 94 108
+            C92 118 81 124 80 131L80 144"/>
+        </defs>
+        <use href="#pencil" stroke-width="1.3" opacity=".16"/>
+        <use href="#pencil" stroke-width=".58" opacity=".85"/>
+        <use href="#pencil" transform="translate(.42 -.22)" stroke-dasharray="12 3 6 14" stroke-width=".28"/>
+        <path d="M98 57l2-4m11 5v4m2-8-.4 1m-2.3-4.6.3.1" stroke-width=".6"/>
+      </svg>
+      <img class="paw" src="assets/raccoon-on-plate-eight.svg#print" alt="Five long black fingers and a palm, small enough to fit inside a child’s hand.">
+    </span>
+  </label>
+  <p class="note" id="observation" aria-live="polite" aria-atomic="true">
+    <span class="lowered">There’s a pencil line on the other side.</span>
+    <span class="raised">My hand shows through around his. The gap at the little finger is where I wriggled.</span>
+  </p>
+  <aside><p>To try it with your own hand, print this page on thin A4 or US Letter paper in landscape at 100% scale. You’ll need a pencil and a window.</p></aside>
+  <footer><a href="./#raccoon-on-plate-eight">Back to The Raccoon on Plate Eight</a></footer>
+  <div class="paper">
+    <div class="leaf">
+      <div class="running"><strong>Reader</strong> Left hand</div>
+      <span class="cross"></span>
+      <p class="directions">Centre your left palm on the cross. Trace as much of your hand as fits. Fold this half behind the print along the dashed line. Hold the paper up to a window.</p>
+    </div>
+    <div class="leaf">
+      <div class="running"><strong>Raccoon</strong> Plate VIII</div>
+      <img class="paw" src="assets/raccoon-on-plate-eight.svg#print" alt="A raccoon’s forepaw in soft mud.">
+      <p class="directions"><span class="rule"></span>5 cm<br>Tracks in Soft Mud · Marginal Fauna · Rowan</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>
