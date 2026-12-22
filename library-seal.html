@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Three rubbings · The Library Seal · Marginal Fauna</title>
+<meta name="description" content="Turn over three pencil rubbings of the library seal. Print a little folding book with half an inch of daylight in it.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/library-seal.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; background:#f3efe5; color:#383529; font:18px/1.5 Baskerville,Georgia,serif }
+  main { margin:auto; padding:clamp(14px,3vw,32px); text-align:center }
+  p { margin:0; text-wrap:balance }
+  .kicker { font:600 12px/1.5 'Avenir Next',sans-serif; letter-spacing:.15em; color:#854027; text-transform:uppercase }
+  h1 { margin:8px 0; font:normal clamp(36px,6vw,60px)/1.05 Baskerville,Georgia,serif; letter-spacing:-.04em }
+  fieldset { margin:18px auto 0; border:0; padding:0; min-width:0 }
+  input, legend { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  label { display:inline-flex; align-items:center; justify-content:center; min-height:44px; width:min(28%,102px);
+    border:1px solid #92886e; border-radius:3px; color:#254f42; cursor:pointer }
+  label:hover { background:#e3e7d7 }
+  input:checked + label { background:#265348; border-color:#265348; color:#fffaef }
+  input:focus-visible + label, a:focus-visible { outline:3px solid #974627; outline-offset:3px }
+  .slip { margin:24px auto 18px; width:min(90%,max(210px,32vh),324px); position:relative; aspect-ratio:2/3;
+    background:#fffbed; box-shadow:0 1px 2px #54432d66,3px 4px #f5eccf,4px 5px 1px #54432d55,7px 8px #fffbee,8px 9px 12px #54432d38 }
+  img { display:block; width:100%; height:100% }
+  .slip img, .note span { display:none }
+  #first:checked ~ * .first, #second:checked ~ * .second, #third:checked ~ * .third { display:block }
+  .note { color:#633923; font-style:italic }
+  aside { margin:20px auto 12px; padding-top:14px; max-width:45ch; border-top:1px solid #c4bca6; font-size:16px; text-wrap:balance }
+  a { color:#823c28; font-size:16px; text-underline-offset:4px }
+  .paper { display:none }
+  @page { size:landscape; margin:10mm }
+  @media print {
+    body { background:white; color:black }
+    main { padding:0 }
+    .kicker { font-size:9pt }
+    h1 { font-size:22pt; margin:1mm 0 6mm }
+    header p:last-child, fieldset, aside, footer { display:none }
+    .paper { display:block }
+    .strip { display:flex; margin:auto; width:9in; outline:.25mm dashed #484243 }
+    figure { margin:0; width:3in; height:4.5in; position:relative }
+    figure + figure::before { content:""; position:absolute; inset:0 auto 0 0; border-left:.25mm dotted #484243 }
+    figcaption { position:absolute; bottom:7%; width:100%; font-size:13pt }
+    .paper p { margin:6mm auto 0; font:11pt/1.4 Georgia,serif; max-width:175mm }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>Three rubbings</h1>
+    <p>Change slips. Keep your eye on his nose.</p>
+  </header>
+  <fieldset>
+    <legend>Which rubbing of the library seal?</legend>
+    <input type="radio" name="slip" id="first" checked><label for="first">First</label>
+    <input type="radio" name="slip" id="second"><label for="second">Second</label>
+    <input type="radio" name="slip" id="third"><label for="third">Third</label>
+    <div class="slip" aria-hidden="true">
+      <img class="first" src="assets/library-seal.svg#first" alt="">
+      <img class="second" src="assets/library-seal.svg#second" alt="">
+      <img class="third" src="assets/library-seal.svg#third" alt="">
+    </div>
+    <p class="note" aria-live="polite" aria-atomic="true">
+      <span class="first">A striped ball on the tip of the seal’s nose.</span>
+      <span class="second">Half an inch of daylight under the ball.</span>
+      <span class="third">Just the seal, looking straight up.</span>
+    </p>
+  </fieldset>
+  <aside>For a little folding book, print this page on A4 or US Letter in landscape. Choose 100% scale for an honest half inch.</aside>
+  <footer><a href="./#library-seal">Back to The Library Seal</a></footer>
+  <div class="paper">
+    <div class="strip">
+      <figure><img src="assets/library-seal.svg#first" alt="The ball rests on the seal’s nose."><figcaption>I</figcaption></figure>
+      <figure><img src="assets/library-seal.svg#second" alt="The ball is in the air."><figcaption>II</figcaption></figure>
+      <figure><img src="assets/library-seal.svg#third" alt="The seal looks up at an empty space."><figcaption>III</figcaption></figure>
+    </div>
+    <p>Cut round the dashed line. With the seals facing you, fold III behind II along the dotted line.
+      Tuck the pair behind I. Open the book one fold at a time.</p>
+    <p>Now close it slowly and see if he can catch it.</p>
+  </div>
+</main>
+</body>
+</html>

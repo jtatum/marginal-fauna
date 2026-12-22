@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Library Seal</title>
+  <desc>Three pencil rubbings lie on a green book. A whiskered seal balances a striped ball on his nose. On the next slip the ball is in the air. On the last the seal looks up at nothing.</desc>
+  <view id="first" viewBox="0 460 180 270"/>
+  <view id="second" viewBox="200 460 180 270"/>
+  <view id="third" viewBox="400 460 180 270"/>
+  <defs>
+    <linearGradient id="cloth" x2=".15" y2="1">
+      <stop stop-color="#235356"/><stop offset=".46" stop-color="#387368"/><stop offset="1" stop-color="#19454a"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="#fbefcf"/><stop offset=".24" stop-color="#fffbec"/><stop offset=".72" stop-color="#fff8e5"/><stop offset="1" stop-color="#f1dfba"/>
+    </linearGradient>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#424448"/><stop offset=".36" stop-color="#d5d4c7"/><stop offset=".58" stop-color="#fff9dc"/><stop offset="1" stop-color="#606166"/>
+    </linearGradient>
+    <pattern id="linen" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 1h4M2 0v4" stroke="#b8c492" stroke-width=".48" opacity=".26"/>
+    </pattern>
+    <pattern id="grain" width="29" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
+      <path d="M0 1h17m3 0h9M0 6l24 -1m1 0h4M0 11h8m5 .1h16" stroke="#fdf7df" stroke-width=".76" opacity=".6"/>
+      <path d="M2 3h4m2 0h17M4 8l22 .4M11 12h5" stroke="#151d28" stroke-width=".55" opacity=".54"/>
+    </pattern>
+    <path id="arc" d="M20 133a70 70 0 0 0 140 0"/>
+    <path id="star" d="M0 -6L1.7 -1.8L6 -1.5L2.4 1L3.7 5.6L0 3L-3.7 5.6L-2.4 1L-6 -1.5L-1.7 -1.8Z"/>
+    <g id="stamp">
+      <g stroke="#454851">
+        <path stroke-width="2.2" d="M71 59A76 76 0 1 0 131 69"/>
+        <path stroke-width=".85" d="M72 62A73 73 0 1 0 130 72"/>
+        <path stroke-width="1.4" d="M69 77A60 60 0 1 0 131 82"/>
+        <path stroke-width="1.7" stroke-dasharray=".5 4.5" d="M57 75Q35 88 26 114M134 84Q150 99 154 116"/>
+      </g>
+      <g fill="#3d4048">
+        <use href="#star" x="24" y="127"/><use href="#star" x="156" y="127"/>
+        <text font-family="Georgia,serif" font-size="11" font-weight="bold" letter-spacing="1.18"><textPath href="#arc" startOffset="50%" text-anchor="middle">BOROUGH PUBLIC LIBRARY</textPath></text>
+      </g>
+      <g stroke="#494c53" stroke-width="1.35">
+        <path d="M57 173q5 -3 10 0t10 0t10 0t10 0t10 0t10 0t10 0M69 179q5 -3 10 0t10 0t10 0t10 0"/>
+        <path opacity=".64" d="M83 184q5 -3 10 0t10 0"/>
+      </g>
+    </g>
+    <g id="seal">
+      <!-- The flukes and the far flipper. -->
+      <path fill="#40444c" d="M104 140Q116 150 132 150C141 150 137 156 130 158Q112 161 99 151M72 159Q56 157 53 142C49 134 45 134 46 143L49 151C38 143 33 147 41 154Q50 163 72 164"/>
+      <path stroke="#e3ded1" stroke-width="1.2" d="M50 142q2 9 8 13M43 151l9 6M117 154q9 2 16 -1"/>
+      <!-- Arched back, breast and cheek. -->
+      <path fill="#393e48" d="M52 157C82 158 66 115 90 114Q97 109 104 112C114 114 117 124 112 132C107 140 120 148 117 158C113 176 64 169 52 157Z"/>
+      <path fill="#676a6e" d="M58 158C85 156 70 118 94 116L100 132C92 150 98 167 81 166Q67 165 58 158"/>
+      <path fill="#e6e3db" d="M109 130C106 142 121 153 112 161Q104 168 87 166Q98 155 96 140Q96 131 92 126C96 111 111 111 112 124Z"/>
+      <path fill="#b5b4b4" d="M92 166Q104 163 105 153L103 140Q107 147 113 150C119 162 105 167 92 166"/>
+      <path fill="#3a3e47" stroke="#f5f0e4" stroke-width="1.35" d="M87 145Q96 142 100 150C103 157 110 162 120 164Q125 166 119 169Q107 173 95 164Q85 158 87 151"/>
+      <path stroke="#dbd9d2" stroke-width="1.15" d="M96 152q7 11 20 14M94 156q8 10 17 12"/>
+      <path fill="#363b45" d="M79 139l3 -4q3 -1 3 2l-3 4q-4 2 -3 -2M79 147q-1 -3 3 -4q3 2 0 5M71 155q4 -6 5 -2q-3 5 -5 2M87 131q2 -5 4 -2l-1 3q-4 2 -3 -1"/>
+      <path stroke="#fff9ec" d="M62 159q7 0 12 -7M78 146l1 -3M82 132q2 -8 7 -11"/>
+      <ellipse cx="91.5" cy="123.6" rx="4.7" ry="5.3" fill="#fffaf0"/>
+      <circle cx="92" cy="122.6" r="3.6" fill="#1c2029"/>
+      <circle cx="93.2" cy="121.3" r="1.2" fill="white"/>
+      <path fill="#fff8e6" stroke="#42434b" stroke-width="1.1" d="M96 117C97 111 111 109 113 119Q113 126 107 124Q100 128 96 121Z"/>
+      <path stroke="#282b34" stroke-width="1.4" d="M103 114l3 6q-2 4 -7 1m7 -1q4 2 5 -2"/>
+      <path fill="#232532" d="M97 112Q97 110 102 110Q109 110 106 113L103 116Q98 116 97 112"/>
+      <path stroke="white" d="M99 112l2 -.6"/>
+      <path stroke="#343841" stroke-width="1.3" d="M99 117Q89 108 77 107M98 117Q83 110 72 113M97 119Q86 115 75 119M110 117Q119 106 129 105M111 119Q123 112 134 114M110 121Q121 118 129 122"/>
+    </g>
+    <g id="ball">
+      <circle r="18" fill="#f8f4e9" stroke="#343a44" stroke-width="2"/>
+      <path fill="#3e424b" d="M-7 -7Q-17 -6 -18 4A18 18 0 0 0 -9 15Q-14 3 -7 -7M-7 -7Q8 -6 12 13A18 18 0 0 0 18 1Q10 -11 -7 -7M-7 -7Q-7 -14 2 -18Q-4 -19 -11 -14Z"/>
+      <circle cx="-7" cy="-7" r="3.5" fill="#31363e" stroke="#eee8dc"/>
+      <circle r="18" fill="url(#grain)" opacity=".7"/>
+    </g>
+    <g id="rubbing">
+      <g stroke="#333743" opacity=".085" stroke-width="5">
+        <path d="M14 114l49 -39L8 128L70 83L10 139L65 99L13 152L151 77L16 165L157 89L24 174L164 99L28 184L166 113L33 195L170 121L43 199L169 134L50 207L171 145L64 210L168 159L83 214L160 172L98 214L142 190"/>
+      </g>
+      <use href="#stamp"/><use href="#seal"/>
+      <path fill="url(#grain)" opacity=".52" d="M13 109L75 52L76 99L115 90L133 65L170 110L169 161L125 212L47 213L10 163Z"/>
+    </g>
+    <g id="one"><use href="#rubbing"/><use href="#ball" x="102" y="91"/></g>
+    <g id="two"><use href="#rubbing"/><use href="#ball" transform="translate(102 61) rotate(54)"/></g>
+    <g id="three"><use href="#rubbing"/></g>
+    <g id="slip">
+      <path fill="#081d28" opacity=".5" d="M1 4L183 5L183 274L3 275Z"/>
+      <path fill="url(#paper)" stroke="#534432" stroke-width="1.4" d="M0 0L49 1L52 0H153L180 -1L179 88L181 179L180 270L99 269L97 270L0 270L1 170L0 99L1 96Z"/>
+      <path stroke="#b28059" opacity=".55" d="M15 230H165M64 247H74M106 247H116"/>
+      <path stroke="#8a715d" stroke-width=".65" opacity=".4" d="M4 24l13 -10M7 25l7 -5M164 260l10 -7M171 261l4 -3M95 14l7 -1M26 223h6"/>
+    </g>
+    <g id="corner" stroke="#deb974" stroke-width="1.3">
+      <path d="M0 34V0H44M8 34V8H44M1 24C23 24 12 6 26 13S39 5 39 1M18 34Q18 24 27 24L38 24"/>
+      <path fill="#e7bf77" d="M10 10L20 4L16 16L4 20Z"/>
+      <use href="#star" x="43" y="23" fill="#ce9657"/>
+    </g>
+  </defs>
+
+  <g id="book" transform="rotate(-3 300 220)" stroke="#263741" stroke-width="2">
+    <path fill="#403226" opacity=".18" stroke="none" d="M58 46L553 53L556 412L53 416Z"/>
+    <rect x="53" y="33" width="496" height="373" rx="5" fill="#2c5954"/>
+    <path fill="#e7c78f" d="M63 364H544Q539 381 545 400L63 401Z"/>
+    <path stroke="#987046" stroke-width=".9" d="M92 396L543 394M113 390H542M81 388L542 386M470 397H544"/>
+    <path fill="#bb4832" d="M122 390H153L141 424L130 412L108 423Z"/>
+    <path stroke="#fb9762" stroke-width="1.1" d="M126 391L115 415M148 391L139 417"/>
+    <rect x="53" y="26" width="498" height="356" rx="6" fill="url(#cloth)"/>
+    <rect x="53" y="26" width="498" height="356" rx="6" fill="url(#linen)"/>
+    <path stroke="#162d37" stroke-width="3" d="M81 28V380"/>
+    <path stroke="#a9b499" stroke-width="1.1" d="M85 29V379M56 31V375"/>
+    <path stroke="#d9b36a" stroke-width="1.2" d="M98 39H536V369H98ZM104 46H530V362H104Z"/>
+    <use href="#corner" x="98" y="39"/><use href="#corner" transform="translate(536 39) scale(-1 1)"/>
+    <use href="#corner" transform="translate(98 369) scale(1 -1)"/><use href="#corner" transform="translate(536 369) scale(-1)"/>
+    <path stroke="#e0ba74" stroke-width="2" d="M55 48H78M55 54H78M55 352H78M55 358H78"/>
+  </g>
+  <g transform="translate(24 71)">
+    <use href="#slip"/><use href="#slip" x="186"/><use href="#slip" x="372"/>
+    <use href="#one"/><use href="#two" x="186"/><use href="#three" x="372"/>
+    <g fill="#9e432c" font-family="Georgia,serif" font-size="17" font-weight="bold" text-anchor="middle">
+      <text x="90" y="253">I</text><text x="276" y="253">II</text><text x="462" y="253">III</text>
+    </g>
+  </g>
+  <g id="pencil" transform="translate(173 389) rotate(-5)" stroke="#313340" stroke-width="1.8">
+    <path fill="#2e2927" opacity=".2" stroke="none" d="M0 6L48 -6H387Q396 2 389 19H47Z"/>
+    <path fill="#f2c58b" d="M0 0L46 -13H63V13H46Z"/>
+    <path fill="#c28a5b" stroke="none" d="M8 1L55 4L46 12Z"/>
+    <path fill="#353643" d="M0 0L15 -4Q20 0 15 4Z"/>
+    <path fill="#e59a28" d="M46 -13H348V13H46Q40 10 43 6Q34 0 43 -6Q41 -10 46 -13Z"/>
+    <path fill="#ffdc65" stroke="none" d="M45 -12H338V-6H44Q42 -10 45 -12"/>
+    <path fill="#ae5321" stroke="none" d="M44 6H337V12H47Q42 10 44 6"/>
+    <path stroke="#ffdf89" stroke-width="1.5" d="M54 -5H327M29 -5L40 -8"/>
+    <text fill="#372e28" stroke="none" x="303" y="4.5" font-family="Georgia,serif" font-weight="bold" font-size="13">4B</text>
+    <path fill="#d97861" d="M350 -13H379Q387 -13 387 -5V6Q387 13 380 13H350Z"/>
+    <path stroke="#f3ae8c" d="M359 -7H381"/>
+    <rect x="337" y="-14" width="26" height="28" rx="2" fill="url(#silver)"/>
+    <path stroke-width="1" d="M341 -13V13M344 -13V13M356 -13V13M359 -13V13"/>
+  </g>
+  <use href="#one" y="460"/><use href="#two" x="200" y="460"/><use href="#three" x="400" y="460"/>
+</svg>
