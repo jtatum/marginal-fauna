@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "comma-moth",
@@ -629,6 +629,19 @@
       "observation": "On the second rubbing there was half an inch of daylight between his nose and the ball.\n\nOn the third he was all by himself, looking straight up.\n\nI took all three slips to the desk.\n\nMiss Bell borrowed my pencil, took off her shoes and stood on the desk to make a rubbing of the ceiling.",
       "status": "Half an inch of daylight",
       "loose_leaf": true
+    },
+    {
+      "id": "catalogue-cuckoo",
+      "name": "The Catalogue Cuckoo",
+      "author": "Rowan",
+      "date": "2026-12-22",
+      "image": "assets/catalogue-cuckoo.svg",
+      "alt": "Two brown warblers bring flies to an open oak drawer labelled WAL–WAT. Between the warbler cards, a cream card marked CUCKOO has bright eyes and a wide yellow beak folded out of the paper.",
+      "illustrator": "Rowan",
+      "habitat": "In the drawer marked WAL–WAT",
+      "text": "All week two reed warblers have been bringing flies to the card catalogue.\n\nI stood on the low stool to see where the flies went. Between WARBLER, REED and WARBLER, SEDGE a card marked CUCKOO opened a tremendous yellow mouth.",
+      "observation": "This morning the card began to flutter.\n\nMiss Bell unscrewed the little brass knob on the front of the drawer. Very slowly she drew out a rod as long as my arm. It went through a hole at the foot of every card.\n\nI’d always supposed the other birds stayed of their own accord.",
+      "status": "Correctly filed under W"
     }
   ]
 }

@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="none" stroke="#302d35" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <title>The Catalogue Cuckoo</title>
+  <desc>Two brown warblers bring flies to an open oak drawer labelled WAL–WAT. Between the warbler cards, a cream card marked CUCKOO has bright eyes and a wide yellow beak folded out of the paper.</desc>
+  <defs>
+    <linearGradient id="oak" x2=".03" y2="1">
+      <stop stop-color="#e4a364"/><stop offset=".12" stop-color="#c87c42"/>
+      <stop offset=".48" stop-color="#b75a30"/><stop offset=".83" stop-color="#a3482a"/><stop offset="1" stop-color="#803625"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".23" y2="1">
+      <stop stop-color="#ffec95"/><stop offset=".32" stop-color="#e3a946"/>
+      <stop offset=".6" stop-color="#96512e"/><stop offset=".86" stop-color="#dd9137"/><stop offset="1" stop-color="#ffdc74"/>
+    </linearGradient>
+    <radialGradient id="knob" cx=".33" cy=".28" r=".75">
+      <stop stop-color="#fffbcb"/><stop offset=".35" stop-color="#f8c75a"/>
+      <stop offset=".65" stop-color="#cb7b30"/><stop offset=".86" stop-color="#81432c"/><stop offset="1" stop-color="#f1a841"/>
+    </radialGradient>
+    <linearGradient id="card" x2="0" y2="1">
+      <stop stop-color="#fffcdf"/><stop offset=".65" stop-color="#fff3cc"/><stop offset="1" stop-color="#dfbc8a"/>
+    </linearGradient>
+    <linearGradient id="feathers" x2=".4" y2="1">
+      <stop stop-color="#c38543"/><stop offset=".43" stop-color="#935431"/><stop offset="1" stop-color="#533834"/>
+    </linearGradient>
+    <linearGradient id="breast" x1="1" y1="0" x2=".36" y2=".87">
+      <stop stop-color="#fffbe1"/><stop offset=".45" stop-color="#ffe5aa"/><stop offset=".86" stop-color="#ce904a"/><stop offset="1" stop-color="#a25831"/>
+    </linearGradient>
+    <pattern id="grain" width="183" height="33" patternUnits="userSpaceOnUse">
+      <path stroke="#73331f" stroke-width=".85" d="M0 4Q42 5 64 9T150 5L183 4M0 15C68 15 100 27 183 15M0 28C42 28 50 21 92 25Q123 29 183 28M43 5L73 6M157 9L178 8M28 18L58 20"/>
+      <path stroke="#ffcd84" stroke-width=".9" d="M12 8Q60 9 91 14M108 13L153 10M67 28L138 31"/>
+    </pattern>
+    <g id="screw">
+      <circle r="4" fill="url(#knob)" stroke-width="1.3"/>
+      <path d="M-2 2L2 -2" stroke-width="1.1"/>
+    </g>
+    <g id="fly" stroke-width="1.4">
+      <path d="M-1 1C-14 -13 -20 2 -1 4M2 1C14 -13 19 1 3 4" fill="#d7eeec"/>
+      <path d="M-2 4l-4 4v2M2 4l5 2l1 3M2 5l3 6M-2 1l-4 -4"/>
+      <ellipse cy="4" rx="2.7" ry="5" fill="#333b40"/>
+      <path d="M-1 3l2 -1" stroke="#9eccc0" stroke-width="1"/>
+    </g>
+    <g id="eye">
+      <circle r="7.2" fill="#fff0bf" stroke="#753d26" stroke-width="1.4"/>
+      <circle r="5.4" fill="#21222b" stroke="none"/>
+      <circle cx="1.5" cy="-2.2" r="1.8" fill="#fffdf0" stroke="none"/>
+    </g>
+    <g id="lip">
+      <path fill="#e39253" d="M55 263L91 186H112L83 269Z"/>
+      <path fill="#7e3a26" d="M81 264L112 186V262Z"/>
+      <path stroke="#ffca80" stroke-width="1.4" d="M64 256L94 191H108"/>
+    </g>
+  </defs>
+
+  <ellipse cx="301" cy="408" rx="259" ry="13" fill="#704725" opacity=".18" stroke="none"/>
+  <path fill="#723222" d="M55 264L91 186H509L545 264Z"/>
+  <use href="#lip"/><use href="#lip" transform="translate(600) scale(-1 1)"/>
+  <g id="catalogue">
+    <path fill="#d7b88a" d="M104 260L111 159Q111 153 117 153H484Q490 153 490 159L498 260Z"/>
+    <path fill="#f7e5b8" d="M104 264V169Q104 162 112 162H486Q496 162 496 171V264Z"/>
+    <path fill="#a0bcab" d="M100 252V161Q100 154 108 154H342L371 111Q374 105 381 105H493Q501 105 501 112V252Z"/>
+    <text x="434" y="124" fill="#213939" font-family="Georgia,serif" font-size="11.8" font-weight="bold" text-anchor="middle" stroke="none">WARBLER, SEDGE</text>
+    <path d="M363 130H496M107 163H484M108 169H482" stroke="#557974" stroke-width="1"/>
+    <path fill="#e2c59b" d="M99 265V177Q99 170 106 170H493Q500 170 500 178V265Z"/>
+    <path fill="#fff3cd" d="M98 261V187Q98 179 105 179H492Q502 179 502 189V261Z"/>
+    <path stroke="#a6805c" stroke-width="1.2" d="M101 186H499M106 191H491"/>
+  </g>
+
+  <g id="cuckoo">
+    <path fill="#83603d" opacity=".5" stroke="none" d="M114 247L174 146L303 159L430 148L493 239Z"/>
+    <path fill="url(#card)" d="M110 265L120 164Q121 156 127 155L266 132H332L474 155Q480 156 481 164L490 265Z"/>
+    <path stroke="#bda784" stroke-width="1.25" d="M128 170L215 156M389 157L474 171M126 176L197 165M399 165L474 177"/>
+    <path stroke="#b85a49" stroke-width="1.35" d="M149 201L452 201"/>
+    <path stroke="#8fadb3" stroke-width="1" d="M133 228H470M133 240H470"/>
+    <text x="300" y="223" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="21" letter-spacing="3" fill="#262f3a" stroke="none">CUCKOO</text>
+    <g id="gape">
+      <path fill="#ac7744" stroke="none" opacity=".5" d="M242 147L309 201L368 153L304 120Z"/>
+      <path fill="#ffcc28" d="M238 144L300 88L362 144L300 193Z"/>
+      <path fill="#fff28b" stroke="none" d="M241 144L299 91L300 108Z"/>
+      <path fill="#e98b15" stroke="none" d="M359 144L300 191V179Z"/>
+      <path fill="#83252b" d="M249 144L300 105L351 144L300 180Z"/>
+      <path fill="#c13b27" stroke="none" d="M251 145H349L300 178Z"/>
+      <path fill="#521e29" stroke="none" d="M300 107L349 144L300 137Z"/>
+      <path fill="#ee7653" stroke="#77282b" stroke-width="1.4" d="M278 163Q279 146 300 152Q321 146 322 163L300 178Z"/>
+      <path stroke="#fff6ab" stroke-width="2.3" d="M244 145L293 181M311 103L352 140"/>
+      <path stroke="#783531" stroke-width="1.2" d="M300 89V105M300 181V192M239 144H249M352 144H361"/>
+      <path stroke="#412e30" stroke-width="2.5" d="M211 140Q220 128 234 132M365 132Q378 128 388 140"/>
+      <use href="#eye" transform="translate(224 150) scale(1.32)"/><use href="#eye" transform="translate(376 150) scale(-1.32 1.32)"/>
+      <path stroke="#bf8057" stroke-width="1.7" d="M213 165l-6 7M219 167l-5 8M225 168l-3 5M387 165l6 7M381 167l5 8M375 168l3 5"/>
+    </g>
+  </g>
+
+  <path fill="#a8c4b2" d="M97 273V213Q97 206 104 206H220Q226 206 228 211L240 238H496Q504 238 504 246V273Z"/>
+  <text x="162" y="225" fill="#203c3d" font-family="Georgia,serif" font-weight="bold" font-size="11.8" text-anchor="middle" stroke="none">WARBLER, REED</text>
+  <path fill="url(#card)" d="M93 270V243Q93 236 101 236H500Q507 236 507 243V270Z"/>
+  <path stroke="#865f4a" stroke-width="1.2" d="M95 240H506M94 245H507M92 251H507M92 257H507"/>
+  <path stroke="#eed295" stroke-width="3" d="M97 248H504M96 254H501"/>
+
+  <g id="drawer">
+    <rect x="55" y="259" width="490" height="147" rx="6" fill="url(#oak)" stroke-width="2.8"/>
+    <rect x="56" y="261" width="488" height="142" rx="5" fill="url(#grain)" stroke="none" opacity=".66"/>
+    <path stroke="#ffcd78" stroke-width="2" d="M59 395V266L62 263H539M68 270H531"/>
+    <path stroke="#713124" stroke-width="1.6" d="M63 397H537V268M72 389H529V275H72Z"/>
+    <path stroke="#eb9251" stroke-width="1.2" d="M73 392H530L533 390V276M75 385V278H527"/>
+    <rect x="175" y="286" width="250" height="68" rx="8" fill="#50291f" stroke="none" opacity=".6"/>
+    <rect x="175" y="281" width="250" height="66" rx="7" fill="url(#brass)" stroke-width="2.2"/>
+    <path stroke="#fff0a0" stroke-width="1.4" d="M179 337V288Q179 285 183 285H418"/>
+    <rect x="197" y="291" width="206" height="44" rx="2" fill="url(#card)"/>
+    <text x="300" y="323" font-family="Georgia,serif" font-size="29" letter-spacing="3" font-weight="bold" text-anchor="middle" fill="#352e31" stroke="none">WAL–WAT</text>
+    <use href="#screw" x="186" y="314"/><use href="#screw" x="414" y="314"/>
+    <path fill="url(#brass)" d="M202 339H398V357C369 346 231 346 202 357Z"/>
+    <path stroke="#ffe6a0" d="M208 342H392"/>
+    <ellipse cx="304" cy="379" rx="28" ry="17" fill="#5a2a23" opacity=".65" stroke="none"/>
+    <ellipse cx="300" cy="373" rx="25" ry="17" fill="url(#brass)"/>
+    <ellipse cx="300" cy="374" rx="19" ry="14" fill="#6f3924"/>
+    <circle cx="300" cy="376" r="16" fill="url(#knob)"/>
+    <path stroke="#fffcc5" stroke-width="2.6" d="M290 370Q293 365 299 365"/>
+  </g>
+  <g id="perched">
+    <path fill="#604136" d="M126 95L18 111Q6 115 16 119L60 121L24 126Q15 130 27 132L126 119Z"/>
+    <path stroke="#d29a61" stroke-width="1.3" d="M19 116L100 105M28 130L89 120M61 121L115 109"/>
+    <g stroke-width="3.6">
+      <path d="M130 118L125 135L138 153M161 117L157 135L169 147"/>
+      <path stroke="#d59148" stroke-width="1.7" d="M130 118L125 135L138 153M161 117L157 135L169 147"/>
+    </g>
+    <path stroke-width="2.1" d="M130 152Q133 149 137 152Q146 149 145 157M137 152Q141 153 139 158M161 148Q164 144 168 147Q178 144 176 151M168 147Q172 148 171 153"/>
+    <path fill="url(#breast)" d="M76 110Q108 98 125 74L172 47Q202 34 220 61L225 82C212 91 208 116 180 125Q156 134 124 120L112 119L116 117Q94 117 76 110Z"/>
+    <path fill="url(#feathers)" d="M66 114C106 97 121 61 160 53C182 28 222 37 225 69L215 78Q192 76 170 85L132 111Z"/>
+    <path stroke="#f1c481" stroke-width="2.4" d="M171 50Q195 33 215 53M180 50Q193 43 205 50"/>
+    <path fill="#ffe4ad" stroke="none" d="M219 61Q201 48 180 62L163 69Q188 65 197 66L218 73Z"/>
+    <path fill="#63382a" stroke="none" d="M219 73Q194 61 175 73L192 72L179 78L207 74L218 79Z"/>
+    <path fill="#fff5cd" stroke="none" d="M215 77C195 81 191 99 174 105L184 104L175 111Q203 108 218 83Z"/>
+    <use href="#eye" x="201" y="66"/>
+    <path fill="#c78c49" d="M216 71Q234 76 258 100Q232 91 215 81Z"/>
+    <path fill="#4e3831" d="M216 71Q234 76 258 100L215 77Z"/>
+    <path stroke-width="1.25" stroke="#bd8249" d="M201 89l-8 4M205 92l-9 6M186 115l-8 5M173 115l-7 4M163 115l-6 2"/>
+    <path fill="url(#feathers)" d="M162 73C146 61 115 73 98 89L64 111Q58 116 74 114Q66 120 83 117Q81 123 122 114C143 110 175 95 162 73Z"/>
+    <path fill="#a66432" d="M163 77C148 64 128 71 110 86Q131 78 123 87Q142 81 136 89Q158 88 145 99Q165 94 163 77Z"/>
+    <g stroke="#efb966" stroke-width="1.6">
+      <path d="M69 111L116 88M76 115L123 94M86 117L130 101M102 115L137 105"/>
+      <path d="M111 86Q127 73 146 73M128 81l9 -3M140 84l9 -3M152 86l5 -4"/>
+    </g>
+    <path stroke="#4f352e" stroke-width="1.3" d="M163 61l9 -5M160 66l13 -5M155 57l6 -2"/>
+    <use href="#fly" transform="translate(257 99) rotate(25)"/>
+  </g>
+
+  <g id="flying">
+    <path fill="#916039" d="M423 65Q422 33 395 12Q418 13 434 31Q431 20 425 15Q450 21 461 60Z"/>
+    <path stroke="#f6ba6a" stroke-width="1.5" d="M404 17Q426 28 434 48M433 25Q444 35 446 48"/>
+    <path fill="#604136" d="M479 63L583 46Q589 48 582 53L548 65L585 62Q596 63 586 69L496 84Z"/>
+    <path stroke="#db9a5a" stroke-width="1.4" d="M575 51L521 65M580 66L523 75"/>
+    <path stroke-width="2.3" d="M475 84L490 96L503 93L511 97M503 93L514 93M491 81L506 89L519 84L526 88"/>
+    <path fill="url(#breast)" d="M384 63Q391 31 423 40Q453 54 488 53L532 72Q505 75 485 85Q456 105 424 89C412 83 398 82 384 76Z"/>
+    <path fill="url(#feathers)" d="M384 65Q390 33 421 37C440 40 442 51 463 51L500 50L527 70L481 66Q445 75 423 68Q399 61 384 70Z"/>
+    <path fill="#ffebb2" stroke="none" d="M388 57Q403 45 429 56Q411 53 392 64Z"/>
+    <path stroke="#673827" stroke-width="3" d="M390 66Q407 56 426 64"/>
+    <path stroke="#fee2a1" stroke-width="1.6" d="M399 46q10 -7 23 -4M417 46l10 3M423 57l10 2"/>
+    <use href="#eye" transform="translate(405 61) scale(-1 1)"/>
+    <path fill="#ca9042" d="M388 63Q372 68 343 90Q375 82 391 73Z"/>
+    <path fill="#443330" d="M388 63Q372 68 343 90L390 68Z"/>
+    <path stroke="#ac6837" stroke-width="1.4" d="M415 75l7 4M421 75l8 4M431 79l5 3M460 87l6 -1M470 84l6 -2"/>
+    <path fill="url(#feathers)" d="M440 61C454 25 487 24 532 9Q546 6 530 20Q564 9 537 28Q571 22 542 38Q571 35 545 48Q561 49 545 55Q556 58 538 63Q501 77 468 75Q444 75 440 61Z"/>
+    <path fill="#bc7836" d="M444 63Q457 33 496 31L485 40L502 37L490 48L504 47L486 59Q501 60 482 67Q457 73 444 63Z"/>
+    <g stroke="#f1b562" stroke-width="1.65">
+      <path d="M452 51Q462 39 476 37M454 59l14 -11M463 61l15 -10M471 64l10 -6M490 34L530 15M496 40L539 23M501 47L543 33M501 53L543 43M495 61L542 52M485 68L534 60"/>
+    </g>
+    <use href="#fly" transform="translate(344 90) rotate(-25)"/>
+  </g>
+</svg>
