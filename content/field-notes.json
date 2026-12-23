@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entries": [
     {
       "id": "comma-moth",
@@ -669,6 +669,19 @@
       "text": "I’d been told any number of times what would happen if I put my cup down on a book.\n\nNobody had mentioned the frog.",
       "observation": "When Father came in I put my hand over it.\n\n“Let’s see,” he said.\n\nHe looked for such a long time that I could feel my ears getting hot.\n\nThen he took a sip of tea, let one drop run down the outside of his cup and set it very carefully on the polished table beside the atlas.\n\nWhen he lifted it the frog changed ponds.\n\nBy the time Mother came down to breakfast we’d got him as far as the marmalade.",
       "status": "The first crossing"
+    },
+    {
+      "id": "star-chart-bear",
+      "name": "The Star-Chart Bear",
+      "author": "Rowan",
+      "date": "2026-12-23",
+      "image": "assets/star-chart-bear.svg",
+      "alt": "On a folded blue star chart, a golden bear cub slides feet first down a white pencil line into his mother’s outstretched paws. A little staircase zigzags back up the sky.",
+      "illustrator": "Rowan",
+      "habitat": "On the dark blue chart that folds out of the back of my book of stars",
+      "text": "“Draw an imaginary line from the Great Bear to the Little Bear,” said the book.\n\nThe white pencil was the only one in the tin that still reached both ends.",
+      "observation": "When I tipped the chart up to read the small print, the Little Bear sat down on my line and slid all the way to his mother.\n\nIt took him ages to scramble back up.\n\nThe steps are mine too.",
+      "status": "A use for the white pencil"
     }
   ]
 }
