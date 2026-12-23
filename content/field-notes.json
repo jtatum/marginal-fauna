@@ -656,6 +656,19 @@
       "observation": "He moved my thumb out a little.\n\nThen he pressed each of my fingers down in turn, right to the tips, and lifted my hand straight up by the wrist.\n\nI should very much like to see his book.",
       "status": "An impression taken in soft mud",
       "loose_leaf": true
+    },
+    {
+      "id": "tea-ring-frog",
+      "name": "The Tea-Ring Frog",
+      "author": "Rowan",
+      "date": "2026-12-22",
+      "image": "assets/tea-ring-frog.svg",
+      "alt": "A spotted green frog leaps from a tea stain on the flyleaf of an open atlas towards a second brown ring on the polished wood. A blue and white cup of tea stands just beyond it.",
+      "illustrator": "Rowan",
+      "habitat": "On the flyleaf of the atlas, just inside the brown ring",
+      "text": "I’d been told any number of times what would happen if I put my cup down on a book.\n\nNobody had mentioned the frog.",
+      "observation": "When Father came in I put my hand over it.\n\n“Let’s see,” he said.\n\nHe looked for such a long time that I could feel my ears getting hot.\n\nThen he took a sip of tea, let one drop run down the outside of his cup and set it very carefully on the polished table beside the atlas.\n\nWhen he lifted it the frog changed ponds.\n\nBy the time Mother came down to breakfast we’d got him as far as the marmalade.",
+      "status": "The first crossing"
     }
   ]
 }
