@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Dress Susan for the Weather · The Paper Doll’s Dog · Marginal Fauna</title>
+<meta name="description" content="Say “Walk?” to Susan’s dog, or print the paper doll, yellow raincoat and spotted dog to cut out and fold.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/paper-dolls-dog.html">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; color:#35362b; background:#f3efe5; text-align:center; font:18px/1.5 Baskerville,Georgia,serif }
+  main { padding:clamp(16px,4vh,42px) 14px }
+  p { margin:0; text-wrap:balance }
+  .credit { color:#83412f; font:600 12px/1.5 'Avenir Next',sans-serif; text-transform:uppercase; letter-spacing:.14em }
+  h1 { font:normal clamp(32px,5.4vw,52px)/1.08 Baskerville,Georgia,serif; letter-spacing:-.04em; margin:10px 0 4px; text-wrap:balance }
+  input { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+  label { display:block; width:fit-content; margin:auto; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent }
+  img { display:block; width:min(100%,max(320px,68vh),650px); height:auto; margin:0 auto 8px }
+  .switch { display:inline-block; background:#26554e; color:#fffdf4; border-radius:3px; padding:9px 24px; min-width:150px }
+  label:hover .switch, label:active .switch { background:#183e36 }
+  input:focus-visible + label .switch, a:focus-visible { outline:3px solid #973f29; outline-offset:4px }
+  .away, .paper, input:checked + label .home, input:checked ~ .note .home { display:none }
+  input:checked + label img.away { display:block }
+  input:checked + label span.away, input:checked ~ .note .away { display:inline }
+  .note { font-style:italic; color:#663729; max-width:35ch; margin:12px auto 0 }
+  aside { font-size:16px; max-width:52ch; border-top:1px solid #b9b19c; margin:18px auto 10px; padding-top:13px }
+  a { font-size:16px; color:#823c28; text-underline-offset:4px }
+  @page { size:landscape; margin:10mm }
+  @media print {
+    body { background:white; color:black }
+    main { padding:0 }
+    main > :not(.paper) { display:none }
+    .paper { display:block; width:224mm; margin:auto; break-inside:avoid }
+    .paper img { width:100%; margin:0 }
+    .paper p { font:11pt/1.35 Georgia,serif }
+    .paper .credit { font:600 9pt/1.4 sans-serif; margin-top:2mm; color:black }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="credit">Marginal Fauna · A loose leaf by Rowan</p>
+    <h1>Dress Susan for the Weather</h1>
+  </header>
+  <input id="walk" type="checkbox" aria-label="Take the dog for a walk" aria-describedby="observation">
+  <label for="walk">
+    <img class="home" src="assets/paper-dolls-dog.svg#waiting" width="600" height="440" alt="Susan wears a yellow raincoat. A spotted paper dog is fastened across the toes of her red boots.">
+    <img class="away" src="assets/paper-dolls-dog.svg" width="600" height="440" alt="The dog leaps ahead of Susan, his white tab sticking out behind him.">
+    <span class="switch"><span class="home">“Walk?”</span><span class="away">Fold him back</span></span>
+  </label>
+  <p class="note" id="observation" aria-live="polite" aria-atomic="true">
+    <span class="home">One white tab holds him to her boot.</span>
+    <span class="away">He’s wagged it straight. The raincoat is still on.</span>
+  </p>
+  <aside><p>Print this page in landscape on A4 or US Letter paper for a sheet of cutouts. You’ll need scissors. The dog won’t need any glue.</p></aside>
+  <footer><a href="./#paper-dolls-dog">Back to The Paper Doll’s Dog</a></footer>
+  <div class="paper">
+    <img src="assets/paper-dolls-dog.svg#cutouts" width="600" height="440" alt="Three cutouts. Susan in her gumboots, a raincoat with two shoulder tabs and a dog with one long tab.">
+    <p>Cut around the outside of each piece, keeping the white tabs. Fold on the dotted lines.<br>Fit the coat over Susan’s shoulders. Lay the dog across her toes and tuck his tab behind the boot on your left.</p>
+    <p class="credit">Dress Susan for the Weather · Showers · Marginal Fauna · Rowan</p>
+  </div>
+</main>
+</body>
+</html>
