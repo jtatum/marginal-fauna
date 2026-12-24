@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Wrapping-Paper Robin</title>
+  <desc>A redbreast printed on holly paper is divided between two parcels. Its beak points at a crumb of toast. The parcel with the feet is clear of its shadow.</desc>
+  <defs>
+    <pattern id="check" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-6)">
+      <rect width="48" height="48" fill="#a3c6c9"/>
+      <path d="M12 0V48M0 12H48" stroke="#497f91" stroke-opacity=".45" stroke-width="23"/>
+      <path d="M3 0V48M20 0V48M0 3H48M0 20H48" stroke="#285568" stroke-opacity=".44" stroke-width="1.4"/>
+      <path d="M29 0V48M0 29H48" stroke="#faefcd" stroke-opacity=".7" stroke-width="2"/>
+    </pattern>
+    <pattern id="engraving" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(36)">
+      <path d="M1 0V5" stroke="#462d29" stroke-width="1.4" stroke-opacity=".4"/>
+    </pattern>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="#fffbdf"/><stop offset=".74" stop-color="#fbe9bb"/><stop offset="1" stop-color="#eecb90"/>
+    </linearGradient>
+    <linearGradient id="bib" x1="0" y1="0" x2=".48" y2="1">
+      <stop stop-color="#ef912e"/><stop offset=".46" stop-color="#df5125"/><stop offset="1" stop-color="#a92c1b"/>
+    </linearGradient>
+    <path id="glint" d="M0-7Q1-1 6 0Q1 1 0 7Q-1 1-6 0Q-1-1 0-7Z" fill="#d39430"/>
+    <g id="leaf">
+      <path d="M0 0Q-6-9-15-6Q-14-12-24-14Q-26-20-35-21Q-28-23-24-31Q-18-23-10-27Q-12-19-2-17Q-7-12 0 0Z" fill="#205744" stroke="#133d34" stroke-width="1.2"/>
+      <path d="M-1-2Q-15-20-27-21Q-15-13-12-9Z" fill="#62906a"/>
+      <path d="M-2-2Q-12-16-26-21M-12-13l-2-7m-3 4-6-1" stroke="#f5d790" stroke-width="1"/>
+    </g>
+    <g id="sprig">
+      <use href="#leaf"/><use href="#leaf" transform="rotate(103) scale(.91)"/>
+      <path d="M0-4Q2 1-3 10" stroke="#41694a" stroke-width="2.2"/>
+      <g fill="#c53b22" stroke="#833021" stroke-width="1">
+        <circle cx="-5" cy="-2" r="5"/><circle cx="5" cy="-4" r="5.6"/><circle cy="4" r="5.3"/>
+      </g>
+      <path d="M-7-3l1-1M3-6l1-1M-2 3l1-1" stroke="#ffc28b" stroke-width="2"/>
+    </g>
+    <g id="bow" stroke="#7b291c" stroke-width="1.6">
+      <path d="M0 1C-13 10-35 15-31 37L-25 32L-20 36Q-24 24-8 16L4 5M0 3C13 10 12 31 33 26L28 20L32 15Q20 23 8 0" fill="#b63323"/>
+      <path d="M0 0C-21-34-46-21-33-6C-26 2-10 2 0 3C11-4 35-1 33-18C31-35 5-18 0 0Z" fill="#e15231"/>
+      <path d="M-3 1C-17-8-32-19-33-10Q-33 0-3 1M3 0C18-15 30-26 30-16Q31-8 3 0" fill="#872720"/>
+      <path d="M-29 29C-24 15-12 20 0 3M6 1Q22-22 29-22M-6-4Q-19-20-28-17M9 7l6 9" stroke="#ffa768" stroke-width="1.6"/>
+      <path d="M-6-4L3-6Q9-2 6 5L-3 7Z" fill="#cb3924"/><path d="M-3-3l5-1" stroke="#ffb672" stroke-width="2"/>
+    </g>
+    <g id="robin" stroke="#382f28" stroke-width="2.7">
+      <!-- Feet, tail and the continuous outline of the print. -->
+      <path d="M22 55L14 82L22 101L4 104M21 101L34 105M18 101L10 109M52 46L51 73L69 96L50 102M69 96L82 98M64 98L58 106" stroke-width="3.8"/>
+      <path d="M15 82l5 14M52 74l13 18" stroke="#c58753" stroke-width="1.4"/>
+      <path fill="#554237" d="M44-21L164-88L175-82L164-70L183-75L187-65L72 4L44 5Z"/>
+      <path d="M65-12L160-80M79-10L168-72M86-6L175-63" stroke="#c59a65" stroke-width="2"/>
+      <path fill="#966546" d="M-165 20C-172-20-134-66-83-64C-52-67-41-55-22-55L-29-60C12-54 46-35 89-32L80-23L98-22C83-6 83 15 64 31L67 35L53 41L55 46Q-6 98-89 72L-87 77Q-137 66-146 38Z"/>
+      <path fill="#fef2d4" stroke="none" d="M-110 58C-53 73-44 33-30 8Q11-4 72 18L62 30L64 34L50 40L52 45L40 53L37 59Q-18 93-91 69L-90 74Z"/>
+      <path fill="#b8a98c" stroke="none" d="M-63 72Q-23 77 0 61L-6 69Q25 62 48 44L39 44L62 27L37 28L-41 19Z"/>
+      <path fill="#586668" stroke="none" d="M-142-32Q-88-83-41-34Q-23-20-15 14L-21 10L-15 28L-23 24Q-28 49-58 65L-54 59L-76 70Z"/>
+      <path fill="url(#bib)" stroke="none" d="M-163 22Q-165-5-144-26C-117-52-67-47-48-7L-44-11L-41 2L-36-2Q-28 32-53 49L-42 46L-65 61L-59 62Q-104 82-133 54Q-145 44-146 35Z"/>
+      <path d="M-157 8Q-144-30-110-34M-147 10l7-9m42-32 10 3m-2 5 14 6m1 9 6 6m-9 3 8 10m-13-4 6 7" stroke="#ffb24e" stroke-width="2.6"/>
+      <path d="M-138 32l12 13m2-3 11 9m-5 3 12 5m2-7 8 4m10-6 8-3m-2-6 9-5m14-4 5-10" stroke="#8d301e" stroke-width="2.1"/>
+      <path d="M-118-48l10-4m5 0 9-3m7 2 14 1m-3 6 12 4m13 5 6 4m-5 5 9 6m12 15 3 8m-4 2 3 7" stroke="#e7c08a" stroke-width="2.4"/>
+      <path d="M-164 13L-196 46L-150 31Z" fill="#3b3130"/>
+      <path d="M-190 42L-160 25L-154 31Z" fill="#c38344" stroke-width="1.1"/>
+      <path d="M-125-9Q-119-20-103-15" stroke="#fac067" stroke-width="3.5"/>
+      <circle cx="-113" cy="-1" r="11" fill="#f9bb68" stroke="none"/>
+      <circle cx="-113" cy="-2" r="9.5" fill="#17242c" stroke="#35211a" stroke-width="1.4"/>
+      <circle cx="-116" cy="-5" r="3.1" fill="#fffbe4" stroke="none"/>
+      <path fill="#664938" d="M-20-34C9-52 46-29 76-33L122-39L106-24L114-24L94-11L98-8L65 10Q9 29-14 9C-33-7-33-21-20-34Z"/>
+      <path d="M-17-33Q6-47 50-30Q16-22 17-8L6-8L8 1Q-14 10-25-13Z" fill="#a97547" stroke="none"/>
+      <path d="M-20-22q6-8 13-8m-7 16 13-6m-5 12 13-6M6-25l13-5M4-2Q13 6 22-7M28-7L87-28M26 1L95-24M37 6L82-10M55 8L86-4" stroke="#e0b26d" stroke-width="2.4"/>
+      <path d="M8 14L40 11L54 14L26 33L41 33L15 52L-16 62L4 43Z" fill="url(#engraving)" stroke="none"/>
+      <path d="M-12 53l-8 9m1-19-7 9m1 3-9 8m12 5 8-5m28-14 8-5m-16 15 7-3" stroke="#715b47" stroke-width="1.8"/>
+    </g>
+    <clipPath id="front"><path d="M-202-117H0V131H-202Z"/></clipPath>
+    <clipPath id="back"><path d="M0-117H218V131H0Z"/></clipPath>
+  </defs>
+  <g id="plate" stroke="#48392d" stroke-width="2.2">
+    <path fill="#f5e1b7" stroke-width="1.4" d="M14 10H586V430H14Z"/>
+    <path fill="url(#check)" stroke="#284957" d="M22 18H578V422H22Z"/>
+    <g stroke="#fde8b2" stroke-width="2" stroke-dasharray="6 6">
+      <path d="M28 24H572V416H28Z"/>
+    </g>
+    <g id="shadows" fill="#153d50" stroke="none">
+      <path d="M79 201L286 195L306 377L102 397L87 385Z" opacity=".56"/>
+      <path d="M318 373Q345 360 427 368L538 381L559 398Q536 409 489 407L334 390Z" opacity=".48"/>
+      <path d="M345 379Q408 368 532 394Q459 397 345 379Z" opacity=".55"/>
+    </g>
+    <g id="first-book" transform="translate(286 215) rotate(-5)">
+      <path d="M-202-117H0L5-96V152L-197 152L-202 131Z" fill="#bf8a53"/>
+      <path d="M-202 131L-197 152H5L0 131Z" fill="#e3af6a"/>
+      <path d="M-202 131L-177 151L-158 132M5 152L-20 132L-39 152" fill="#c78f55" stroke-width="1.2"/>
+      <path d="M-184 140h34m26 1h11m44-4h21m-46 9h16" stroke="#ffe1a1" stroke-width="2"/>
+      <path d="M-202-117H0V131H-202Z" fill="url(#paper)"/>
+      <g clip-path="url(#front)">
+        <use href="#sprig" transform="translate(-178 -43) rotate(-44) scale(.68)"/>
+        <use href="#sprig" transform="translate(-39 -86) rotate(76) scale(.81)"/>
+        <use href="#sprig" transform="translate(-125 110) rotate(-34) scale(.96)"/>
+        <use href="#sprig" transform="translate(-39 102) rotate(40) scale(.78)"/>
+        <use href="#sprig" transform="translate(-201 92) rotate(39) scale(.79)"/>
+        <use href="#sprig" transform="translate(-104 -121) rotate(147) scale(.78)"/>
+        <g stroke="none">
+          <use href="#glint" x="-93" y="-74"/><use href="#glint" x="-148" y="-56"/>
+          <use href="#glint" x="-185" y="-9"/><use href="#glint" x="-168" y="56"/>
+          <use href="#glint" x="-84" y="99"/><use href="#glint" x="-70" y="121"/>
+          <use href="#glint" x="-11" y="105"/><use href="#glint" x="-11" y="-57"/>
+        </g>
+        <use href="#robin"/>
+      </g>
+      <path d="M-202-90H0L5-71V-62L0-81H-202Z" fill="#b02f20" stroke="#75291b" stroke-width="1.4"/>
+      <path d="M-201-87H-1" stroke="#fa8d4d" stroke-width="2"/>
+      <use href="#bow" transform="translate(-149 -87) rotate(-13) scale(.93)"/>
+      <path d="M-201-114V128M-199 129H-3" stroke="#fff7d0" stroke-width="1.8"/>
+      <path d="M0-117V131" stroke-width="2.3"/>
+    </g>
+    <g id="atlas" transform="translate(338 171) rotate(6)">
+      <path d="M0-117L-9-85V164H209L218 131Z" fill="#a4784f"/>
+      <path d="M-9 164H209L218 131H0Z" fill="#dda55f"/>
+      <path d="M-9 164L31 131L52 164M209 164L184 131L152 164" fill="#b9814f" stroke-width="1.3"/>
+      <path d="M0 131L23 149H194L218 131" fill="#f1c57e" stroke-width="1.4"/>
+      <path d="M13 139L25 147H193L210 133M-5-84V45M-5 61V93" stroke="#ffe3a1" stroke-width="2"/>
+      <path d="M0-117H218V131H0Z" fill="url(#paper)"/>
+      <g clip-path="url(#back)">
+        <use href="#sprig" transform="translate(37 -77) rotate(-13) scale(.84)"/>
+        <use href="#sprig" transform="translate(115 -86) rotate(41) scale(.76)"/>
+        <use href="#sprig" transform="translate(177 -8) rotate(56) scale(1.05)"/>
+        <use href="#sprig" transform="translate(127 55) rotate(-34) scale(.87)"/>
+        <use href="#sprig" transform="translate(214 60) rotate(-18) scale(.76)"/>
+        <use href="#sprig" transform="translate(206 -125) rotate(169) scale(.9)"/>
+        <g stroke="none">
+          <use href="#glint" x="75" y="-62"/><use href="#glint" x="89" y="-103"/>
+          <use href="#glint" x="148" y="-95"/><use href="#glint" x="205" y="-66"/>
+          <use href="#glint" x="131" y="0"/><use href="#glint" x="81" y="53"/>
+          <use href="#glint" x="177" y="53"/><use href="#glint" x="200" y="82"/>
+          <use href="#glint" x="106" y="91"/><use href="#glint" x="36" y="86"/>
+        </g>
+        <use href="#robin"/>
+      </g>
+      <path d="M0 113H218V122H0L-9 155V146Z" fill="#b02f20" stroke="#75291b" stroke-width="1.4"/>
+      <path d="M2 116H217" stroke="#fa8d4d" stroke-width="2"/>
+      <use href="#bow" transform="translate(164 117) rotate(12) scale(1.2)"/>
+      <path d="M2-115H215V128" stroke="#fff8d2" stroke-width="2"/>
+      <path d="M0-117V131" stroke-width="2.3"/>
+    </g>
+    <g id="crumb" stroke-width="1.6">
+      <path d="M45 289Q56 283 71 288Q74 297 52 297Z" fill="#2e5664" stroke="none"/>
+      <path d="M44 286L46 279L54 278L60 274L66 278L69 285L61 291L52 289Z" fill="#db8533"/>
+      <path d="M45 282L49 276L55 276L59 273L65 277L61 280L61 285L54 286Z" fill="#ffdb83"/>
+      <path d="M52 280l1 1m4-2h1" stroke="#b86323" stroke-width="2"/>
+      <path d="M50 301l2 4 5-2-2-4ZM71 294l4 2 2-3-4-3Z" fill="#f9bd5a"/>
+    </g>
+    <path d="M303 109Q290 79 299 51M310 80Q304 67 308 48M542 67l13-20M551 71l12-9" stroke="#20465b" stroke-width="2.6"/>
+    <path d="M306 105Q294 76 301 54M545 67l11-17" stroke="#fdf0bd" stroke-width="1.6"/>
+  </g>
+</svg>

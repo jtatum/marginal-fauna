@@ -722,6 +722,19 @@
       "text": "Behind number one was a square of red flannel.\n\nBehind number two was a bit of my old pyjamas. I knew the little blue boats.",
       "observation": "By bedtime on the twenty-third my brother had eaten twenty-three chocolate bells.\n\nI had twenty-three bits of stuff.\n\nOn Christmas Eve I opened the last little door and found a dormouse fast asleep.\n\nWithout opening his eyes he took hold of the red flannel and pulled all twenty-three up to his chin.",
       "status": "Twenty-three squares, tucked in"
+    },
+    {
+      "id": "wrapping-paper-robin",
+      "name": "The Wrapping-Paper Robin",
+      "author": "Rowan",
+      "date": "2026-12-24",
+      "image": "assets/wrapping-paper-robin.svg",
+      "alt": "A redbreast printed on holly paper is divided between two parcels. Its beak points at a crumb of toast. The parcel with the feet is clear of its shadow.",
+      "illustrator": "Rowan",
+      "habitat": "Among the sprigs of holly on the bookshop’s Christmas paper",
+      "text": "The bookseller cut straight through a robin when she wrapped our presents.\n\nI got the half that pecks. My brother got the half that hops.",
+      "observation": "I put a crumb of toast just out of reach of the beak.\n\nFrom the far end of the breakfast table, in three neat hops, came my brother’s parcel.\n\nWe weighed his atlas afterwards.\n\nFour pounds six ounces.",
+      "status": "The second hop"
     }
   ]
 }
