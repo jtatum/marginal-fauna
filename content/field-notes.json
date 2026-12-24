@@ -696,6 +696,19 @@
       "observation": "I folded the little white tabs over Susan’s shoulders and round the backs of her legs.\n\nThe dog had just the one.\n\nI folded it round her ankle.\n\n“Walk?” said Susan.\n\nHe wagged it straight again.",
       "status": "One tab, lightly creased",
       "loose_leaf": true
+    },
+    {
+      "id": "puzzle-book-stoat",
+      "name": "The Puzzle-Book Stoat",
+      "author": "Rowan",
+      "date": "2026-12-23",
+      "image": "assets/puzzle-book-stoat.svg",
+      "alt": "Three crows watch a snowy field. Below a red wooden gate, the black tip of a white stoat’s tail just touches a rolling ink circle. The heading ANSWERS is upside down.",
+      "illustrator": "Rowan",
+      "habitat": "Upside down at the foot of the page marked ANSWERS",
+      "text": "FIND THE STOAT, said my Christmas annual.\n\nI found a gate, three crows and a great deal of snow.",
+      "observation": "There was the same field in miniature, with a fine black ring round a patch of snow.\n\nI went for the magnifying glass.\n\nWhen I got back the ring was bowling along towards the gate.\n\nEvery so often the black tip of a tail came up out of the snow and gave it another flick.",
+      "status": "The answer at large"
     }
   ]
 }
