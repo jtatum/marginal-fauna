@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "entries": [
     {
       "id": "comma-moth",
@@ -709,6 +709,19 @@
       "text": "FIND THE STOAT, said my Christmas annual.\n\nI found a gate, three crows and a great deal of snow.",
       "observation": "There was the same field in miniature, with a fine black ring round a patch of snow.\n\nI went for the magnifying glass.\n\nWhen I got back the ring was bowling along towards the gate.\n\nEvery so often the black tip of a tail came up out of the snow and gave it another flick.",
       "status": "The answer at large"
+    },
+    {
+      "id": "advent-calendar-dormouse",
+      "name": "The Advent-Calendar Dormouse",
+      "author": "Rowan",
+      "date": "2026-12-24",
+      "image": "assets/advent-calendar-dormouse.svg",
+      "alt": "In the open dormer marked 24, a golden dormouse sleeps with a corner of red flannel under his chin. The twenty-three windows below are full of patchwork, including a square of little blue boats.",
+      "illustrator": "Rowan",
+      "habitat": "In the twenty-four windows of the tall brick house on my Advent calendar",
+      "text": "Behind number one was a square of red flannel.\n\nBehind number two was a bit of my old pyjamas. I knew the little blue boats.",
+      "observation": "By bedtime on the twenty-third my brother had eaten twenty-three chocolate bells.\n\nI had twenty-three bits of stuff.\n\nOn Christmas Eve I opened the last little door and found a dormouse fast asleep.\n\nWithout opening his eyes he took hold of the red flannel and pulled all twenty-three up to his chin.",
+      "status": "Twenty-three squares, tucked in"
     }
   ]
 }
