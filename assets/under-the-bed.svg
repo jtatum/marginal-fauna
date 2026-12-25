@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500"
+     fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Under the bed</title>
+  <defs>
+    <linearGradient id="dark" x2="0" y2="1">
+      <stop stop-color="#060e21"/><stop offset=".7" stop-color="#101e36"/><stop offset="1" stop-color="#243b54"/>
+    </linearGradient>
+    <pattern id="quilt" patternUnits="userSpaceOnUse" width="110" height="110" patternTransform="rotate(-5)">
+      <path d="M0 0H110V110H0Z" fill="#9c3435"/>
+      <path d="M0 55L55 0L110 55L55 110Z" fill="#ce5c3b" stroke="#fbaf63" stroke-width="2.2"/>
+      <path d="M55 10L64 37L87 23L73 46L100 55L73 64L87 87L64 73L55 100L46 73L23 87L37 64L10 55L37 46L23 23L46 37Z" fill="#ffda8f"/>
+      <path d="M55 38L72 55L55 72L38 55Z" fill="#334c68"/>
+      <path d="M0 45L45 0M65 0L110 45M0 65L45 110M65 110L110 65" stroke="#eda065" stroke-dasharray="4 5" stroke-width="2"/>
+    </pattern>
+    <g id="leg" stroke="#101d31" stroke-width="4">
+      <path d="M0 89H63V320Q75 339 60 355L55 407Q69 421 52 434H10Q-5 418 8 407L5 355Q-12 337 0 320Z" fill="#863b2e"/>
+      <path d="M14 150V311M12 326Q5 336 14 348M19 368V403M16 415Q11 419 17 425" stroke="#de9052" stroke-width="6"/>
+      <path d="M51 145V311M49 331V346M41 367V400" stroke="#552432" stroke-width="9"/>
+      <path d="M0 320H63M6 356H58M8 407H55"/>
+    </g>
+    <g id="round">
+      <g fill="currentColor"><circle cx="-11" r="7.6"/><circle cx="11" r="7.6"/></g>
+      <g fill="#07122a"><circle cx="-13" cy="-1" r="3.5"/><circle cx="9" cy="-1" r="3.5"/></g>
+    </g>
+    <g id="wide">
+      <g fill="currentColor"><ellipse cx="-12" rx="10.5" ry="11.2"/><ellipse cx="12" rx="10.5" ry="11.2"/></g>
+      <path d="M-10 0v.1M14 0v.1" stroke="#0e1930" stroke-width="12"/>
+      <path d="M-12-3h.2M12-3h.2" stroke="#fffceb" stroke-width="3.4"/>
+    </g>
+    <g id="bright">
+      <path fill="currentColor" d="M-22-6Q-8-9-3 5Q-19 10-22-6ZM22-6Q8-9 3 5Q19 10 22-6Z"/>
+      <path d="M-12-5V4M12-5V4" stroke="#071124" stroke-width="3.5"/>
+    </g>
+    <g id="tiny" fill="currentColor">
+      <circle cx="-9" r="5"/><circle cx="9" r="5"/>
+    </g>
+    <g id="sleepy" stroke="currentColor" stroke-width="4">
+      <path d="M-19-2Q-11 8-4-2M4-2Q11 8 19-2"/>
+    </g>
+    <g id="fox">
+      <path d="M-25 3L-30-24L-12-14Q0-18 12-14L30-24L25 3L0 24Z" fill="#0a142a" stroke="#30415a" stroke-width="1.8"/>
+      <path d="M-20 12L-34 10M-19 16L-34 18M20 12L34 10M19 16L34 18M-4 16L4 16L0 19Z" stroke="#a49982" stroke-width="1.7"/>
+      <use href="#bright"/>
+    </g>
+    <g id="owl">
+      <path d="M-26 1L-31-22L-17-16Q-11-19 0-11Q13-19 20-16L30-22L27 1Q27 21 0 23Q-27 21-26 1Z" fill="#273853"/>
+      <path d="M-4 10H4L0 18Z" fill="#e77c4e"/>
+      <use href="#wide"/>
+    </g>
+    <g id="whiskers">
+      <path d="M-17 10L-33 7M-17 15L-31 17M17 10L33 7M17 15L31 17" stroke="#9cc7c5" stroke-width="1.8"/>
+      <path d="M-4 9H4L0 14Z" fill="#f9977b"/>
+      <use href="#round"/>
+    </g>
+    <g id="long-ears">
+      <path d="M-13-12Q-38-48-19-39Q-12-36-9-13M10-12Q10-43 20-41Q31-39 16-12" fill="#273d56" stroke="#5f7987" stroke-width="1.8"/>
+      <path d="M-3 10H3L0 13Z" fill="#ef9f7a"/>
+      <use href="#tiny"/>
+    </g>
+  </defs>
+  <rect width="960" height="500" fill="#132039"/>
+  <path d="M17 17H943V483H17Z" fill="url(#dark)"/>
+  <path d="M17 396Q331 432 943 402V483H17Z" fill="#25465c"/>
+  <path d="M556 410L833 408L646 483H341Z" fill="#87b3b9"/>
+  <path d="M655 410L683 410L495 483H465Z" fill="#314c68"/>
+  <path d="M17 433L943 448M102 483L340 436M741 444L775 410" stroke="#101e36" stroke-width="4"/>
+  <path d="M378 470H428M574 429H660M503 459H617M593 466H645" stroke="#fde3ac" stroke-width="2"/>
+  <use href="#leg" x="34"/><use href="#leg" transform="translate(926 0) scale(-1 1)"/>
+  <path d="M17 17H943V133Q812 111 693 130T448 122Q347 99 244 126T17 126Z" fill="url(#quilt)" stroke="#241c30" stroke-width="4"/>
+  <path d="M18 108Q134 135 244 108T448 104Q574 131 693 112T942 115" stroke="#602333" stroke-width="7"/>
+  <path d="M18 117Q134 144 244 117T448 113Q574 140 693 121T942 124" stroke="#ffc572" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M143 18Q128 74 161 125M359 18Q387 58 374 101M605 18Q590 56 625 120M861 18Q840 74 857 109" stroke="#652636" stroke-opacity=".45" stroke-width="8"/>
+  <g id="eyes">
+    <use href="#wide" color="#ffdf89" transform="translate(143 177) rotate(-6)"/>
+    <use href="#tiny" color="#f9edca" transform="translate(224 164) rotate(4)"/>
+    <use href="#bright" color="#95d5cd" transform="translate(297 175) rotate(-11)"/>
+    <use href="#round" color="#ffac66" transform="translate(366 157) rotate(0)"/>
+    <use href="#whiskers" color="#fff1cb" transform="translate(437 172) rotate(9)"/>
+    <use href="#sleepy" color="#ffdf89" transform="translate(518 167) rotate(-3)"/>
+    <use href="#tiny" color="#f9edca" transform="translate(594 186) rotate(6)"/>
+    <use href="#fox" color="#95d5cd" transform="translate(678 168) rotate(-5)"/>
+    <use href="#round" color="#ffac66" transform="translate(756 165) rotate(12)"/>
+    <use href="#wide" color="#fff1cb" transform="translate(830 180) rotate(0)"/>
+    <use href="#tiny" color="#ffdf89" transform="translate(169 228) rotate(3)"/>
+    <use href="#whiskers" color="#f9edca" transform="translate(252 213) rotate(-6)"/>
+    <use href="#owl" color="#95d5cd" transform="translate(343 221) rotate(4)"/>
+    <use href="#tiny" color="#ffac66" transform="translate(414 228) rotate(-11)"/>
+    <use href="#round" color="#fff1cb" transform="translate(486 212) rotate(0)"/>
+    <use href="#long-ears" color="#ffdf89" transform="translate(563 239) rotate(9)"/>
+    <use href="#wide" color="#f9edca" transform="translate(645 218) rotate(-3)"/>
+    <use href="#bright" color="#95d5cd" transform="translate(731 223) rotate(6)"/>
+    <use href="#tiny" color="#ffac66" transform="translate(805 235) rotate(-5)"/>
+    <use href="#bright" color="#fff1cb" transform="translate(131 262) rotate(12)"/>
+    <use href="#round" color="#ffdf89" transform="translate(188 266) rotate(0)"/>
+    <use href="#tiny" color="#f9edca" transform="translate(270 260) rotate(3)"/>
+    <use href="#wide" color="#95d5cd" transform="translate(337 282) rotate(-6)"/>
+    <use href="#sleepy" color="#ffac66" transform="translate(397 267) rotate(4)"/>
+    <use href="#fox" color="#fff1cb" transform="translate(465 277) rotate(-11)"/>
+    <use href="#tiny" color="#ffdf89" transform="translate(531 276) rotate(0)"/>
+    <use href="#whiskers" color="#f9edca" transform="translate(604 269) rotate(9)"/>
+    <use href="#tiny" color="#95d5cd" transform="translate(693 275) rotate(-3)"/>
+    <use href="#round" color="#ffac66" transform="translate(767 259) rotate(6)"/>
+    <use href="#bright" color="#fff1cb" transform="translate(836 285) rotate(-5)"/>
+    <use href="#owl" color="#ffdf89" transform="translate(150 322) rotate(12)"/>
+    <use href="#long-ears" color="#f9edca" transform="translate(241 326) rotate(0)"/>
+    <use href="#round" color="#95d5cd" transform="translate(314 328) rotate(3)"/>
+    <use href="#tiny" color="#ffac66" transform="translate(402 323) rotate(-6)"/>
+    <use href="#bright" color="#fff1cb" transform="translate(497 333) rotate(4)"/>
+    <use href="#round" color="#ffdf89" transform="translate(571 312) rotate(-11)"/>
+    <use href="#wide" color="#f9edca" transform="translate(654 328) rotate(0)"/>
+    <use href="#whiskers" color="#95d5cd" transform="translate(732 309) rotate(9)"/>
+    <use href="#tiny" color="#ffac66" transform="translate(807 328) rotate(-3)"/>
+    <use href="#tiny" color="#fff1cb" transform="translate(159 378) rotate(6)"/>
+    <use href="#sleepy" color="#ffdf89" transform="translate(216 373) rotate(-5)"/>
+    <use href="#whiskers" color="#f9edca" transform="translate(289 371) rotate(12)"/>
+    <use href="#bright" color="#95d5cd" transform="translate(370 366) rotate(0)"/>
+    <use href="#wide" color="#ffac66" transform="translate(449 379) rotate(3)"/>
+    <use href="#tiny" color="#fff1cb" transform="translate(525 382) rotate(-6)"/>
+    <use href="#fox" color="#ffdf89" transform="translate(605 374) rotate(4)"/>
+    <use href="#round" color="#f9edca" transform="translate(682 376) rotate(-11)"/>
+    <use href="#tiny" color="#95d5cd" transform="translate(761 371) rotate(0)"/>
+    <use href="#wide" color="#ffac66" transform="translate(825 372) rotate(9)"/>
+  </g>
+  <path d="M9 9H951V491H9Z" stroke="#daa964" stroke-width="2.2"/>
+  <path d="M17 17H943V483H17Z" stroke="#ffdc98" stroke-width="1.6"/>
+</svg>

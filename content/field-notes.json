@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "entries": [
     {
       "id": "comma-moth",
@@ -749,5 +749,15 @@
       "observation": "The last line on the page said\n\nBy now they were home-\n\nA small black beetle braced all six feet against the paper and pushed the hyphen over the edge.\n\nThen he sat down in its place and tucked his feet in.\n\n“By now they were home.”\n\n“Good,” said my brother, and went to sleep.\n\nI waited till morning to turn the page.\n\nThe top line was very short.\n\nsick.",
       "status": "All six feet tucked in"
     }
-  ]
+  ],
+  "endpaper": {
+    "after": 50,
+    "title": "After Lights Out",
+    "author": "Rowan",
+    "date": "2026-12-24",
+    "text": "I counted the animals in this book twice.\n\nFifty each time.\n\nI shut the book, put it on the chair beside my bed and turned out the light.\n\nThen the book began to count.\n\nI was still wondering what it was counting when it got to forty-seven.\n\n“Forty-eight, forty-nine, fifty. Coming, ready or not!”\n\nI slid out of bed and scrambled underneath.",
+    "last_line": "“Shh,” said forty-nine voices.",
+    "front_alt": "In a shaft of moonlight, a closed green book with a golden moth on its cover rests on a chair beside a patchwork quilt.",
+    "back_alt": "Forty-nine pairs of eyes peer out from under the quilt. Some have whiskers, some have long ears, and three are shut."
+  }
 }

@@ -10,6 +10,8 @@ The attributed entries in `content/field-notes.json` are the source of truth. Th
 
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
+The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.
+
 An optional `recording` includes a local `file` at `assets/<id>.mp3`, a `title`, an `author`, a `duration`, and a written `description` of the sounds. The web edition offers a native player with preloading disabled and the plain-text edition includes the audio URL and description.
 
 ```sh

@@ -22,3 +22,6 @@ footer{border-top:1px solid var(--rule);padding-block:24px 31px;display:flex;jus
 .recording :focus-visible{outline:2px solid var(--rust);outline-offset:3px}
 .recording p{max-width:35ch;text-align:left;margin:8px auto 0}
 @media print{.recording audio,.recording details{display:none}}
+.endpaper{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 24px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.endpaper .eyebrow{color:var(--rust)}
+.endpaper a{font-size:24px;font-style:italic;text-decoration-thickness:1px}

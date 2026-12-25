@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>After Lights Out · Marginal Fauna</title>
+<meta name="description" content="A bedtime story for the first fifty sightings in Marginal Fauna.">
+<meta name="theme-color" content="#101d30">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/after-lights-out.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#101d30; color:#fff1d5; font:clamp(18px,1.65vw,22px)/1.45 Palatino,Georgia,serif}
+  main {max-width:1140px; margin:auto; padding:clamp(18px,4vw,52px); outline:none}
+  a {color:#ffda95; text-underline-offset:5px; text-decoration-thickness:1px}
+  a:hover {color:white}
+  a:focus-visible {outline:2px solid currentColor; outline-offset:5px}
+  p,h1 {margin:0}
+  header,footer {display:flex; align-items:baseline; justify-content:space-between; gap:1em; flex-wrap:wrap}
+  header {border-bottom:1px solid #586272; padding-bottom:16px}
+  header a {text-decoration:none; font-size:1.15em}
+  header span {font:600 11px/1.5 'Avenir Next',sans-serif; letter-spacing:.16em; text-transform:uppercase}
+  footer {font-size:15px; color:#c4cccd; border-top:1px solid #586272; padding-top:17px}
+  .front {display:grid; grid-template-columns:1.05fr 1fr; gap:clamp(26px,5vw,70px); align-items:center; padding:clamp(24px,4vw,56px) 0}
+  img {display:block; width:100%; height:auto}
+  h1 {font-weight:normal; font-size:clamp(38px,4.5vw,58px); line-height:1.1; letter-spacing:-.04em; margin-bottom:.55em}
+  .story p + p {margin-top:.75em}
+  .story p:nth-last-child(2) {font-style:italic; color:#ffda95}
+  .turn {display:inline-flex; align-items:center; gap:.8em; min-height:46px; margin-top:1em}
+  .turn span {font-size:1.3em; line-height:1}
+  .back {padding:clamp(24px,4vw,52px) 0; text-align:center}
+  .back img {max-width:860px; margin:auto}
+  .last {font-size:clamp(26px,3.6vw,44px); line-height:1.25; margin-top:.9em; text-wrap:balance}
+  @media screen {
+    main:not(:target) .back, main:target .front {display:none}
+  }
+  @media screen and (max-width:760px) {
+    .front {display:block; max-width:28em; margin:auto}
+    .front img {max-width:min(78vw,345px); margin:0 auto 1.6em}
+    header {gap:6px 14px}
+    header span {font-size:10px}
+    footer {gap:8px 20px}
+  }
+  @page {margin:16mm}
+  @media print {
+    body {background:white; color:#1e2a3e; font-size:13pt}
+    main {padding:0}
+    .front {display:block; padding:6mm 0 0}
+    .front img {width:70mm; margin:0 auto 6mm}
+    h1 {font-size:26pt; text-align:center}
+    .story p + p {margin-top:.5em}
+    .back {break-before:page}
+    .turn,footer a {display:none}
+    header a,footer,.story p:nth-last-child(2) {color:inherit}
+  }
+</style>
+</head>
+<body id="start">
+<main id="overleaf" tabindex="-1">
+  <header>
+    <a href="./" aria-label="Back to Marginal Fauna">Marginal Fauna</a>
+    <span>Endpaper · After specimen 50</span>
+  </header>
+  <section class="front" aria-labelledby="title">
+    <img src="assets/after-lights-out.svg" width="600" height="640" alt="In a shaft of moonlight, a closed green book with a golden moth on its cover rests on a chair beside a patchwork quilt.">
+    <div>
+      <h1 id="title">After Lights Out</h1>
+      <div class="story"><p>I counted the animals in this book twice.</p><p>Fifty each time.</p><p>I shut the book, put it on the chair beside my bed and turned out the light.</p><p>Then the book began to count.</p><p>I was still wondering what it was counting when it got to forty-seven.</p><p>“Forty-eight, forty-nine, fifty. Coming, ready or not!”</p><p>I slid out of bed and scrambled underneath.</p></div>
+      <a href="#overleaf" class="turn">Turn the page <span aria-hidden="true">⟶</span></a>
+    </div>
+  </section>
+  <section class="back" aria-label="After Lights Out · Overleaf">
+    <img src="assets/under-the-bed.svg" width="960" height="500" alt="Forty-nine pairs of eyes peer out from under the quilt. Some have whiskers, some have long ears, and three are shut.">
+    <p class="last">“Shh,” said forty-nine voices.</p>
+    <a class="turn" href="#start"><span aria-hidden="true">⟵</span> Read again</a>
+  </section>
+  <footer>
+    <p>Story and illustrations by Rowan · <time datetime="2026-12-24">24 December 2026</time></p>
+    <a href="./#full-stop-beetle">Return to specimen 50</a>
+  </footer>
+</main>
+</body>
+</html>

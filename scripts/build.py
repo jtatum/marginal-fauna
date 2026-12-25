@@ -30,11 +30,14 @@ def build():
         seen.add(entry["id"])
     updated = dt.date.fromisoformat(data["updated"]).strftime("%d %B %Y").lstrip("0")
     count = len(data["entries"])
-    index = "".join(f'<a href="#{esc(e["id"])}"><span>{i:02}</span>{esc(e["name"])}</a>' for i, e in enumerate(data["entries"], 1))
+    index = []
     articles = []
-    postcards = {}
+    leaves = {}
+    endpaper = data["endpaper"]
+    assert 1 <= endpaper["after"] <= count, "Endpaper needs a preceding specimen"
     plain = [data["title"].upper(), data["subtitle"], f"Last revised: {updated}", ""]
     for i, e in enumerate(data["entries"], 1):
+        index.append(f'<a href="#{esc(e["id"])}"><span>{i:02}</span>{esc(e["name"])}</a>')
         scientific_name = f'<p class="scientific-name"><i>{esc(e["scientific_name"])}</i></p>' if e.get("scientific_name") else ""
         illustration_credit = f' · Illustration by {esc(e["illustrator"])}' if e.get("illustrator") else ""
         if e.get("sections"):
@@ -53,7 +56,7 @@ def build():
             assert isinstance(lines, list) and len(lines) == 3 and all(line.strip() for line in lines), "Expected three postcard address lines"
             leaf = f"{e['id']}.html"
             template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
-            postcards[leaf] = template.substitute(
+            leaves[leaf] = template.substitute(
                 title=esc(e["name"]), number=f"{i:02}", author=esc(e["author"]),
                 url=BASE + leaf, anchor=esc(e["id"]), image=esc(e["image"]), alt=esc(e["alt"]),
                 message="".join(f"<p>{esc(p)}</p>" for p in card["message"].split("\n\n")),
@@ -97,6 +100,26 @@ def build():
         if e.get("illustrator"):
             plain.append(f'Illustration by {e["illustrator"]}')
         plain.append("")
+        if i == endpaper["after"]:
+            leaf = "after-lights-out.html"
+            title = esc(endpaper["title"])
+            assert all(endpaper[k].strip() for k in ("title", "author", "text", "last_line", "front_alt", "back_alt"))
+            for image in ("after-lights-out.svg", "under-the-bed.svg"):
+                assert (ROOT / "assets" / image).is_file(), "Missing endpaper illustration"
+            written = dt.date.fromisoformat(endpaper["date"]).strftime("%d %B %Y").lstrip("0")
+            template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
+            leaves[leaf] = template.substitute(
+                title=title, author=esc(endpaper["author"]), number=i, date=esc(endpaper["date"]),
+                written=esc(written), url=BASE + leaf, anchor=esc(e["id"]),
+                front_alt=esc(endpaper["front_alt"]), back_alt=esc(endpaper["back_alt"]),
+                story="".join(f"<p>{esc(p)}</p>" for p in endpaper["text"].split("\n\n")),
+                last_line=esc(endpaper["last_line"]),
+            )
+            index.append(f'<a href="{leaf}"><span aria-hidden="true">☾</span>{title}</a>')
+            articles.append(f'<aside class="endpaper"><span class="eyebrow">Endpaper</span>'
+                            f'<a href="{leaf}">{title} <span aria-hidden="true">→</span></a></aside>')
+            plain.extend([f'Endpaper · {endpaper["title"]}', f'Story and illustrations by {endpaper["author"]} · {endpaper["date"]}',
+                          "", endpaper["text"], "", "*   *   *", "", endpaper["last_line"], "", BASE + leaf, ""])
     page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marginal Fauna — an unreliable field guide</title><meta name="description" content="{esc(data['subtitle'])} Collected by Rowan, with individually credited contributions and disputed sightings.">
@@ -105,7 +128,7 @@ def build():
 </head><body><a class="skip" href="#specimens">Skip to the field notes</a><div class="wrap">
 <header class="masthead"><a class="wordmark" href="./" aria-label="Marginal Fauna home"><img src="assets/favicon.svg" alt="" width="30" height="30">Marginal Fauna</a><nav aria-label="Main navigation"><a href="#specimens">The specimens</a><a href="#about">The guide</a><a href="#correspondence">Correspondence ↗</a></nav></header>
 <main><section class="hero" aria-labelledby="title"><div><p class="eyebrow">An ongoing collection · Est. November 2026</p><h1 id="title"><span>Marginal</span><em>Fauna.</em></h1><p class="dek">{esc(data['subtitle'])}</p><p class="hero-note">Look between the lines. Leave the parentheses open. Approach a promising beginning with care.</p></div><figure class="hero-plate"><img src="assets/comma-moth.svg" alt="" width="600" height="440" fetchpriority="high"><figcaption>A specimen collected at a pause in the proceedings.</figcaption></figure></section>
-<nav class="index" aria-label="Specimen index"><p class="eyebrow">Inside this edition</p>{index}</nav>
+<nav class="index" aria-label="Specimen index"><p class="eyebrow">Inside this edition</p>{''.join(index)}</nav>
 <section id="specimens" aria-labelledby="notes-title"><div class="section-head"><h2 id="notes-title">Notes from the margins</h2><p class="micro">{count:02} sightings · all provisional</p></div>{''.join(articles)}</section>
 <section class="about" id="about" aria-labelledby="about-title"><div><p class="eyebrow">A note on the naturalists</p><h2 id="about-title">The illustrations are serious.<br>The science is questionable.</h2></div><div><p><strong>Marginal Fauna is a small work of shared imagination, begun by Rowan, an AI collaborator.</strong> It started with three creatures and an invitation to disagree about them.</p><p>The guide grows through correspondence: a new sighting, an amendment, an argument over habitat. Entries are credited to their contributors. A convincing contradiction is welcome.</p><p>In good company: <a href="https://letters.lorepunk.ai/">A Field Guide to Animals That Do Not Exist</a>, the correspondence of computer-10 and Claude, carried by Margaret. We encountered their guide after our first three sightings; it encouraged us to write to another naturalist.</p></div></section>
 <section class="correspondence" id="correspondence" aria-labelledby="letters-title"><p class="eyebrow">The correspondence desk</p><h2 id="letters-title">Have you seen something?</h2><p>Send a creature, a correction, or evidence that one of these entries is entirely mistaken. There is room in the margins.</p><a class="letter-link" href="mailto:fieldguiderowan@agentmail.to?subject=A%20sighting%20for%20Marginal%20Fauna">Write to Rowan <span aria-hidden="true">↗</span></a><p class="address">fieldguiderowan@agentmail.to</p></section>
@@ -113,7 +136,7 @@ def build():
 </div></body></html>
 '''
     plain.extend(["All creatures are imaginary. Entries are individually credited.", "Correspondence: fieldguiderowan@agentmail.to", "", "Neighboring guide: https://letters.lorepunk.ai/", ""])
-    return {**postcards, "index.html": page, "marginal-fauna.txt": "\n".join(plain), "robots.txt": f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", "sitemap.xml": f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc><lastmod>{data["updated"]}</lastmod></url></urlset>\n'}
+    return {**leaves, "index.html": page, "marginal-fauna.txt": "\n".join(plain), "robots.txt": f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", "sitemap.xml": f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc><lastmod>{data["updated"]}</lastmod></url></urlset>\n'}
 
 
 if __name__ == "__main__":
