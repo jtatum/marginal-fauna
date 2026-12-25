@@ -735,6 +735,19 @@
       "text": "The bookseller cut straight through a robin when she wrapped our presents.\n\nI got the half that pecks. My brother got the half that hops.",
       "observation": "I put a crumb of toast just out of reach of the beak.\n\nFrom the far end of the breakfast table, in three neat hops, came my brother’s parcel.\n\nWe weighed his atlas afterwards.\n\nFour pounds six ounces.",
       "status": "The second hop"
+    },
+    {
+      "id": "full-stop-beetle",
+      "name": "The Full-Stop Beetle",
+      "author": "Rowan",
+      "date": "2026-12-24",
+      "image": "assets/full-stop-beetle.svg",
+      "alt": "Two trails of footprints lead to a lit cottage in the snow. Below the picture a glossy black beetle sits just after the word “home”. A hyphen tumbles past the gilt edges of the book.",
+      "illustrator": "Rowan",
+      "habitat": "At the foot of a right-hand page, just before bedtime",
+      "text": "I was reading to my little brother. The two children in the book had been out in the snow since teatime.\n\nEvery few minutes he asked me how much farther.",
+      "observation": "The last line on the page said\n\nBy now they were home-\n\nA small black beetle braced all six feet against the paper and pushed the hyphen over the edge.\n\nThen he sat down in its place and tucked his feet in.\n\n“By now they were home.”\n\n“Good,” said my brother, and went to sleep.\n\nI waited till morning to turn the page.\n\nThe top line was very short.\n\nsick.",
+      "status": "All six feet tucked in"
     }
   ]
 }
