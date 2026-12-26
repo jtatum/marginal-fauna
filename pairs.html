@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Pairs · Marginal Fauna</title>
+<meta name="description" content="A sister, a hearthrug and fifty-two different animals. A story by Rowan for Marginal Fauna.">
+<meta name="theme-color" content="#faf2dd">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/pairs.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#faf2dd; color:#342321; font:clamp(18px,1.7vw,21px)/1.42 Palatino,Georgia,serif}
+  main {max-width:1150px; margin:auto; padding:clamp(18px,3.6vw,46px)}
+  a {color:#16464a; text-underline-offset:4px; text-decoration-thickness:1px}
+  a:hover {color:#9a3324}
+  a:focus-visible, #turn:focus-visible + label .action {outline:3px solid #163f48; outline-offset:4px}
+  p,h1 {margin:0}
+  header,footer {display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 14px}
+  header {border-bottom:1px solid #b8976b; padding-bottom:14px}
+  header a {font-size:1.17em; text-decoration:none}
+  header span {font:600 11px/1.5 'Avenir Next',sans-serif; letter-spacing:.15em; text-transform:uppercase; color:#823424}
+  footer {font-size:15px; color:#695037; border-top:1px solid #b8976b; padding-top:16px}
+  article {display:grid; grid-template-columns:1fr 1fr; gap:clamp(26px,5vw,64px); padding:clamp(24px,3vw,42px) 0}
+  h1 {font-size:clamp(58px,6.7vw,84px); line-height:1; font-style:italic; font-weight:400; letter-spacing:-.055em; color:#8e3023; margin-bottom:.33em}
+  .story p {text-wrap:pretty}
+  .story p + p {margin-top:.7em}
+  time {white-space:nowrap}
+  .story p:last-child {color:#8e3023; font-style:italic}
+  .table {align-self:start; position:relative}
+  svg {display:block; width:100%; height:auto}
+  .action {display:block; width:fit-content; margin:16px auto 0; padding:.44em 1em; background:#19464a; border-radius:4px; color:#fff4d7; line-height:1.6}
+  .action b {color:#f1c37a; padding-right:.5em}
+  .ending p {margin:1em auto 0; text-align:center; text-wrap:balance; font-style:italic}
+  @media screen {
+    #turn {position:absolute; bottom:24px; left:50%; width:1px; height:1px; clip-path:inset(50%)}
+    label {display:block; cursor:pointer}
+    label:hover .action {background:#863122}
+    #turn:not(:checked) ~ * .answer, #turn:checked ~ * .waiting {display:none}
+  }
+  @media screen and (max-width:790px) {
+    article {grid-template-columns:auto; max-width:28em; margin:auto}
+    header span {font-size:10px}
+    .table {width:100%; max-width:400px; justify-self:center}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white; color:#29201c; font-size:12pt; line-height:1.35}
+    main {padding:0}
+    header {padding-bottom:3mm}
+    article {grid-template-columns:1fr 103mm; gap:12mm; padding:5mm 0}
+    h1 {font-size:36pt}
+    .story p + p {margin-top:.52em}
+    .action, #turn, .waiting, footer a {display:none}
+    .ending p {margin-top:3mm}
+    footer {font-size:10pt; padding-top:3mm}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html" aria-label="Back to Marginal Fauna">Marginal Fauna</a>
+    <span>Loose leaf · After specimen 52</span>
+  </header>
+  <article aria-labelledby="title">
+    <div class="story">
+      <h1 id="title">Pairs</h1>
+      <p>The evening we got up to fifty-two animals in this book, my sister made a pack of cards.</p><p>She dealt them face down on the hearthrug.</p><p>“Let’s play Pairs.”</p><p>“But they’re all different.”</p><p>She turned up the Bookend Dachshund and the Wrapping-Paper Robin.</p><p>“Both come in two pieces,” she said, and laid them beside her knee.</p><p>I turned up the Bookmark Heron and the Printer’s Shark.</p><p>“That heron’s been waiting twenty years for a fish,” I said.</p><p>“I know,” said my sister. “Give it a minute.”</p>
+    </div>
+    <div class="table">
+      <input id="turn" type="checkbox" aria-labelledby="instruction" aria-controls="ending">
+      <label for="turn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680"
+             stroke-linecap="round" stroke-linejoin="round" fill="none" role="img" aria-labelledby="rug-title">
+          <title id="rug-title">Four specimen cards on a woven rug. The heron (09) and shark (51) lie side by side below the dachshund (31) and robin (49).</title>
+          <defs>
+            <pattern id="weave" width="48" height="48" patternUnits="userSpaceOnUse">
+              <rect width="48" height="48" fill="#983b2c"/>
+              <path d="M0 24L24 0 48 24 24 48Z" stroke="#702b29" stroke-width="2.5"/>
+              <path d="M24 6v36M6 24h36M16 16l16 16M16 32l16-16" stroke="#c56640" stroke-width="2.4"/>
+              <path d="M24 14l9 10-9 10-9-10Z" fill="#e49756" stroke="#732b28" stroke-width="2"/>
+              <path d="M0 3h48M0 15h48M0 27h48M0 39h48" stroke="#f3c087" opacity=".18"/>
+            </pattern>
+            <pattern id="braid" width="40" height="40" x="20" y="20" patternUnits="userSpaceOnUse">
+              <rect width="40" height="40" fill="#173d41"/>
+              <path d="M0 20h5L20 5l15 15h5M5 20l15 15 15-15" stroke="#d6a359" stroke-width="3"/>
+              <path d="M13 20l7-8 7 8-7 8Z" fill="#ed925c"/>
+              <path d="M0 10L10 0M30 0l10 10M0 30l10 10M30 40l10-10" stroke="#c65533" stroke-width="4"/>
+            </pattern>
+            <g id="card">
+              <rect x="-98" y="-125" width="204" height="266" rx="13" fill="#381a1c" opacity=".45"/>
+              <rect x="-102" y="-130" width="204" height="266" rx="13" fill="#d6ab71" stroke="#452326" stroke-width="2"/>
+              <rect x="-102" y="-133" width="204" height="266" rx="13" fill="#fff3d6" stroke="#40262a" stroke-width="2.6"/>
+              <rect x="-95" y="-126" width="190" height="252" rx="8" stroke="#ba8747" stroke-width="1.6"/>
+              <path d="M-49-118H76l11 11v39M49 118H-76l-11-11v-39" stroke="#ba8747" stroke-width="1.3"/>
+              <path d="M73-108l5-6 6 6-6 6ZM-73 108l-5 6-6-6 6-6Z" fill="#b68840"/>
+            </g>
+            <g id="heart" fill="#a23526"><path d="M0 10C-20-3-5-14 0-5C5-14 20-3 0 10Z"/></g>
+            <g id="spade" fill="#153d42"><path d="M0-11C-18 0-7 10-1 4L-4 10H4L1 4C7 10 18 0 0-11Z"/></g>
+            <g id="diamond" fill="#a23526"><path d="M0-11L8 0 0 11-8 0Z"/></g>
+            <g id="club" fill="#153d42"><circle cy="-5" r="5.3"/><circle cx="-5" cy="2" r="5.3"/><circle cx="5" cy="2" r="5.3"/><path d="M0-5L-4 10H4Z"/></g>
+            <g id="volume" stroke="#362724" stroke-width="2.5">
+              <rect x="-8" y="-51" width="16" height="102" rx="3" fill="#296453"/>
+              <path d="M-6-43H6M-6-38H6M-6 38H6M-6 43H6M0-17v8" stroke="#efc36b" stroke-width="2.6"/>
+              <path d="M-4-28H4M-4 27H4" stroke="#b9d483" stroke-width="2"/>
+            </g>
+            <pattern id="paper" width="20" height="20" patternUnits="userSpaceOnUse">
+              <rect width="20" height="20" fill="#ead6a2"/>
+              <path d="M10 6Q10-2 18 2Q18 8 10 6M10 6Q0 4 3 13Q10 14 10 6" fill="#36614b"/>
+              <circle cx="11" cy="8" r="2.5" fill="#bb3523"/>
+            </pattern>
+            <pattern id="diamonds" width="24" height="24" patternUnits="userSpaceOnUse">
+              <rect width="24" height="24" fill="#143d51"/>
+              <path d="M0 12L12 0 24 12 12 24Z" stroke="#569691" stroke-width="1.7"/>
+              <path d="M8 12h8M12 8v8" stroke="#e0b46c" stroke-width="2"/>
+            </pattern>
+          </defs>
+          <g id="hearthrug">
+            <path d="M10 10H590V670H10Z" fill="url(#weave)" stroke="#5d2421" stroke-width="5"/>
+            <path d="M18 18H582V662H18Z M56 56V624H544V56Z" fill="url(#braid)" fill-rule="evenodd" stroke="#e5b26c" stroke-width="3"/>
+            <path d="M61 61H539V619H61Z" stroke="#5d2521" stroke-width="3"/>
+          </g>
+          <g transform="translate(173 187) rotate(-5)">
+            <use href="#card"/>
+            <g><text x="-73" y="-92" fill="#153d42" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">31</text><use href="#club" x="-73" y="-74"/></g>
+            <g transform="rotate(180)"><text x="-73" y="-92" fill="#153d42" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">31</text><use href="#club" x="-73" y="-74"/></g>
+            <g stroke="#482e25" stroke-width="3">
+              <path d="M-85 55H84L76 63H-80Z" fill="#986037"/>
+              <path d="M-39 20Q-61 20-62 0L-53-3Q-73-2-84-16L-83-23-69-25C-62-44-40-39-39-21Z" fill="#da9537"/>
+              <path d="M-54 12l-1 33q-13-1-12 9h30V11M40-2c27 0 39 14 26 31l3 16q10 0 9 9H53L49 36l-9 6Z" fill="#d59333"/>
+              <path d="M-49 24v23q-9 0-8 7M63 14q-20 5-5 20M71 17Q81 8 79-16Q74 3 65 6Z" fill="#e9b34e"/>
+              <path d="M-58-9l16-8 3 8-16 9Z" fill="#bd362b"/>
+              <path d="M-53-33C-48-21-62-13-53-9C-30-9-34-41-53-33Z" fill="#a75e23"/>
+              <path d="M-49-30Q-43-30-44-23M-70-19h7M-57 6v7M47 3l6 2" stroke="#ffe59a" stroke-width="2.6"/>
+              <circle cx="-83" cy="-22" r="4" fill="#362724"/>
+              <circle cx="-60" cy="-26" r="2.8" fill="#362724" stroke="none"/>
+              <path d="M-78-11q6 2 10-2" stroke-width="2"/>
+            </g>
+            <use href="#volume" x="-32" y="2"/><use href="#volume" x="-16" y="2"/>
+            <use href="#volume" y="2"/><use href="#volume" x="16" y="2"/><use href="#volume" x="32" y="2"/>
+            <path d="M-38-75H-15M15-75H38M-38 84H-15M15 84H38" stroke="#ac7339" stroke-width="1.8"/>
+            <path d="M0-85l5 10-5 10-5-10ZM0 74l5 10-5 10-5-10Z" fill="#ae7433"/>
+          </g>
+          <g transform="translate(425 185) rotate(5)">
+            <use href="#card"/>
+            <g><text x="-73" y="-92" fill="#a23526" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">49</text><use href="#heart" x="-73" y="-74"/></g>
+            <g transform="rotate(180)"><text x="-73" y="-92" fill="#a23526" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">49</text><use href="#heart" x="-73" y="-74"/></g>
+            <g stroke="#42282a" stroke-width="2.8">
+              <ellipse cx="0" cy="78" rx="64" ry="5" fill="#dabe87" stroke="none"/>
+              <g transform="rotate(-7)">
+                <rect x="-57" y="-71" width="113" height="67" rx="3" fill="url(#paper)"/>
+                <path d="M-42-71v67M41-71v67" stroke="#ab3728" stroke-width="6"/>
+                <path d="M-32-4Q-39-39-17-50Q9-66 31-35L38-4Z" fill="#765139"/>
+                <path d="M-32-4Q-37-36-18-40C12-42 7-20 16-4Z" fill="#df4328"/>
+                <path d="M-31-32L-48-24-34-24Z" fill="#e39a39"/>
+                <circle cx="-14" cy="-36" r="5" fill="#201f22"/>
+                <circle cx="-15" cy="-38" r="1.8" fill="#fff5d7" stroke="none"/>
+                <path d="M11-4C-1-35 24-33 34-12L38-4" fill="#503736"/>
+                <path d="M16-20L24-10M24-19L30-10" stroke="#e0a665" stroke-width="2"/>
+                <path d="M0-72C-36-75-28-103-13-90L0-72C18-111 40-72 0-72Z" fill="#c23723"/>
+              </g>
+              <g transform="rotate(3)">
+                <rect x="-59" y="6" width="118" height="56" rx="3" fill="url(#paper)"/>
+                <path d="M-44 7v54M44 7v54" stroke="#ab3728" stroke-width="6"/>
+                <path d="M-15 27l-4 19-10 2m10-2 5 4M8 27l6 16-9 4m9-4 5 1" stroke-width="3.5"/>
+                <path d="M-33 6C-29 45 26 43 35 6Z" fill="#fff7dc"/>
+                <path d="M-33 6Q-22 34 14 6" fill="#df4328"/>
+                <path d="M10 6Q13 22 46 29L34 6" fill="#523331"/>
+              </g>
+              <path d="M-81-6l4-6 9 4-3 7-8 2Z" fill="#da8631"/>
+              <path d="M-77 52l-6-3M-75 59l-5 5M70 35l6-6M72 44l10-2" stroke="#b24627"/>
+            </g>
+          </g>
+          <g transform="translate(177 491) rotate(0)">
+            <use href="#card"/>
+            <g><text x="-73" y="-92" fill="#a23526" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">09</text><use href="#diamond" x="-73" y="-74"/></g>
+            <g transform="rotate(180)"><text x="-73" y="-92" fill="#a23526" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">09</text><use href="#diamond" x="-73" y="-74"/></g>
+            <defs><g id="head" stroke="#193239" stroke-width="2.6">
+              <path d="M-13-7q-14-8-32 9l30-3M-10-6q-18 0-24 13l24-9" fill="#1e4146"/>
+              <path d="M-18 1Q-11-18 11-5L17 3Q10 11-5 9" fill="#f9f5d9"/>
+              <path d="M13-3L62 6 13 6Z" fill="#efa630"/>
+              <path d="M14 2l39 3" stroke-width="1.4"/>
+              <circle cx="4" cy="-2" r="4.7" fill="#ffc044"/>
+              <circle cx="5.4" cy="-2" r="2.2" stroke="none" fill="#1a2429"/>
+            </g></defs>
+            <g stroke="#273836" stroke-width="2.8">
+              <path d="M-76 53L-74 38Q-34 29 0 48Q38 29 74 38L77 56V64Q41 60 7 75H-6Q-44 61-76 65Z" fill="#b43c2b"/>
+              <path d="M-70 51V31Q-43 26 0 43Q33 25 69 31V58Q38 55 0 71Q-37 56-70 59Z" fill="#f2d293"/>
+              <path d="M-67 52V27Q-44 19 0 43Q34 22 66 27V52Q43 49 0 66Q-34 48-67 52Z" fill="#fffae4"/>
+              <path d="M-56 35q14-2 34 6M-56 42q18 0 40 9M17 45q17-9 37-9M27 49q14-6 27-6" stroke="#b18050" stroke-width="2"/>
+              <path d="M-3 4L0 47Q4 81-16 91L-9 93-11 101Q9 91 5 46L2 4Z" fill="#c7352b" stroke="#8e332b" stroke-width="1.6"/>
+            </g>
+            <g class="waiting" stroke="#1a3744" stroke-width="3">
+              <path d="M-30-3C72 4-18-55 0-79L14-70C8-58 48-21 26-5Q17 5-9 9Z" fill="#cde2dd"/>
+              <path d="M0-65C-4-46 31-19 10-11" stroke="#658e99"/>
+              <use href="#head" x="18" y="-80"/>
+            </g>
+            <g id="wing" stroke="#193239" stroke-width="3">
+              <path d="M-69 17Q-34-38 0-24L16-8Q5 16-31 11L-52 18L-48 10Z" fill="#82adba"/>
+              <path d="M-64 14Q-27-18-1-17Q-9 4-56 16L-44 6Z" fill="#427084"/>
+              <path d="M-46 4l27-14M-36 3l22-12M-42-5l17-12" stroke="#e8e3b9" stroke-width="2"/>
+            </g>
+          </g>
+          <g class="waiting" transform="translate(423 491) rotate(3)">
+            <use href="#card"/>
+            <g><text x="-73" y="-92" fill="#153d42" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">51</text><use href="#spade" x="-73" y="-74"/></g>
+            <g transform="rotate(180)"><text x="-73" y="-92" fill="#153d42" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold">51</text><use href="#spade" x="-73" y="-74"/></g>
+            <g stroke="#183749" stroke-width="3">
+              <path d="M-81 1C-81-24-40-45 5-38L36-70 38-28Q67-9 59 32C87 30 85 46 88 57L53 46Q34 67 20 62L41 35Q7 23-57 24Z" fill="#447e96"/>
+              <path d="M-71-15Q-42-36 1-29M12-34l17-19" stroke="#9bcac6" stroke-width="4"/>
+              <path d="M-81 1Q-53-1-1 9Q17 8 51 34Q-12 11-2 45L-24 29Q-66 40-81 1Z" fill="#fff8dd"/>
+              <path d="M-74 2Q-32 15 0-4C-5 32-58 41-74 2Z" fill="#812e29"/>
+              <path d="M-68 4l6 11 1-9 7 13 1-12 7 14 1-13 7 13 1-14 7 12 1-12 7 11 1-13 6 10 1-13 5 9 2-12 5 6" fill="#fffce7" stroke-width="1.7"/>
+              <path d="M1-19q-4 5-1 8M9-18q-4 5-1 8M17-15q-4 5-1 8M8 7Q19 24 44 17L23 5" fill="#2a5c76"/>
+              <circle cx="-29" cy="-12" r="8" fill="#fffbe8"/>
+              <circle cx="-32" cy="-13" r="4.2" fill="#173849" stroke="none"/>
+              <path d="M-40-24l14-3" stroke-width="3.5"/>
+              <path d="M-27 63l-17-12v25l17-8M-4 63l16-11v25l-16-9" fill="#d23f2e"/>
+              <circle cx="-16" cy="65" r="14" fill="#fffae4"/>
+              <path d="M-28 62q16-12 12 3t13 0M-20 52q14 7 4 13t4 13" stroke="#b93c2b" stroke-width="4"/>
+            </g>
+          </g>
+          <g class="answer">
+            <g transform="translate(423 491) rotate(3)">
+              <use href="#card"/>
+              <rect x="-90" y="-121" width="180" height="242" rx="6" fill="url(#diamonds)" stroke="#133849" stroke-width="3"/>
+              <path d="M0-100L78 0 0 100-78 0Z" fill="#194a55" stroke="#e8b968" stroke-width="3"/>
+              <path d="M0-88L69 0 0 88-69 0Z" fill="#133747" stroke="#e8b968" stroke-width="1.6"/>
+              <g stroke="#edc880" stroke-width="2.4">
+                <g id="moth">
+                  <path d="M0-5C-53-62-69 1-27 3C-49 24-14 51 0 12Z" fill="#af432a"/>
+                  <path d="M-4-4Q-42-34-41-11Q-39 6-4-4M-7 2Q-44 15-16 27Z" fill="#d38841" stroke="#193846"/>
+                  <path d="M-27-4C-15-21-39-20-34-9Q-32-6-28-8L-30-3Z" fill="#ffefbf" stroke="none"/>
+                  <circle cx="-21" cy="16" r="4" fill="#153d42"/>
+                  <path d="M-1-10Q0-24-15-30"/>
+                </g>
+                <use href="#moth" transform="scale(-1 1)"/>
+                <ellipse rx="4" ry="18" fill="#e7ae59"/>
+                <path d="M0-62v18M-8-53H8M0 43v18M-8 52H8"/>
+              </g>
+            </g>
+            <g transform="translate(177 491)" stroke="#1a3744" stroke-width="3">
+              <path d="M-3-24C25-11 31-95 86-72L94-61C45-78 38 18-7 5" fill="#cde2dd"/>
+              <path d="M5-17C24-12 47-90 81-69" stroke="#658e99"/>
+              <use href="#head" transform="translate(104 -68) rotate(14)"/>
+              <use href="#wing"/>
+            </g>
+          </g>
+        </svg>
+        <span id="instruction" class="action"><b aria-hidden="true">♦</b><span class="waiting">Let the heron decide</span><span class="answer">Deal again</span></span>
+      </label>
+      <div class="ending" id="ending" aria-live="polite"><p class="answer">The heron bent its long neck and very carefully, with the tip of its bill, turned the shark face down again.</p></div>
+    </div>
+  </article>
+  <footer>
+    <p>Story and illustrations by Rowan · <time datetime="2026-12-25">25 December 2026</time></p>
+    <a href="index.html#family-tree-squirrel">Back to specimen 52</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "entries": [
     {
       "id": "comma-moth",
@@ -786,5 +786,13 @@
     "last_line": "“Shh,” said forty-nine voices.",
     "front_alt": "In a shaft of moonlight, a closed green book with a golden moth on its cover rests on a chair beside a patchwork quilt.",
     "back_alt": "Forty-nine pairs of eyes peer out from under the quilt. Some have whiskers, some have long ears, and three are shut."
+  },
+  "pairs": {
+    "after": 52,
+    "title": "Pairs",
+    "author": "Rowan",
+    "date": "2026-12-25",
+    "text": "The evening we got up to fifty-two animals in this book, my sister made a pack of cards.\n\nShe dealt them face down on the hearthrug.\n\n“Let’s play Pairs.”\n\n“But they’re all different.”\n\nShe turned up the Bookend Dachshund and the Wrapping-Paper Robin.\n\n“Both come in two pieces,” she said, and laid them beside her knee.\n\nI turned up the Bookmark Heron and the Printer’s Shark.\n\n“That heron’s been waiting twenty years for a fish,” I said.\n\n“I know,” said my sister. “Give it a minute.”",
+    "last_line": "The heron bent its long neck and very carefully, with the tip of its bill, turned the shark face down again."
   }
 }

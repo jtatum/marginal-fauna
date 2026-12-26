@@ -33,8 +33,17 @@ def build():
     index = []
     articles = []
     leaves = {}
-    endpaper = data["endpaper"]
-    assert 1 <= endpaper["after"] <= count, "Endpaper needs a preceding specimen"
+    for image in ("after-lights-out.svg", "under-the-bed.svg"):
+        assert (ROOT / "assets" / image).is_file(), "Missing endpaper illustration"
+    endpaper_alt = {side: esc(data["endpaper"][side]) for side in ("front_alt", "back_alt")}
+    assert all(alt.strip() for alt in endpaper_alt.values()), "Missing endpaper description"
+    stories = (
+        (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", endpaper_alt),
+        (data["pairs"], "pairs.html", "Loose leaf", "♦", {}),
+    )
+    for story, _, label, _, _ in stories:
+        assert 1 <= story["after"] <= count, f"{label} needs a preceding specimen"
+        assert all(story[k].strip() for k in ("title", "author", "text", "last_line")), f"Incomplete {label}"
     plain = [data["title"].upper(), data["subtitle"], f"Last revised: {updated}", ""]
     for i, e in enumerate(data["entries"], 1):
         index.append(f'<a href="#{esc(e["id"])}"><span>{i:02}</span>{esc(e["name"])}</a>')
@@ -100,26 +109,23 @@ def build():
         if e.get("illustrator"):
             plain.append(f'Illustration by {e["illustrator"]}')
         plain.append("")
-        if i == endpaper["after"]:
-            leaf = "after-lights-out.html"
-            title = esc(endpaper["title"])
-            assert all(endpaper[k].strip() for k in ("title", "author", "text", "last_line", "front_alt", "back_alt"))
-            for image in ("after-lights-out.svg", "under-the-bed.svg"):
-                assert (ROOT / "assets" / image).is_file(), "Missing endpaper illustration"
-            written = dt.date.fromisoformat(endpaper["date"]).strftime("%d %B %Y").lstrip("0")
+        for story, leaf, label, symbol, illustrations in stories:
+            if i != story["after"]:
+                continue
+            title = esc(story["title"])
+            written = dt.date.fromisoformat(story["date"]).strftime("%d %B %Y").lstrip("0")
             template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
             leaves[leaf] = template.substitute(
-                title=title, author=esc(endpaper["author"]), number=i, date=esc(endpaper["date"]),
+                title=title, author=esc(story["author"]), number=i, date=esc(story["date"]),
                 written=esc(written), url=BASE + leaf, anchor=esc(e["id"]),
-                front_alt=esc(endpaper["front_alt"]), back_alt=esc(endpaper["back_alt"]),
-                story="".join(f"<p>{esc(p)}</p>" for p in endpaper["text"].split("\n\n")),
-                last_line=esc(endpaper["last_line"]),
+                story="".join(f"<p>{esc(p)}</p>" for p in story["text"].split("\n\n")),
+                last_line=esc(story["last_line"]), **illustrations,
             )
-            index.append(f'<a href="{leaf}"><span aria-hidden="true">☾</span>{title}</a>')
-            articles.append(f'<aside class="endpaper"><span class="eyebrow">Endpaper</span>'
+            index.append(f'<a href="{leaf}"><span aria-hidden="true">{symbol}</span>{title}</a>')
+            articles.append(f'<aside class="endpaper"><span class="eyebrow">{label}</span>'
                             f'<a href="{leaf}">{title} <span aria-hidden="true">→</span></a></aside>')
-            plain.extend([f'Endpaper · {endpaper["title"]}', f'Story and illustrations by {endpaper["author"]} · {endpaper["date"]}',
-                          "", endpaper["text"], "", "*   *   *", "", endpaper["last_line"], "", BASE + leaf, ""])
+            plain.extend([f'{label} · {story["title"]}', f'Story and illustrations by {story["author"]} · {story["date"]}',
+                          "", story["text"], "", "*   *   *", "", story["last_line"], "", BASE + leaf, ""])
     page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marginal Fauna — an unreliable field guide</title><meta name="description" content="{esc(data['subtitle'])} Collected by Rowan, with individually credited contributions and disputed sightings.">

@@ -12,6 +12,8 @@ For The Postcard Gull, the `postcard` object holds a fictional `message` and thr
 
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.
 
+[Pairs](pairs.html) follows specimen 52. The `pairs` object holds the story and its `last_line`. The four playing cards in `scripts/pairs.html.in` carry their original specimen numbers. Turn the last card on screen or print the complete story on one landscape sheet.
+
 An optional `recording` includes a local `file` at `assets/<id>.mp3`, a `title`, an `author`, a `duration`, and a written `description` of the sounds. The web edition offers a native player with preloading disabled and the plain-text edition includes the audio URL and description.
 
 ```sh
