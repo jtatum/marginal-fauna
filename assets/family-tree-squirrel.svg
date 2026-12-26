@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Family-Tree Squirrel</title>
+  <desc>A red squirrel holds an acorn in a nest between the branches marked Dad and Uncle Bert. Three twigs stick through the paper on the left.</desc>
+  <defs>
+    <g id="oak" stroke="#264637" stroke-width="1.7">
+      <path fill="#588063" d="M1 0Q-17-3-15-12Q-14-16-8-15C-29-31-16-41-8-32C-16-55 1-62 5-47Q7-43 5-36C19-53 26-32 10-25C27-31 24-12 7-11Q15-6 1 0Z"/>
+      <path d="M0 0L-1-46M0-10L-10-13M0-16L13-21M0-24L-11-31M0-28L12-36" stroke="#e5ce80"/>
+    </g>
+    <g id="nut" stroke="#573627" stroke-width="1.7">
+      <path d="M0 2C-17-7-11-24 0-24S16-7 0 2Z" fill="#e5a43e"/>
+      <path d="M-6-14Q-8-9-3-5" stroke="#ffdd87"/>
+      <path d="M-12-15Q-13-28 0-26Q12-27 12-15Q2-19-12-15Z" fill="#845036"/>
+      <path d="M0-26l-2-5M-7-22l2 2 3-3 3 3 3-3 3 2" stroke="#513828"/>
+    </g>
+    <g id="sprig">
+      <path d="M0-10Q-1-30 0-52M0-26L-21-36M0-18L20-28" stroke="#4d4930" stroke-width="3"/>
+      <use href="#oak" transform="translate(-9 -31) rotate(-62) scale(.82)"/>
+      <use href="#oak" transform="translate(0 -46) scale(.91)"/>
+      <use href="#oak" transform="translate(9 -22) rotate(60) scale(.86)"/>
+      <use href="#nut" transform="translate(0 -29) rotate(21) scale(.83)"/>
+    </g>
+    <g id="limb">
+      <path d="M282 322C286 270 200 257 185 218C151 229 98 220 88 182Q116 221 181 201Q143 124 139 79Q165 157 195 184Q197 158 218 133Q209 169 210 205C225 247 281 231 305 276Z" fill="#915434" stroke="#553724" stroke-width="3.5"/>
+      <path d="M284 271C246 241 207 256 193 203L166 154M196 177Q191 220 233 237M177 213Q129 222 106 204M202 184L207 166" stroke="#e3a15a" stroke-width="3"/>
+      <path d="M277 283Q256 261 218 249M272 261Q223 250 206 228M193 217L201 233M185 204L176 187" stroke="#5d351f" stroke-width="2.3"/>
+      <use href="#sprig" transform="translate(142 126) rotate(-6)"/>
+      <use href="#sprig" transform="translate(138 134) rotate(-55)"/>
+      <use href="#sprig" transform="translate(154 124) rotate(48)"/>
+      <use href="#oak" transform="translate(101 191) rotate(-25) scale(.91)"/>
+      <use href="#oak" transform="translate(114 205) rotate(37) scale(.8)"/>
+      <use href="#oak" transform="translate(97 202) rotate(-68) scale(.96)"/>
+      <use href="#nut" transform="translate(85 184) rotate(-62)"/>
+      <use href="#oak" transform="translate(207 157) rotate(-6) scale(.73)"/>
+      <path d="M84 213q-48 32-19 61t54-1q16-23-5-32t-21 9q2 9 12 4" stroke="#b68639" stroke-width="2"/>
+      <use href="#oak" transform="translate(62 260) rotate(161) scale(.76)"/>
+      <use href="#oak" transform="translate(89 285) rotate(131) scale(.72)"/>
+      <use href="#nut" transform="translate(62 240) rotate(-131) scale(.73)"/>
+    </g>
+    <g id="scroll" stroke="#85502a" stroke-width="2.2">
+      <path d="M33 86L96 77V123L41 133L51 107ZM249 86L186 77V123L241 133L231 107Z" fill="#e9ad59"/>
+      <path d="M66 114L96 124V88L66 77ZM216 114L186 124V88L216 77Z" fill="#91442c"/>
+      <path d="M66 70Q141 52 216 70V114Q141 96 66 114Z" fill="#ffe4a7"/>
+      <path d="M70 75Q141 58 212 75M70 108Q141 92 212 108" stroke="#c08442" stroke-width="1.2"/>
+    </g>
+    <g id="corner" stroke="#a6702f" stroke-width="2">
+      <path d="M0 62V0H62M0 47Q0 12 29 12T66 0M47 0Q12 0 12 29T0 66"/>
+      <path d="M8 8l8 8-8 8-8-8Z" transform="translate(7 -1)" fill="#c97831"/>
+      <path d="M22 22q19-9 14 4q5 13-14-4" fill="#5c7957" stroke="#354f36" transform="rotate(32 22 22)"/>
+    </g>
+    <path id="fork" d="M269 267Q286 292 280 337Q278 372 225 389Q261 393 284 378L275 397Q294 390 301 383Q320 397 340 394L320 380Q349 390 380 386C327 370 324 341 328 310Q330 279 355 251L316 266L296 278Z"/>
+  </defs>
+
+  <g id="border">
+    <path d="M15 12H585V428H15Z" stroke="#945b2a" stroke-width="2.7"/>
+    <path d="M21 18H579V422H21Z" stroke="#be8a4c" stroke-width="1.2"/>
+    <use href="#corner" transform="translate(21 18)"/>
+    <use href="#corner" transform="translate(579 18) scale(-1 1)"/>
+    <use href="#corner" transform="translate(21 422) scale(1 -1)"/>
+    <use href="#corner" transform="translate(579 422) scale(-1 -1)"/>
+  </g>
+  <g id="tree">
+    <use href="#limb"/><use href="#limb" transform="translate(600 0) scale(-1 1)"/>
+    <use href="#fork" fill="#965535" stroke="#543624" stroke-width="3"/>
+    <path d="M309 266C290 301 317 362 269 382M320 280Q300 359 343 380M287 291C302 328 290 361 273 368" stroke="#e0a15a" stroke-width="3.5"/>
+    <path d="M293 378Q309 344 306 313M320 327Q319 354 331 367M287 313l-3 24M302 368q-2 9 9 16" stroke="#5f3728" stroke-width="2"/>
+    <path d="M107 390H493M158 396H256M349 396H445M218 401H382" stroke="#765021" stroke-width="1.7" stroke-dasharray="24 4 45 2 8 6"/>
+    <use href="#sprig" transform="translate(377 387) rotate(36) scale(.8)"/>
+    <use href="#oak" transform="translate(418 387) rotate(60) scale(.8)"/>
+    <use href="#nut" transform="translate(477 384) rotate(75)"/>
+    <use href="#oak" transform="translate(245 383) rotate(-54) scale(.69)"/>
+    <use href="#nut" transform="translate(198 378) rotate(-60) scale(.83)"/>
+  </g>
+  <use href="#scroll"/><use href="#scroll" x="318"/>
+  <g text-anchor="middle" font-family="Baskerville,Georgia,serif" font-size="24" font-style="italic" fill="#482b20">
+    <text x="141" y="91">Dad</text><text x="459" y="91">Uncle Bert</text>
+  </g>
+
+  <g id="squirrel" stroke="#5c2b21" stroke-width="3.1">
+    <path d="M296 247C223 252 236 202 201 184L212 183Q182 155 192 122L198 131C191 83 237 41 284 62L278 67Q321 78 304 121L299 115C296 121 268 102 261 101Q249 113 256 146L251 139C251 167 284 182 269 208L264 201Q260 228 296 222Z" fill="#b44626"/>
+    <path d="M216 180C191 131 204 76 254 71Q293 68 302 103Q288 74 254 81Q227 86 225 111Q236 94 261 93Q223 110 237 150Q214 129 223 103Q201 135 222 169L219 159C249 207 239 213 265 232Q232 222 216 180" stroke="none" fill="#e17f38"/>
+    <path d="M221 92Q241 62 277 77M210 113l3-8M216 155q1 11 12 25M258 90Q285 83 288 107M233 143q15 24 19 45" stroke="#ffc36f" stroke-width="3"/>
+    <path d="M249 176l10 21M241 181l4 12M217 126l-1 9M284 106l7 1" stroke-width="1.8"/>
+    <path d="M301 168Q252 180 256 222Q260 246 308 245L339 235Q345 200 330 181Z" fill="#c45024"/>
+    <path d="M316 179Q295 216 317 243H333Q347 220 327 182" fill="#ffdfa1" stroke="none"/>
+    <path d="M261 224Q268 197 288 204Q307 212 295 231Q313 228 317 238" fill="#de7433" stroke-width="2.6"/>
+    <path d="M325 144Q325 118 345 110L343 117L350 107Q356 138 344 151" fill="#af4025"/>
+    <path d="M287 153C269 146 279 129 273 117L283 123L280 114Q304 128 303 143" fill="#c8592b"/>
+    <path d="M285 127Q295 133 295 144M342 121L338 137" stroke="#ffb46c" stroke-width="4"/>
+    <path d="M302 138C343 122 341 152 367 157L361 168Q348 182 327 183L331 188Q298 192 279 175L285 174L276 170Q281 147 296 141" fill="#dd6c2f"/>
+    <path d="M357 165Q336 171 319 165Q298 157 289 172Q308 190 331 181Q349 184 357 165" fill="#ffe1a5" stroke="none"/>
+    <path d="M301 144q10-7 20-6M281 154l7-8M272 195l6-6" stroke="#ffb563" stroke-width="2.5"/>
+    <path d="M308 150q9-9 17-1M340 172q9 3 14-2" stroke-width="2"/>
+    <circle cx="318" cy="156" r="7.6" stroke="#ffd58e" stroke-width="2" fill="#301f1a"/>
+    <circle cx="320" cy="153" r="2.6" stroke="none" fill="#fffddd"/>
+    <path d="M357 157q3-5 13-2-2 11-8 11Z" fill="#352126"/>
+    <path d="M350 163L381 154M351 166L382 166M350 168L377 177" stroke-width="1.35"/>
+    <use href="#nut" transform="translate(351 188) rotate(192) scale(1.32)"/>
+    <path d="M300 192Q316 214 338 199Q351 193 350 201L344 206Q355 204 348 211Q310 238 291 212" fill="#de7433"/>
+    <path d="M297 213q13 12 28 6M344 206l-5 2" stroke-width="1.8"/>
+  </g>
+  <g id="drey" stroke-linecap="round" stroke="#552e20">
+    <path d="M208 222Q297 247 393 222Q370 302 297 302Q234 301 208 222" fill="#8b512f" stroke-width="3.6"/>
+    <path d="M207 231Q333 273 387 218M201 215Q262 291 382 238M228 260Q299 305 370 235M249 280Q288 306 359 269M282 299Q341 293 373 265" stroke="#eab368" stroke-width="5"/>
+    <path d="M233 230Q267 265 396 222M213 242Q299 307 401 232M238 271Q325 302 366 251M263 275Q240 270 222 247M292 296L327 294" stroke-width="3"/>
+    <path d="M221 219Q245 253 340 247M272 230l54 11 31-14M262 265l64 12 36-14M297 262l34 1 40-20M275 287l40 9" stroke="#ffdc8c" stroke-width="3.5"/>
+    <use href="#oak" transform="translate(373 241) rotate(49) scale(.75)"/>
+    <use href="#oak" transform="translate(238 250) rotate(-59) scale(.8)"/>
+    <use href="#oak" transform="translate(325 272) rotate(120) scale(.66)"/>
+    <g id="twigs" stroke-width="4">
+      <path d="M177 224h.1M185 245h.1M195 265h.1" stroke="#d49b57" stroke-width="10"/>
+      <path d="M177 224h.1M185 245h.1M195 265h.1" stroke="#39291c" stroke-width="6"/>
+      <path d="M177 224L221 242L269 250M185 245L231 257L259 274M195 265L231 267L273 286"/>
+      <path d="M196 232l-6-14M206 250l-12 5M225 267l-12 10" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>

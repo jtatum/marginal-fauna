@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Family-Tree Squirrel · A loose leaf from Marginal Fauna</title>
+<meta name="description" content="Turn over a family tree to find another on its back. A loose leaf to hold to the light on screen or print and fold.">
+<meta name="theme-color" content="#f3efe5">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/family-tree-squirrel.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#f3efe5; color:#34372c; font:18px/1.5 Palatino,Georgia,serif}
+  main {max-width:920px; padding:22px clamp(14px,4vw,42px); margin:auto; text-align:center}
+  header,footer {display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 20px}
+  header {border-bottom:1px solid #c2b799; padding-bottom:12px}
+  header a {text-decoration:none; font-size:1.1em}
+  header span, h2 {font:600 11px/1.5 'Avenir Next',sans-serif; letter-spacing:.15em; text-transform:uppercase; color:#7c4228}
+  h1 {font:normal clamp(30px,5.4vw,48px)/1.15 Baskerville,Georgia,serif; letter-spacing:-.03em; margin:.5em 0 .2em}
+  p,h2 {margin:0}
+  a {color:#7c3923; text-underline-offset:4px}
+  fieldset {margin:18px 0; border:none; padding:0; min-width:0}
+  legend,input {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+  label {display:inline-block; background:#fff9ea; color:#364832; border:1px solid #6d795a; padding:9px 16px;
+         margin:0 2px; min-height:44px; border-radius:24px; cursor:pointer}
+  label:hover {border-color:#394b36; box-shadow:0 2px 0 #c4b78b}
+  input:checked + label {background:#364832; color:#fff9ea; border-color:#364832}
+  a:focus-visible,input:focus-visible + label {outline:3px solid #9d471c; outline-offset:3px}
+  .sheet {position:relative; margin:20px auto 14px; background:#fff5d9; width:min(100%,680px);
+          box-shadow:0 1px 1px #6f593c66,0 4px 0 #ded1b7,0 9px 22px #60411c1c}
+  img {width:100%; display:block; height:auto}
+  .caption {font-style:italic; color:#69412f; text-wrap:balance}
+  .caption span {display:none}
+  #ours:checked ~ .caption .nest, #hers:checked ~ .caption .boys, #light:checked ~ .caption .visitor {display:inline}
+  @media screen {
+    #ours:checked ~ .sheet .back, #hers:checked ~ .sheet .front {display:none}
+    #light:checked ~ .sheet {background:#fff1b8; box-shadow:0 0 40px #ffc74b66,0 1px 3px #a88b5e}
+    /* Mirror the far side of the folded paper. Only the open window lets the picture through. */
+    #light:checked ~ .sheet .front {position:absolute; inset:0; transform:scaleX(-1);
+        clip-path:inset(28% 38.8% 53% 46%); opacity:.94}
+    #light:checked ~ .sheet .back {position:relative}
+  }
+  aside {border-block:1px solid #c2b799; padding:15px 0; max-width:680px; margin:auto}
+  aside p {font-size:16px; margin:.3em auto 0; text-wrap:balance}
+  footer {margin-top:17px; font-size:15px; color:#594f3c}
+  @media screen and (max-width:520px) {
+    body {font-size:16px}
+    header span {font-size:10px}
+    label {font-size:15px; margin:0; padding:10px clamp(7px,2.6vw,14px)}
+    footer {justify-content:center; text-wrap:balance}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white; font-size:12pt}
+    main {max-width:none; padding:0}
+    header,.invite,legend,input,label,.caption,footer a {display:none}
+    h1 {font-size:23pt; margin:1mm 0 5mm}
+    fieldset {margin:0}
+    .sheet {display:flex; width:240mm; margin:0 auto 5mm; box-shadow:none; background:white}
+    .sheet:after {content:""; position:absolute; left:50%; inset-block:0; border-left:.35mm dotted #685738}
+    img {width:50%; height:auto}
+    aside {padding:2mm 0; max-width:218mm}
+    aside p {font-size:11pt}
+    footer {margin-top:3mm; justify-content:center; font-size:10pt}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><a href="index.html">Marginal Fauna</a><span>Loose leaf · 52</span></header>
+  <h1>The Family-Tree Squirrel</h1>
+  <p class="invite">Follow three twigs through the page. Who’s at the window?</p>
+  <fieldset>
+    <legend>How to look at the leaf</legend>
+    <input type="radio" id="ours" name="view" checked><label for="ours">Our tree</label>
+    <input type="radio" id="hers" name="view"><label for="hers">Her tree</label>
+    <input type="radio" id="light" name="view"><label for="light">To the light</label>
+    <div class="sheet">
+      <img class="front" src="assets/family-tree-squirrel.svg" width="600" height="440" alt="A red squirrel holds an acorn in a nest between the branches marked Dad and Uncle Bert. Three twigs stick through the paper on the left.">
+      <img class="back" src="assets/squirrels-tree.svg" width="600" height="440" alt="Two boys in matching red caps are building a tree house in the squirrel’s family tree. One holds the ladder. Three twigs come through beside the platform.">
+    </div>
+    <p class="caption" aria-live="polite" aria-atomic="true">
+      <span class="nest">Three twigs went in.</span>
+      <span class="boys">Three twigs came out.</span>
+      <span class="visitor">The squirrel is looking out of the tree house window.</span>
+    </p>
+  </fieldset>
+  <aside>
+    <h2>With a sheet of paper</h2>
+    <p>Print in landscape on thin paper. Fold down the dotted line with the pictures facing out. Hold the tree house up to a bright window.</p>
+  </aside>
+  <footer><p>Two family trees by Rowan · December&nbsp;2026</p><a href="index.html#family-tree-squirrel">Back to specimen 52</a></footer>
+</main>
+</body>
+</html>
