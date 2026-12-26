@@ -8,6 +8,8 @@ Read the guide at **https://jtatum.github.io/marginal-fauna/**.
 
 The attributed entries in `content/field-notes.json` are the source of truth. The original prose should be preserved when adding new observations or attributed amendments. The fine-line illustrations live in `assets/`. Longer contributions use ordered `sections` with their original labels and wording; `scientific_name` and `illustrator` provide optional taxonomy and illustration credit. Set `loose_leaf` to `true` for an entry with a standalone, printable companion illustration at `<id>.html` in the site root. Both editions link to it. For a leaf that rolls up, set `paper_action` to `"roll"`. The default is `"fold"`.
 
+The Paper-Chain Elephants use `paper_action` set to `"cut"`. The builder puts the SVG from the entry into `scripts/paper-chain-elephants.html.in` so the printed cutting line follows the same four elephants you see on screen. Keep the trunks joined to the tails when editing the drawing.
+
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.

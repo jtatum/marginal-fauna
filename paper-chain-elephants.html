@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Paper-Chain Elephants · A loose leaf from Marginal Fauna</title>
+<meta name="description" content="Put the paper elephants to bed or cut your own herd from one sheet of paper.">
+<meta name="theme-color" content="#f3efe5">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/paper-chain-elephants.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#f3efe5; color:#34372c; font:18px/1.5 Palatino,Georgia,serif}
+  main {max-width:900px; padding:22px clamp(14px,4vw,42px); text-align:center; margin:auto}
+  header,footer {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px 18px}
+  header {padding-bottom:12px; border-bottom:1px solid #c2b799}
+  header a {font-size:1.1em; text-decoration:none}
+  header span,h2 {font:600 11px/1.5 'Avenir Next',sans-serif; text-transform:uppercase; letter-spacing:.15em; color:#7c4228}
+  h1 {font:normal clamp(28px,5.4vw,48px)/1.15 Baskerville,Georgia,serif; letter-spacing:-.03em; margin:.5em 0 .2em; text-wrap:balance}
+  h2,p {margin:0}
+  a {color:#7c3923; text-underline-offset:4px}
+  fieldset {border:none; min-width:0; padding:0; margin:16px 0 18px}
+  legend,input {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%)}
+  label {display:inline-block; cursor:pointer; min-height:44px; background:#fff9ea; color:#293654;
+         border:1px solid #53647b; padding:9px 16px; margin:0 2px; border-radius:24px}
+  label:hover {box-shadow:0 2px 0 #ba9f70}
+  input:checked + label {background:#293654; color:#fff9ea}
+  a:focus-visible,input:focus-visible + label {outline:3px solid #9d471c; outline-offset:3px}
+  .plate {position:relative; width:min(100%,580px); margin:6px auto; overflow:hidden}
+  svg {display:block; width:100%; height:auto}
+  .caption {font-style:italic; color:#69412f; text-wrap:balance}
+  .caption span {display:none}
+  #lit:checked ~ .caption .first, #dark:checked ~ .caption .last, #pattern:checked ~ .caption .cut {display:inline}
+  aside {border-block:1px solid #c2b799; padding:14px 0; margin:auto; max-width:630px}
+  aside p {margin:.3em auto 0; font-size:16px; text-wrap:balance}
+  footer {margin-top:18px; font-size:15px; color:#594f3c}
+  @media screen {
+    #lit:checked ~ .plate :is(.glow,.eye) {opacity:1}
+    #lit:checked ~ .plate :is(.glints,.lid) {opacity:0}
+    #lit:checked ~ .plate .ear {transform:rotate(-18deg)}
+    .ear {transform-origin:42px 23px}
+    .calf:nth-child(1) {--nap:.35s}
+    .calf:nth-child(2) {--nap:1s}
+    .calf:nth-child(3) {--nap:1.65s}
+    .calf:nth-child(4) {--nap:2.3s}
+    #pattern:checked ~ .plate {margin:24px auto; background:#fffcf3; width:min(100%,690px); aspect-ratio:4/1}
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    #dark:checked ~ .plate :is(.glow,.glints) {transition:opacity .55s}
+    #dark:checked ~ .plate :is(.eye,.lid) {transition:opacity .18s ease var(--nap)}
+    #dark:checked ~ .plate .ear {transition:transform .6s ease-out var(--nap)}
+  }
+  /* Leave a single unbroken edge for the scissors, including the three joins. */
+  #pattern:checked ~ .plate .room {display:none}
+  #pattern:checked ~ .plate .outline {stroke:#251e1b; stroke-width:1.8}
+  #pattern:checked ~ .plate .sheet {fill:white}
+  #pattern:checked ~ .plate svg {position:absolute; width:130%; left:50%; top:50%; transform:translate(-50%,-50%)}
+  @media screen and (max-width:520px) {
+    body {font-size:16px}
+    main {padding-top:16px}
+    header span {font-size:10px}
+    label {font-size:15px; padding:10px clamp(8px,3vw,14px); margin:0}
+    footer {justify-content:center}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white; font-size:12pt}
+    main {max-width:none; padding:0}
+    header,.invite,legend,input,label,.caption,footer a,.room {display:none}
+    h1 {font-size:23pt; margin:6mm auto}
+    fieldset {margin:0}
+    .plate {width:240mm; height:70mm; margin:7mm auto}
+    .outline {stroke:#251e1b; stroke-width:1.8}
+    .sheet {fill:white}
+    svg {position:absolute; width:130%; left:50%; top:50%; transform:translate(-50%,-50%)}
+    aside {padding:4mm 0; max-width:170mm}
+    aside p {font-size:11pt}
+    footer {justify-content:center; margin-top:5mm; font-size:10pt}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><a href="index.html">Marginal Fauna</a><span>Loose leaf · 53</span></header>
+  <h1>The Paper-Chain Elephants</h1>
+  <p class="invite">Put out the light and watch their ears.</p>
+  <fieldset>
+    <legend>Choose a view of the herd</legend>
+    <input type="radio" id="lit" name="view" checked><label for="lit">Light on</label>
+    <input type="radio" id="dark" name="view"><label for="dark">Light off</label>
+    <input type="radio" id="pattern" name="view"><label for="pattern">Pattern</label>
+    <div class="plate" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     role="img" aria-labelledby="plate-title plate-desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="plate-title">The Paper-Chain Elephants</title>
+  <desc id="plate-desc">Two hands hold four grey paper elephants just above a red carpet. A crescent moon shines through the window.</desc>
+  <defs>
+    <clipPath id="room"><rect x="8" y="14" width="584" height="408" rx="46"/></clipPath>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#23314c"/><stop offset="1" stop-color="#566885"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#111e3a"/><stop offset="1" stop-color="#48819a"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".86" y2=".5">
+      <stop stop-color="#fff2cc"/><stop offset=".48" stop-color="#c7cbc6"/>
+      <stop offset=".5" stop-color="#e1ded0"/><stop offset="1" stop-color="#9caeb4"/>
+    </linearGradient>
+    <pattern id="stripe" width="32" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0V20M6 0V20" stroke="#fff1bd" opacity=".1" stroke-width="1.6"/>
+    </pattern>
+    <path id="spark" d="M0-9Q1-1 6 0Q1 1 0 9Q-1 1-6 0Q-1-1 0-9Z" fill="#ffde8e"/>
+    <g id="vine" stroke="#f6d29a" stroke-width="1.5" fill="none">
+      <path d="M0 43V2M0 18Q-12 17-13 8Q-4 8 0 18ZM0 26Q13 22 14 14Q4 15 0 26ZM0 38Q-11 35-16 26Q-4 26 0 38Z"/>
+      <path d="M0 7Q-9 2 0-9Q9 2 0 7Z" fill="#d77954"/>
+    </g>
+    <g id="drape" stroke="#2c2e42" stroke-width="2" fill="none">
+      <path d="M198 22H246Q241 70 215 107Q218 134 240 151Q203 166 169 149Q190 132 195 105Q176 66 172 22Z" fill="#a84e43"/>
+      <path d="M181 22Q191 84 202 102M220 23Q215 77 208 104M205 113Q195 144 188 152M213 114Q216 140 228 150" stroke="#713945" stroke-width="4"/>
+      <path d="M234 25Q225 78 213 99M188 28Q194 76 201 91M199 116Q193 137 182 146M208 117Q208 133 215 155" stroke="#f5a36e"/>
+      <use href="#vine" transform="translate(204 44) scale(.77)"/>
+      <path d="M187 107L218 101L219 110L188 116Z" fill="#eeb764"/>
+      <path d="M193 112Q179 115 180 128M175 140L180 126L185 139Z" stroke="#ffc86e" fill="#ffc86e"/>
+    </g>
+    <pattern id="border" width="84" height="54" patternUnits="userSpaceOnUse" y="339">
+      <path d="M-21 27L21 3L63 27L105 3M-21 27L21 51L63 27L105 51" fill="none" stroke="#efb571" stroke-width="2.8"/>
+      <path d="M1 27L21 15L41 27L21 39Z" fill="#ec9865"/>
+      <path d="M11 27L21 21L31 27L21 33Z" fill="#374456"/>
+      <path d="M54 7L63 16L72 7M54 47L63 38L72 47" stroke="#e09766" stroke-width="3" fill="none"/>
+      <circle cx="63" cy="27" r="4" fill="#e9d095"/>
+    </pattern>
+    <g id="arm" stroke="#482f34" stroke-width="2.3" fill="#f1af80">
+      <path d="M3 126Q17 111 34 131L69 163Q78 170 79 187L86 215Q88 233 78 231Q73 231 72 223L66 198
+               Q60 209 52 203Q45 211 36 202Q26 206 21 192L14 171L-5 161Z"/>
+      <path d="M36 202Q41 199 38 189L35 182M52 203Q57 199 53 188L50 180M66 198Q69 194 63 182" fill="none"/>
+      <path d="M20 176Q23 193 35 190L48 184Q56 179 50 172Q47 170 39 172L35 173L31 167" fill="#f1af80"/>
+      <path d="M70 194L75 192M61 175L64 176M54 169L57 170" fill="none" stroke="#bb6453" stroke-width="1.6"/>
+      <use href="#cuff"/>
+    </g>
+    <g id="sister" stroke="#482f34" stroke-width="2.3" fill="#f1af80">
+      <path d="M11 123L29 117L69 163Q74 166 77 174L86 216Q88 228 80 228L69 224Q62 226 59 220
+               Q50 222 47 214Q39 214 37 208L26 187L4 164Z"/>
+      <path d="M47 214Q51 213 50 208L45 196M59 220Q64 219 62 211L57 198M69 224Q75 222 74 214L70 199" fill="none"/>
+      <path d="M56 182Q70 184 74 194M37 183L43 186" fill="none" stroke="#bb6453" stroke-width="1.6"/>
+      <use href="#cuff"/>
+    </g>
+    <g id="cuff">
+      <path d="M-4 60L48 122L5 178L-10 179Z" fill="currentColor"/>
+      <path d="M4 80L33 119M0 96L25 128M1 114L18 136" stroke="#f9deb4" stroke-width="4"/>
+      <path d="M-9 159L37 109L52 126Q31 145 6 175Z" fill="currentColor"/>
+      <path d="M1 160L40 119" stroke="#ffdda6" stroke-width="2.4" stroke-dasharray="3 4"/>
+      <circle cx="32" cy="139" r="5" fill="#ffdb99"/>
+    </g>
+    <!-- Adjacent silhouettes overlap at the tips. Ink the whole row before filling it. -->
+    <path id="shape" d="M-1 33C8 33 5 44 13 44C19 44 12 19 26 10Q36 3 48 9
+          C66 0 88 5 94 20Q99 33 111 33V45Q103 45 96 39
+          Q95 55 99 71Q100 77 95 77H79Q75 77 75 72L72 56
+          Q64 59 55 55L52 73Q52 77 47 77H32Q27 77 29 71L33 47
+          Q28 45 27 42C25 59 9 64 2 48Q1 45-1 45Z"/>
+    <g id="row">
+      <use href="#shape"/><use href="#shape" x="110"/><use href="#shape" x="220"/><use href="#shape" x="330"/>
+    </g>
+    <g id="creases" fill="none" stroke="#485463" stroke-width="1.5">
+      <path d="M34 47Q39 49 42 47M55 55L55 50M72 56L71 50M96 39Q92 35 92 29M92 36Q89 39 89 42"/>
+      <path d="M7 40L3 42M10 46L7 49M17 47L19 51M19 40L23 41M20 35L23 36"/>
+      <path d="M33 76q2-9 6 0q3-9 6 0M80 76q2-9 6 0q3-9 6 0" stroke-width="1.25"/>
+      <path d="M64 13L69 11M66 16L76 12M70 18L81 14M75 20L84 17M80 22L86 20" stroke-width="1" stroke="#7e898e"/>
+      <path d="M28 35Q31 37 34 35" stroke="#be7251" stroke-width="3.5"/>
+    </g>
+    <g id="fan" stroke="#374457" stroke-width="1.7">
+      <path d="M43 18Q55 4 68 17Q76 28 57 46Q48 53 43 39Q38 27 43 18Z" fill="#879aa6" opacity=".6" stroke="none"/>
+      <path d="M42 16Q54 2 67 14Q75 25 56 43Q47 50 42 36Q37 25 42 16Z" fill="#b2bec4"/>
+      <path d="M44 18Q51 10 59 13M44 29Q45 36 49 39" fill="none" stroke="#fff4d6"/>
+      <use href="#spark" transform="translate(54 25) rotate(22) scale(.8)" stroke="none"/>
+    </g>
+    <path id="shut" d="M25 27Q29 32 34 26" fill="none" stroke="#252939" stroke-width="2.3"/>
+    <g id="open"><circle cx="29" cy="27" r="3.5" fill="#22273a"/><circle cx="30" cy="26" r="1" fill="#fff"/></g>
+  </defs>
+  <g class="room" clip-path="url(#room)">
+    <rect width="600" height="440" fill="url(#wall)"/>
+    <rect class="glow" width="600" height="280" fill="#db9d58" opacity="0"/>
+    <rect width="600" height="280" fill="url(#stripe)"/>
+    <g stroke="#171e36" stroke-width="2.5">
+      <path d="M201 0H399V144H201Z" fill="#c08453"/>
+      <path d="M218 0H382V133H218Z" fill="url(#sky)"/>
+      <path d="M210 133H390L396 146H204Z" fill="#f4c47f"/>
+      <path d="M208 124L261 100L287 118L322 106V93H334V103L351 96L389 115V132H211Z" fill="#263451" stroke="none"/>
+      <path d="M255 115V122M265 115V122M343 111V118" stroke="#ffdb84" stroke-width="5"/>
+    </g>
+    <path d="M313 37A31 31 0 1 0 329 79A29 29 0 0 1 313 37Z" fill="#ffe39a"/>
+    <use href="#spark" x="327" y="57"/><use href="#spark" x="253" y="84"/>
+    <path d="M254 40h.1M261 57h.1M319 98h.1M345 80h.1M294 102h.1M347 34h.1" stroke="#fff3bd" stroke-width="3"/>
+    <use href="#drape"/><use href="#drape" transform="translate(600) scale(-1 1)"/>
+    <path d="M153 24H447" stroke="#de9f54" stroke-width="6"/>
+    <g class="glints">
+      <use href="#spark" x="84" y="63"/><use href="#spark" x="146" y="128"/>
+      <use href="#spark" x="461" y="161"/><use href="#spark" x="497" y="77"/>
+      <path d="M109 48h.1M63 94h.1M128 113h.1M132 70h.1M461 64h.1M477 139h.1M531 94h.1M454 118h.1" stroke="#ffe49f" stroke-width="3"/>
+    </g>
+    <path d="M0 268H600V360H0Z" fill="#503540"/>
+    <path d="M0 270H600M0 278H600" stroke="#c2815a" stroke-width="3"/>
+    <rect y="281" width="600" height="155" fill="#974644"/>
+    <path d="M0 328H600V405H0Z" fill="#552f43"/>
+    <path d="M0 322H600M0 334H600M0 398H600M0 411H600" stroke="#e8a857" stroke-width="2.5"/>
+    <path d="M0 327H600M0 405H600" stroke="#f7cc89" stroke-width="3" stroke-dasharray="2 8"/>
+    <rect y="339" width="600" height="54" fill="url(#border)"/>
+    <g fill="#592e3b" opacity=".75">
+      <ellipse cx="138" cy="297" rx="48" ry="7"/><ellipse cx="248" cy="297" rx="48" ry="7"/>
+      <ellipse cx="358" cy="297" rx="48" ry="7"/><ellipse cx="468" cy="297" rx="48" ry="7"/>
+    </g>
+    <use href="#arm" color="#4f897e"/><use href="#sister" color="#b55643" transform="translate(600) scale(-1 1)"/>
+  </g>
+  <g id="herd" transform="translate(80 180)">
+    <use class="outline" href="#row" fill="none" stroke="#202e40" stroke-width="4"/>
+    <use class="sheet" href="#row" fill="url(#paper)"/>
+    <g class="details">
+      <g class="calf"><use href="#creases"/><use class="ear" href="#fan"/><use class="lid" href="#shut"/><use class="eye" opacity="0" href="#open"/></g>
+      <g class="calf" transform="translate(110)"><use href="#creases"/><use class="ear" href="#fan"/><use class="lid" href="#shut"/><use class="eye" opacity="0" href="#open"/></g>
+      <g class="calf" transform="translate(220)"><use href="#creases"/><use class="ear" href="#fan"/><use class="lid" href="#shut"/><use class="eye" opacity="0" href="#open"/></g>
+      <g class="calf" transform="translate(330)"><use href="#creases"/><use class="ear" href="#fan"/><use class="lid" href="#shut"/><use class="eye" opacity="0" href="#open"/></g>
+    </g>
+  </g>
+  <g class="room" fill="none">
+    <g fill="#f1af80" stroke="#482f34" stroke-width="2.3">
+      <path d="M72 222Q73 233 83 231L88 227Q90 220 84 220L81 220"/>
+      <path d="M568 179Q566 198 547 205L529 223Q519 232 514 225Q511 220 518 213L535 190"/>
+    </g>
+    <rect x="8" y="14" width="584" height="408" rx="46" stroke="#322934" stroke-width="3"/>
+    <rect x="15" y="21" width="570" height="394" rx="39" stroke="#f9d693" stroke-width="1.4"/>
+  </g>
+</svg>
+
+    </div>
+    <p class="caption" aria-live="polite" aria-atomic="true">
+      <span class="first">Four wide-awake elephants between two beds.</span>
+      <span class="last">One by one, from trunk to tail, four pairs of ears come to rest.</span>
+      <span class="cut">Four sleeping elephants joined in a single strip.</span>
+    </p>
+  </fieldset>
+  <aside>
+    <h2>With a sheet of grey paper</h2>
+    <p>Print this page in landscape. Cut all the way round the outside of the herd, leaving each trunk joined to the tail in front.</p>
+    <p>Find someone to hold the other end.</p>
+  </aside>
+  <footer><p>Marginal Fauna · 53 · Drawing by Rowan</p><a href="index.html#paper-chain-elephants">Back to specimen 53</a></footer>
+</main>
+</body>
+</html>

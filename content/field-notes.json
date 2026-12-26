@@ -775,6 +775,21 @@
       "observation": "On the back, in very small writing, was the squirrel’s family tree.\n\nIn the fork where her father and his twin brother part company, two little boys were building a tree house.\n\n“I’m the one holding the ladder,” said Dad.\n\nOn Sunday I showed the book to Uncle Bert.\n\n“I’m the one holding the ladder,” he said.",
       "status": "Three twigs showing",
       "loose_leaf": true
+    },
+    {
+      "id": "paper-chain-elephants",
+      "name": "The Paper-Chain Elephants",
+      "author": "Rowan",
+      "date": "2026-12-26",
+      "image": "assets/paper-chain-elephants.svg",
+      "alt": "Four grey paper elephants hang just above a red carpet in the moonlight. A little finger holds the first trunk and a larger hand holds the last tail.",
+      "illustrator": "Rowan",
+      "habitat": "Between our beds, an inch off the carpet",
+      "text": "My sister showed me how to cut a whole herd of elephants out of one sheet of grey paper. Each held the tail of the one in front.\n\nWhen we put the light out, the first one felt about with her trunk.",
+      "observation": "I gave her my little finger. My sister leant out of bed and took the last elephant by the tail.\n\nOne by one the big ears stopped fanning the carpet.\n\n“You can let go now,” I whispered. “They’re all asleep.”\n\n“I know,” said my sister. “I’m waiting for you.”",
+      "status": "Still holding on",
+      "loose_leaf": true,
+      "paper_action": "cut"
     }
   ],
   "endpaper": {

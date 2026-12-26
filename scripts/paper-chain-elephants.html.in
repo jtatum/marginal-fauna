@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>$title · A loose leaf from Marginal Fauna</title>
+<meta name="description" content="Put the paper elephants to bed or cut your own herd from one sheet of paper.">
+<meta name="theme-color" content="#f3efe5">
+<link rel="canonical" href="$url">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#f3efe5; color:#34372c; font:18px/1.5 Palatino,Georgia,serif}
+  main {max-width:900px; padding:22px clamp(14px,4vw,42px); text-align:center; margin:auto}
+  header,footer {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px 18px}
+  header {padding-bottom:12px; border-bottom:1px solid #c2b799}
+  header a {font-size:1.1em; text-decoration:none}
+  header span,h2 {font:600 11px/1.5 'Avenir Next',sans-serif; text-transform:uppercase; letter-spacing:.15em; color:#7c4228}
+  h1 {font:normal clamp(28px,5.4vw,48px)/1.15 Baskerville,Georgia,serif; letter-spacing:-.03em; margin:.5em 0 .2em; text-wrap:balance}
+  h2,p {margin:0}
+  a {color:#7c3923; text-underline-offset:4px}
+  fieldset {border:none; min-width:0; padding:0; margin:16px 0 18px}
+  legend,input {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%)}
+  label {display:inline-block; cursor:pointer; min-height:44px; background:#fff9ea; color:#293654;
+         border:1px solid #53647b; padding:9px 16px; margin:0 2px; border-radius:24px}
+  label:hover {box-shadow:0 2px 0 #ba9f70}
+  input:checked + label {background:#293654; color:#fff9ea}
+  a:focus-visible,input:focus-visible + label {outline:3px solid #9d471c; outline-offset:3px}
+  .plate {position:relative; width:min(100%,580px); margin:6px auto; overflow:hidden}
+  svg {display:block; width:100%; height:auto}
+  .caption {font-style:italic; color:#69412f; text-wrap:balance}
+  .caption span {display:none}
+  #lit:checked ~ .caption .first, #dark:checked ~ .caption .last, #pattern:checked ~ .caption .cut {display:inline}
+  aside {border-block:1px solid #c2b799; padding:14px 0; margin:auto; max-width:630px}
+  aside p {margin:.3em auto 0; font-size:16px; text-wrap:balance}
+  footer {margin-top:18px; font-size:15px; color:#594f3c}
+  @media screen {
+    #lit:checked ~ .plate :is(.glow,.eye) {opacity:1}
+    #lit:checked ~ .plate :is(.glints,.lid) {opacity:0}
+    #lit:checked ~ .plate .ear {transform:rotate(-18deg)}
+    .ear {transform-origin:42px 23px}
+    .calf:nth-child(1) {--nap:.35s}
+    .calf:nth-child(2) {--nap:1s}
+    .calf:nth-child(3) {--nap:1.65s}
+    .calf:nth-child(4) {--nap:2.3s}
+    #pattern:checked ~ .plate {margin:24px auto; background:#fffcf3; width:min(100%,690px); aspect-ratio:4/1}
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    #dark:checked ~ .plate :is(.glow,.glints) {transition:opacity .55s}
+    #dark:checked ~ .plate :is(.eye,.lid) {transition:opacity .18s ease var(--nap)}
+    #dark:checked ~ .plate .ear {transition:transform .6s ease-out var(--nap)}
+  }
+  /* Leave a single unbroken edge for the scissors, including the three joins. */
+  #pattern:checked ~ .plate .room {display:none}
+  #pattern:checked ~ .plate .outline {stroke:#251e1b; stroke-width:1.8}
+  #pattern:checked ~ .plate .sheet {fill:white}
+  #pattern:checked ~ .plate svg {position:absolute; width:130%; left:50%; top:50%; transform:translate(-50%,-50%)}
+  @media screen and (max-width:520px) {
+    body {font-size:16px}
+    main {padding-top:16px}
+    header span {font-size:10px}
+    label {font-size:15px; padding:10px clamp(8px,3vw,14px); margin:0}
+    footer {justify-content:center}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white; font-size:12pt}
+    main {max-width:none; padding:0}
+    header,.invite,legend,input,label,.caption,footer a,.room {display:none}
+    h1 {font-size:23pt; margin:6mm auto}
+    fieldset {margin:0}
+    .plate {width:240mm; height:70mm; margin:7mm auto}
+    .outline {stroke:#251e1b; stroke-width:1.8}
+    .sheet {fill:white}
+    svg {position:absolute; width:130%; left:50%; top:50%; transform:translate(-50%,-50%)}
+    aside {padding:4mm 0; max-width:170mm}
+    aside p {font-size:11pt}
+    footer {justify-content:center; margin-top:5mm; font-size:10pt}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><a href="index.html">Marginal Fauna</a><span>Loose leaf · $number</span></header>
+  <h1>$title</h1>
+  <p class="invite">Put out the light and watch their ears.</p>
+  <fieldset>
+    <legend>Choose a view of the herd</legend>
+    <input type="radio" id="lit" name="view" checked><label for="lit">Light on</label>
+    <input type="radio" id="dark" name="view"><label for="dark">Light off</label>
+    <input type="radio" id="pattern" name="view"><label for="pattern">Pattern</label>
+    <div class="plate" aria-hidden="true">
+      $plate
+    </div>
+    <p class="caption" aria-live="polite" aria-atomic="true">
+      <span class="first">Four wide-awake elephants between two beds.</span>
+      <span class="last">One by one, from trunk to tail, four pairs of ears come to rest.</span>
+      <span class="cut">Four sleeping elephants joined in a single strip.</span>
+    </p>
+  </fieldset>
+  <aside>
+    <h2>With a sheet of grey paper</h2>
+    <p>Print this page in landscape. Cut all the way round the outside of the herd, leaving each trunk joined to the tail in front.</p>
+    <p>Find someone to hold the other end.</p>
+  </aside>
+  <footer><p>Marginal Fauna · $number · Drawing by $artist</p><a href="index.html#$anchor">Back to specimen $number</a></footer>
+</main>
+</body>
+</html>

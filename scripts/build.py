@@ -76,9 +76,17 @@ def build():
                                "", card["message"], "", e["author"], "", f"Postcard to print and fold: {BASE}{leaf}"])
         elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
-            assert (ROOT / leaf).is_file(), "Missing loose leaf"
             action = e.get("paper_action", "fold")
-            assert action in ("fold", "roll"), "Unknown paper action"
+            assert action in ("fold", "roll", "cut"), "Unknown paper action"
+            if action == "cut":
+                # The paper pattern and the on-screen herd share one outline.
+                template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
+                leaves[leaf] = template.substitute(
+                    title=esc(e["name"]), number=f"{i:02}", artist=esc(e["illustrator"]),
+                    url=BASE + leaf, anchor=esc(e["id"]), plate=(ROOT / e["image"]).read_text(),
+                )
+            else:
+                assert (ROOT / leaf).is_file(), "Missing loose leaf"
             body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and {action}</p>'
             plain_body.append(f"Loose leaf to print and {action}: {BASE}{leaf}")
         recording = ""
