@@ -77,9 +77,9 @@ def build():
         elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
             action = e.get("paper_action", "fold")
-            assert action in ("fold", "roll", "cut"), "Unknown paper action"
-            if action == "cut":
-                # The paper pattern and the on-screen herd share one outline.
+            assert action in ("fold", "roll", "cut", "join the dots"), "Unknown paper action"
+            if action in ("cut", "join the dots"):
+                # Print and screen use the same drawing as the entry.
                 template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
                 leaves[leaf] = template.substitute(
                     title=esc(e["name"]), number=f"{i:02}", artist=esc(e["illustrator"]),

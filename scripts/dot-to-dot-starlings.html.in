@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>$title · A loose leaf from Marginal Fauna</title>
+<meta name="description" content="Change the time at the station to see what the starlings make of page nine. Print a dot-to-dot puzzle to finish in pencil.">
+<meta name="theme-color" content="#f3efe5">
+<link rel="canonical" href="$url">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#f3efe5; color:#34372c; font:18px/1.5 Palatino,Georgia,serif}
+  main {max-width:900px; padding:22px clamp(14px,4vw,42px); text-align:center; margin:auto}
+  header,footer {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px 18px}
+  header {padding-bottom:12px; border-bottom:1px solid #c2b799}
+  header a {font-size:1.1em; text-decoration:none}
+  header span,h2 {font:600 11px/1.5 'Avenir Next',sans-serif; text-transform:uppercase; letter-spacing:.15em; color:#7c4228}
+  h1 {font:normal clamp(28px,5.4vw,48px)/1.15 Baskerville,Georgia,serif; letter-spacing:-.03em; margin:.5em 0 .2em; text-wrap:balance}
+  h2,p {margin:0}
+  a {color:#7c3923; text-underline-offset:4px}
+  fieldset {border:none; min-width:0; padding:0; margin:16px 0 18px}
+  legend,input {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%)}
+  label {display:inline-block; cursor:pointer; min-height:44px; background:#fff9ea; color:#214b48;
+         border:1px solid #57716a; padding:9px 16px; margin:0 2px; border-radius:24px}
+  label:hover {box-shadow:0 2px 0 #ba9f70}
+  input:checked + label {background:#214b48; color:#fff9ea}
+  a:focus-visible,input:focus-visible + label {outline:3px solid #9d471c; outline-offset:3px}
+  .plate {width:min(100%,620px); margin:6px auto}
+  svg {display:block; width:100%; height:auto}
+  .caption {font-style:italic; color:#69412f; text-wrap:balance}
+  .caption span {display:none}
+  #before:checked ~ .caption .dots, #through:checked ~ .caption .whale-note, #after:checked ~ .caption .tea {display:inline}
+  aside {border-block:1px solid #c2b799; padding:14px 0; margin:auto; max-width:630px}
+  aside p {margin:.3em auto 0; font-size:16px; text-wrap:balance}
+  footer {margin-top:18px; font-size:15px; color:#594f3c}
+  @media screen {
+    #before:checked ~ .plate .train {transform:translateX(-540px)}
+    .puzzle {display:inline; opacity:0}
+    #before:checked ~ .plate .puzzle {opacity:1}
+    #before:checked ~ .plate :is(.flight,.whale) {opacity:0}
+    #after:checked ~ .plate .train {transform:translateX(685px)}
+    #after:checked ~ .plate .whale {opacity:0}
+    #after:checked ~ .plate .pot {opacity:1}
+    #after:checked ~ .plate .seven {transform:translate(61px,7px)}
+    #after:checked ~ .plate .flight > use {transform:var(--fly, none)}
+    .puzzle text {fill:#252e3c; stroke:#f8ecd5; stroke-width:2px; paint-order:stroke}
+    .puzzle text:nth-of-type(-n+7) {fill:#9a3021; font-weight:bold}
+    label {font-variant-numeric:tabular-nums; min-width:4.5em}
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    #through:checked ~ .plate .train, #after:checked ~ .plate .train {transition:transform 1.45s ease-in-out}
+    #through:checked ~ .plate :is(.puzzle,.flight) {transition:opacity .22s .45s}
+    #through:checked ~ .plate :is(.seven,.rest) {animation:rise 1s .45s ease-out}
+    @keyframes rise {
+      0%,100% {translate:0 0}
+      40% {translate:3px -11px}
+    }
+    #through:checked ~ .plate .whale, #after:checked ~ .plate .pot {transition:opacity .5s 1.04s}
+    .seven, .flight > use {transition:transform 1.3s cubic-bezier(.4,0,.2,1)}
+    .flight > use:nth-child(3n) {transition-duration:1.12s}
+    .flight > use:nth-child(3n+1) {transition-duration:1.48s}
+  }
+  @media screen and (max-width:520px) {
+    body {font-size:16px}
+    main {padding-top:16px}
+    header span {font-size:10px}
+    label {padding:10px 12px; margin:0}
+    .puzzle text:nth-of-type(n+8) {display:none}
+    .puzzle text {font-size:15px}
+    footer {justify-content:center}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white; font-size:12pt}
+    main {max-width:none; padding:0}
+    header,.invite,legend,input,label,.caption,footer a,.scenery,.pot,.flight,.pencil,.wash,.spray {display:none}
+    h1 {font-size:22pt; margin:1mm auto}
+    fieldset {margin:0}
+    .plate {width:240mm; height:122mm; margin:auto; overflow:hidden}
+    .puzzle {display:inline}
+    .puzzle text {font-size:11px}
+    aside {padding:3mm 0; max-width:185mm}
+    aside p {font-size:12pt}
+    footer {justify-content:center; margin-top:4mm; font-size:10pt}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><a href="index.html">Marginal Fauna</a><span>Loose leaf · $number</span></header>
+  <h1>$title</h1>
+  <p class="invite">Move the station clock on a minute at a time.</p>
+  <fieldset>
+    <legend>Time at the goods yard</legend>
+    <input type="radio" id="before" name="clock" checked><label for="before">4:14</label>
+    <input type="radio" id="through" name="clock"><label for="through">4:15</label>
+    <input type="radio" id="after" name="clock"><label for="after">4:16</label>
+    <div class="plate" aria-hidden="true">
+      $plate
+    </div>
+    <p class="caption" aria-live="polite" aria-atomic="true">
+      <span class="dots">Seven dots joined in red pencil. Forty-eight to go.</span>
+      <span class="whale-note">The express comes through. For a moment there’s a whale above the goods yard.</span>
+      <span class="tea">A teapot. The same seven birds are still tied together.</span>
+    </p>
+  </fieldset>
+  <aside>
+    <h2>Page nine · With a pencil</h2>
+    <p><span class="invite">Print in landscape. </span>Join the dots from 1 to 55, then go back to 1.</p>
+    <p>Take your time. The trains have finished for the day.</p>
+  </aside>
+  <footer><p>Marginal Fauna · $number · Drawing by $artist</p><a href="index.html#$anchor">Back to specimen $number</a></footer>
+</main>
+</body>
+</html>
