@@ -790,6 +790,19 @@
       "status": "Still holding on",
       "loose_leaf": true,
       "paper_action": "cut"
+    },
+    {
+      "id": "tailpiece-cat",
+      "name": "The Tailpiece Cat",
+      "author": "Rowan",
+      "date": "2026-12-26",
+      "image": "assets/tailpiece-cat.svg",
+      "alt": "Beneath the numeral VI, a black cat sleeps on a striped cushion, her tail curled up against her cheek. A single fish swims between two leafy sprigs below.",
+      "illustrator": "Rowan",
+      "habitat": "In the woodcut below the last line of Chapter Six",
+      "text": "At the end of every chapter in my book a little black cat lies asleep on a striped cushion.\n\nI’d always supposed it was the same cat.",
+      "observation": "I was reading in the kitchen when Dad began to open a tin of sardines for our tea.\n\nMy cat jumped down on to the table.\n\nSo did the five I’d already read.\n\nDad stopped winding the key.\n\n“How many more are we expecting?” he said.\n\nI turned back to the table of contents.",
+      "status": "Before the first turn of the key"
     }
   ],
   "endpaper": {
