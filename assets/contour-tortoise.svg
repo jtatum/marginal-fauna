@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="#30382b" stroke-linecap="round" stroke-linejoin="round">
+  <title>The Contour Tortoise</title>
+  <desc>Six brown contour lines enclose a survey mark on the shell of a tortoise crossing a wooden stile. Its back foot dangles just above the step.</desc>
+  <defs>
+    <g id="tuft">
+      <path d="M0 0Q-7-29-23-38Q-6-33 3-8Q1-43 12-55Q5-33 7-9Q18-30 31-29Q15-21 9 0ZM-4 0Q-16-19-32-18Q-13-12-9 0"/>
+      <path d="M4-5Q-2-29-4-63M-9-6Q-23-22-42-25" stroke="#30382b" stroke-width="1.6" fill="none"/>
+      <path d="M-4-48Q-13-55-7-73Q1-57-4-48"/>
+    </g>
+    <g id="peg">
+      <circle r="5.4"/>
+      <path d="M-2 1Q-2-3 2-2" stroke="#f3efe5" fill="none" stroke-width="1.8"/>
+    </g>
+    <g id="scales" fill="#536143">
+      <path d="M1 5Q1-2 8 1L10 5Q6 9 1 5M12 3Q17-4 21 2L21 5L14 7ZM7 11Q12 5 16 11L15 15L8 16ZM-1 10Q5 8 4 15L1 16Z"/>
+      <circle cx="21" cy="11" r="2.2"/>
+      <circle cx="6" cy="20" r="1.8"/>
+    </g>
+  </defs>
+
+  <!-- Two rails, the handpost and the tread. -->
+  <g stroke="#30382b" stroke-width="3.6" fill="#e7dbbb">
+    <path d="M63 398L66 152L76 140L105 144L102 396M454 397L451 239L488 236L493 397"/>
+    <path d="M47 332L504 326L503 348L46 356Z"/>
+    <path d="M25 258L541 250L555 256L554 280L28 288Z"/>
+    <path d="M56 365L119 339L244 338L191 365V381L56 383Z"/>
+    <path d="M56 365L191 365M75 152L74 246M76 152L100 155M27 265L550 257M188 381L244 354V338" fill="none" stroke-width="2.2"/>
+  </g>
+  <path d="M66 152L76 140L74 257L65 258ZM64 289L75 289L74 330L65 331ZM63 384L74 383L73 399H63Z
+           M452 282L488 281L489 287L462 289L462 326H453ZM454 349L489 348L490 356L465 355L466 396L454 397Z
+           M119 339L244 338L230 344L106 345ZM190 365L244 338V354L190 382Z"/>
+  <g fill="none" stroke="#30382b" stroke-width="1.5">
+    <path d="M83 157L80 213L82 228M87 250Q87 235 92 209L94 170M86 192Q95 167 87 164Q84 166 86 192
+             M98 230L97 247M82 295L81 314M94 290L94 303M476 289L477 309M483 301L484 313M474 360L476 373M484 380L483 363"/>
+    <path d="M32 271L116 268M42 281L58 279M109 282L148 281M185 273L295 270Q329 268 344 271T419 270
+             M264 279Q342 274 371 276L444 275M453 264L516 262M509 275L550 271M529 267L544 266"/>
+    <path d="M300 268Q352 261 366 268Q345 274 330 269L341 267M224 277L250 275"/>
+    <path transform="translate(0 12)" d="M51 328L98 325
+             M253 332L307 331Q341 322 353 327T431 329M364 321L446 320M496 330L466 332"/>
+    <path transform="translate(0 10)" d="M87 348L118 338M101 350L189 347M126 342L182 340M187 352L218 337M65 361L168 360M135 367L184 365M110 365L78 366"/>
+  </g>
+  <use href="#peg" x="88" y="275"/><use href="#peg" x="474" y="268"/><use href="#peg" x="474" y="337"/>
+
+  <!-- The far feet, tail and underside of the shell. -->
+  <path d="M215 207Q225 234 213 243Q203 249 206 259L278 258Q284 252 272 246L273 213
+           M373 213Q403 242 427 241Q451 244 449 254L397 255L354 224
+           M136 185Q99 214 77 211Q96 230 141 213
+           M130 204Q223 266 363 237L417 208Z"/>
+  <path d="M89 216Q103 216 125 202M239 238Q271 246 310 239M214 255L218 250M224 255L227 251M443 252L439 248M434 252L431 249"
+        fill="none" stroke="#f3efe5" stroke-width="2"/>
+
+  <!-- A searching hind foot. -->
+  <path fill="#b6bd88" stroke="#30382b" stroke-width="4" d="M161 202C157 227 144 230 142 251Q142 263 147 279
+       Q152 294 135 305Q131 314 143 314Q163 315 173 304Q179 300 178 282Q172 258 190 247Q206 239 212 213Z"/>
+  <path d="M152 229Q139 255 156 285Q159 296 146 306L134 309Q149 296 146 280Q136 251 152 229
+           M175 264Q183 254 204 237L211 216L161 205L155 224L188 231Q190 239 175 264"/>
+  <use href="#scales" transform="translate(156 234) rotate(23) scale(.92)"/>
+  <use href="#scales" transform="translate(153 264) rotate(-12) scale(.84)"/>
+  <g fill="none" stroke="#30382b" stroke-width="2.2">
+    <path d="M148 300Q160 299 165 303M153 292Q163 295 170 291M175 286L166 287M174 269Q169 267 167 264"/>
+    <path d="M136 305L128 316Q137 316 141 310M146 308L140 319Q149 317 153 310M159 308L153 317Q165 315 166 306" fill="#ead4a1"/>
+  </g>
+
+  <!-- The neck stretches clear of the hill. -->
+  <path fill="#bdc691" stroke="#30382b" stroke-width="4" d="M392 156Q436 187 468 145
+        C481 125 505 122 525 130Q548 139 555 158L553 170L547 167
+        Q539 188 510 186Q493 185 480 199Q447 231 388 222Z"/>
+  <path d="M396 198Q439 233 492 181Q510 190 535 179Q529 187 504 187Q489 187 477 204Q448 230 399 224Z"/>
+  <path fill="#efe3b9" d="M478 145Q503 115 534 138Q554 151 553 166L545 162Q535 184 506 178L487 172Q475 169 478 145"/>
+  <path fill="none" stroke="#30382b" stroke-width="2.6" d="M513 161Q520 170 533 168L549 164M515 157L509 163
+            M448 178Q448 190 463 200M456 169Q456 185 473 193M466 160Q466 178 484 187M476 175Q480 181 487 182
+            M492 143Q499 134 512 137"/>
+  <circle cx="505" cy="150" r="9.6"/>
+  <circle cx="508" cy="147" r="3" fill="#f8f3df"/>
+  <circle cx="541" cy="154" r="2.6"/>
+  <use href="#scales" transform="translate(476 151) rotate(-17) scale(.62)"/>
+  <use href="#scales" transform="translate(489 165) rotate(12) scale(.62)"/>
+
+  <!-- The bent foreleg hooks over the rail. -->
+  <path fill="#b6bd88" stroke="#30382b" stroke-width="4" d="M339 216C341 233 358 239 372 242Q384 253 395 266
+        Q403 277 429 271Q437 268 436 259Q426 236 420 220L408 190Z"/>
+  <path d="M341 224Q372 217 404 212L389 226Q375 227 384 242L404 269Q391 265 373 246Q351 241 341 224Z"/>
+  <use href="#scales" transform="translate(389 227) rotate(-23) scale(1.15)"/>
+  <use href="#scales" transform="translate(402 247) rotate(-14) scale(.93)"/>
+  <path fill="#ead4a1" stroke="#30382b" stroke-width="2.4" d="M430 257Q440 260 439 274L429 267M416 264Q425 266 426 279L415 271M402 266Q411 268 412 280L401 272"/>
+
+  <!-- Six contours and a triangulation point. -->
+  <path fill="#f2dfaf" stroke="#30382b" stroke-width="4" d="M105 193C112 182 110 150 137 119
+       Q149 107 157 92Q179 57 225 51C255 48 260 30 308 37
+       Q376 44 396 97C405 126 422 124 431 162Q433 179 443 192
+       Q458 210 409 219Q353 229 334 225Q290 221 258 229Q211 237 187 223
+       C163 211 90 222 105 193Z"/>
+  <path d="M104 194Q94 216 164 209Q177 209 198 218Q224 229 260 221C327 204 346 235 446 196
+        Q454 212 408 220Q360 228 334 225Q285 222 257 230Q213 238 185 223Q165 217 131 216Q94 216 104 194Z"/>
+  <g fill="none" stroke="#98522e" stroke-width="3.2">
+    <path d="M117 192C123 172 120 155 146 126Q162 107 168 96Q188 64 227 61
+             C260 57 264 41 306 47Q369 53 386 102C399 136 412 129 420 167
+             Q421 179 430 193Q380 213 335 209Q292 203 254 214Q226 222 193 208C170 197 112 208 117 192Z"/>
+    <path d="M138 181Q142 150 167 131C182 116 182 79 232 76C271 71 259 55 311 63
+             Q351 68 370 100Q382 128 392 136Q406 152 406 182C401 196 360 199 343 196
+             Q311 189 268 197Q226 210 205 195C183 182 128 198 138 181Z"/>
+    <path d="M162 166C171 145 189 145 198 116Q204 96 236 92C279 86 263 70 307 78
+             Q342 82 355 106Q364 132 377 143C388 152 390 183 369 183
+             C336 186 326 168 276 181C225 196 229 185 201 178Q155 178 162 166Z"/>
+    <path d="M194 151Q208 140 214 122Q219 111 241 108C269 107 280 85 309 94
+             Q336 93 345 126C348 137 378 163 353 165Q306 154 274 166Q243 176 229 164
+             C211 158 181 166 194 151Z"/>
+    <path d="M226 144C234 114 257 128 277 114Q315 87 330 131C350 159 317 139 279 151
+             Q255 160 249 152Q221 153 226 144Z"/>
+    <path d="M261 138C263 128 272 131 281 119Q296 106 307 123Q317 136 292 137C278 137 257 148 261 138Z"/>
+  </g>
+  <path d="M284 131L292 118L300 131Z" fill="#f3efe5" stroke="#30382b" stroke-width="2.4"/>
+  <circle cx="292" cy="127" r="1.8"/>
+
+  <use href="#tuft" transform="translate(54 406) rotate(-23) scale(.85)"/>
+  <use href="#tuft" transform="translate(99 406) scale(-.51 .48)"/>
+  <use href="#tuft" transform="translate(495 405) rotate(13) scale(1.04)"/>
+  <use href="#tuft" transform="translate(459 401) scale(-.61 .63)"/>
+  <path d="M9 407Q89 398 160 406L116 408H51ZM413 402Q468 393 555 405L451 404ZM131 413L181 410L148 414ZM514 412L567 409L538 413Z"/>
+</svg>

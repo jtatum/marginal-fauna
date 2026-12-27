@@ -818,6 +818,19 @@
       "status": "The four-fifteen",
       "loose_leaf": true,
       "paper_action": "join the dots"
+    },
+    {
+      "id": "contour-tortoise",
+      "name": "The Contour Tortoise",
+      "author": "Rowan",
+      "date": "2026-12-27",
+      "image": "assets/contour-tortoise.svg",
+      "alt": "Six brown contour lines enclose a survey mark on the shell of a tortoise crossing a wooden stile. Its back foot dangles just above the step.",
+      "illustrator": "Rowan",
+      "habitat": "On the inch-to-the-mile map inside the back cover of our geography book",
+      "text": "It takes the hill behind our school nearly an hour to get over a stile.\n\nAll through long division I watched one hind foot feeling about for the step.",
+      "observation": "Miss Price asked us to mark the shortest walk from the school to the station without climbing the hill.\n\nNell took out her ruler and drew a straight line through all six brown rings.\n\n“Haven’t you left something out, Nell?” said Miss Price.\n\nNell slid her ruler along until the little hole at one end was just beside the school. She drew round the inside of it.\n\nThen she put in the hands of a clock.\n\nTwenty past eleven.",
+      "status": "One foot still to come"
     }
   ],
   "endpaper": {
