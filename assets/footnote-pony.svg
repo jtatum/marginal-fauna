@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="#202329" stroke-linejoin="round" stroke-linecap="round">
+  <title>The Footnote Pony</title>
+  <desc>In the dark between the arched pages of a green book, a shaggy brown pony faces a shaft of morning light. The ace of hearts sticks out at page 83.</desc>
+  <defs>
+    <linearGradient id="leaves" x1=".02" y1=".8" x2=".95" y2=".3">
+      <stop stop-color="#a78758"/><stop offset=".3" stop-color="#eed9a7"/>
+      <stop offset=".72" stop-color="#fff4d4"/><stop offset="1" stop-color="#e4bd79"/>
+    </linearGradient>
+    <linearGradient id="pit" x1=".2" y1=".1" x2=".88" y2=".95">
+      <stop stop-color="#101c25"/><stop offset=".61" stop-color="#283644"/>
+      <stop offset=".84" stop-color="#665448"/><stop offset="1" stop-color="#e9ac57"/>
+    </linearGradient>
+    <linearGradient id="sun" x1=".1" y1="0" x2="1" y2="0">
+      <stop stop-color="#e7af53" stop-opacity="0"/><stop offset=".7" stop-color="#ffda75" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fffde3"/>
+    </linearGradient>
+    <linearGradient id="coat" x1=".26" y1=".67" x2="1" y2=".5">
+      <stop stop-color="#6f3e2e"/><stop offset=".55" stop-color="#98512e"/><stop offset="1" stop-color="#da8843"/>
+    </linearGradient>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(31)">
+      <path d="M0 0V5" stroke="#291f22" stroke-width="2.4"/>
+    </pattern>
+    <path id="heart" d="M0-8C-11-25-34-14-19 2L0 20L19 2C34-14 11-25 0-8Z"/>
+    <clipPath id="slit"><path d="M300 286L595 282V424H300Z"/></clipPath>
+  </defs>
+
+  <!-- The book seen from the foot of the page. -->
+  <path d="M7 367Q129 353 459 356L566 368L496 374L588 408L439 414L398 377Q85 377 7 367" fill="#735831" opacity=".2"/>
+  <path d="M534 351L45 359Q28 358 28 334L28 196Q28 170 62 150C157 35 399-68 552 200L540 212
+           C386-34 163 51 66 168Q45 180 46 204L47 328Q48 343 60 342L534 336Z" fill="#264b47" stroke="#202329" stroke-width="4"/>
+  <path d="M37 333L36 199Q36 173 65 158C158 49 394-65 544 202" fill="none" stroke="#e5b966" stroke-width="2"/>
+  <path d="M46 205Q62 143 216 99C326 66 451 107 530 258L533 310L46 320Z" fill="url(#pit)"/>
+  <path fill="url(#hatch)" opacity=".6" d="M43 185C239 34 400 14 519 250C399 104 200 147 54 314Z"/>
+  <path d="M48 304Q173 283 534 289L541 343L49 349Z" fill="url(#leaves)" stroke="#202329" stroke-width="3.5"/>
+  <path d="M51 318Q190 313 540 311L538 290L48 296Z" fill="url(#leaves)" stroke="#382823" stroke-width="2"/>
+  <path d="M48 346L545 339Q554 340 554 347L553 358L63 365Q34 364 31 344L45 332Q44 346 48 346Z"
+        fill="#234842" stroke="#202329" stroke-width="4"/>
+  <g stroke="#76553a" fill="none" stroke-width="1.65">
+    <path d="M57 321L218 319M228 318L467 315M61 325L136 323M164 323L307 321M380 319L496 317
+             M59 329Q183 323 243 325M301 323L478 322M51 335L108 334M133 332L365 329M392 328L436 329
+             M62 341L163 337M177 336L218 336M260 337L417 333"/>
+    <path d="M54 319L56 341M59 319L62 343M69 318L70 342" stroke-width="2.4"/>
+  </g>
+  <path d="M49 352Q64 358 95 356L537 349" fill="none" stroke="#e5b966" stroke-width="2"/>
+  <path d="M43 191L55 171C163 53 387-42 539 211L529 283
+           C396 37 211 107 69 265L58 304L46 307Z" fill="url(#leaves)" stroke="#202329" stroke-width="3.6"/>
+  <g fill="none" stroke="#765539" stroke-width="1.8">
+    <path d="M53 189C175 39 397-6 534 222M54 196Q117 122 174 99M307 67Q445 76 534 232
+             M55 204C204 44 413 29 533 243M55 212Q144 113 253 93M406 116Q478 151 533 253
+             M58 221C194 76 392 21 531 264M61 230Q121 171 178 145M279 109Q437 97 523 261
+             M65 250Q163 137 281 116M396 135Q476 174 523 268"/>
+    <path d="M50 194L56 273M61 180L68 251M75 169L82 238M519 191L512 249" opacity=".6"/>
+  </g>
+
+  <!-- A card's breadth of light. -->
+  <path fill="url(#sun)" d="M57 303L66 197L527 274L538 286L536 303Z"/>
+  <path fill="url(#sun)" d="M185 298L145 240L537 281L541 296Z"/>
+  <path fill="#fff7c7" d="M393 279L533 280L540 290L315 293Z"/>
+  <g fill="#ffdfa0">
+    <circle cx="417" cy="239" r="1.9"/><circle cx="429" cy="260" r="2.3"/>
+    <circle cx="459" cy="254" r="1.4"/><circle cx="447" cy="233" r="1.2"/>
+    <circle cx="388" cy="248" r="1.4"/><circle cx="472" cy="266" r="1.7"/>
+    <circle cx="366" cy="259" r="1.8"/><circle cx="392" cy="221" r="1"/>
+  </g>
+  <path d="M58 306Q164 291 357 289L311 295L148 303Z" fill="#1c2028"/>
+
+  <!-- Bess. -->
+  <g stroke="#1d1a20" stroke-width="3.4">
+    <path d="M199 205C149 180 158 257 126 272Q140 269 148 260L137 280Q172 278 178 246Q183 221 197 218Z" fill="#22202a"/>
+    <path d="M212 222Q214 242 204 255Q208 275 196 286L195 294L213 293Q209 273 223 261L240 237
+             M277 227Q283 245 275 257L266 282L266 291H282L283 282L290 259L298 240Z" fill="#452b29"/>
+    <path d="M181 233Q173 207 196 193C218 181 240 199 265 187Q299 163 317 166L324 147
+             Q334 151 332 169L344 156Q348 166 342 178Q359 188 363 207L376 223
+             Q378 232 367 238Q359 244 352 234L334 219Q324 217 318 209L314 232
+             Q331 254 323 266L323 281L330 292H310Q308 268 303 255L287 239
+             Q253 257 225 239Q221 251 202 264Q191 272 188 286L193 296H171
+             Q177 283 181 274L184 258Q196 249 181 233Z" fill="url(#coat)"/>
+  </g>
+  <path fill="#46272a" d="M182 226Q201 217 219 212Q214 218 214 229Q258 248 282 227Q280 213 288 210
+       Q283 231 309 249L317 273L318 287L308 286L302 256L286 241Q259 257 226 241
+       Q221 252 201 264L186 288H175Q183 271 185 259Q201 243 182 226"/>
+  <path fill="url(#hatch)" opacity=".65" d="M179 216Q197 207 220 201L211 220Q250 235 282 222L284 239Q259 254 223 238L203 256L191 250Z"/>
+  <path d="M174 286L189 286L195 297L170 298ZM195 285L211 285L216 294L194 294M266 282L283 282L287 292H265M308 282L325 282L332 293H307Z"/>
+  <path d="M316 161Q311 164 301 164Q265 171 249 184L267 180Q239 204 217 193Q230 209 269 193
+           L258 204Q285 198 302 182L288 198Q309 188 320 178L310 189Q328 180 331 170L322 170Z" fill="#241d22"/>
+  <path d="M319 170Q350 165 358 189L349 185L352 198L339 185L340 194L326 180L321 189Z" fill="#2b2021"/>
+  <path d="M322 155L328 165L323 163ZM343 161L340 174L336 171Z" fill="#4a2826"/>
+  <path d="M343 189Q359 195 360 208L371 220L357 224Q358 207 343 189" fill="#f6d599"/>
+  <path d="M350 226Q356 213 368 217L375 224Q377 235 363 239Q355 239 350 226" fill="#c68d60"/>
+  <path d="M367 225Q371 220 374 226Q372 230 367 225M359 233Q366 235 369 232Q364 238 359 233"/>
+  <path d="M333 199Q340 191 348 198Q342 210 333 199Z"/>
+  <circle cx="343" cy="198.5" r="1.8" fill="#fff5ca"/>
+  <g fill="none" stroke="#b57847" stroke-width="2">
+    <path d="M141 264Q164 246 166 224M152 269Q171 254 171 233M185 215Q188 200 207 195
+             M247 198Q263 193 274 183M283 187Q294 176 307 173M310 179L322 174M330 174L341 182"/>
+  </g>
+  <path fill="#f8c775" d="M319 204Q318 216 317 231Q333 256 326 266L326 282L332 290L325 289
+      Q316 279 321 262Q323 252 311 234L312 218ZM224 237Q213 256 199 262Q220 258 225 243
+      Q259 259 281 242Q260 251 224 237M355 233Q367 242 375 226Q374 236 364 238Q359 238 355 233"/>
+
+  <g transform="translate(292 306) skewX(-17) scale(1 .62)" stroke="#492f20" stroke-width="2.4" fill="none">
+    <path d="M-29 0H-15M15 0H29M-4-1C-16-12 2-13-4-3C-15 7-1 12-1 5Q-1 1-4-1
+        M2-6Q4-12 9-9Q14-5 6-2Q13-3 10 5Q8 11 2 6"/>
+  </g>
+
+  <!-- The ace of hearts, seen in perspective. -->
+  <g clip-path="url(#slit)">
+    <g transform="matrix(.88 -.026 .49 .712 352 274)">
+      <rect width="145" height="182" rx="8" y="6" fill="#b78a5a" stroke="#332628" stroke-width="3"/>
+      <rect width="145" height="182" rx="8" fill="#fff7db" stroke="#332628" stroke-width="3"/>
+      <rect x="8" y="7" width="129" height="166" rx="5" fill="none" stroke="#c8a978" stroke-width="1.6"/>
+      <g fill="#bb392d">
+        <use href="#heart" transform="translate(73 91) scale(1.45 1.85)"/>
+        <path id="ace" d="M14 45H18L25 22H29L37 45H41V48H28V45H32L30 38H22L20 45H24V48H14ZM23 35H29L26 28Z" fill-rule="evenodd"/>
+        <use href="#heart" transform="translate(26 60) scale(.35 .48)"/>
+        <use href="#ace" transform="translate(145 182) rotate(180)"/>
+        <use href="#heart" transform="translate(119 122) rotate(180) scale(.35 .48)"/>
+      </g>
+    </g>
+  </g>
+  <path fill="#714c31" opacity=".28" d="M359 285L484 282L504 306L370 299Z"/>
+  <path d="M343 285L501 282" stroke="#fff4b7" stroke-width="2.4"/>
+</svg>

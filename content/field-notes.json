@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "entries": [
     {
       "id": "comma-moth",
@@ -844,6 +844,20 @@
       "text": "My brother says I needn’t put THE UNIVERSE at the end of my address in the front of every book.\n\nBut that’s where the pigeon starts from.",
       "observation": "At the Milky Way she’s a speck of pencil. By England you can see the green on her neck. Halfway up our street she puts her feet out.\n\nLast night she flew round and round the six in 6, Orchard Row.\n\nMy brother borrowed my pencil and squeezed two more words in between my name and the six.\n\nBOTTOM BUNK\n\nShe landed on his pillow.\n\n“Cheat,” I whispered, hanging over the edge of the top bunk.\n\nHe moved over a bit.\n\nSo did the pigeon.",
       "status": "Final approach to No. 6"
+    },
+    {
+      "id": "footnote-pony",
+      "name": "The Footnote Pony",
+      "author": "Rowan",
+      "date": "2026-12-27",
+      "image": "assets/footnote-pony.svg",
+      "alt": "In the dark between the arched pages of a green book, a shaggy brown pony faces a shaft of morning light. The ace of hearts sticks out at page 83.",
+      "illustrator": "Rowan",
+      "habitat": "Under the photograph of the winding wheel in A History of Our Village",
+      "text": "The last of the ponies came up out of our pit on a Tuesday in May.",
+      "footnote": "Except for Bess.",
+      "observation": "When I opened the book out flat, Bess backed into the binding.\n\n“Too bright,” said Grandad.\n\nHe shut the book and sent me for the ace of hearts.\n\nWe slipped it in at page eighty-three.\n\nEvery morning before breakfast we let in one more card’s worth of daylight.\n\nWhen I came down with the queen of hearts, there was a little brown nose in the gap above the jack.\n\nBess was opening the book herself.",
+      "status": "The first morning"
     }
   ],
   "endpaper": {

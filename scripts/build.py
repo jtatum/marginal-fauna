@@ -53,8 +53,14 @@ def build():
             body = '<div class="field-report">' + "".join(f'<p><strong>{esc(s["label"])}:</strong> {esc(s["text"])}</p>' for s in e["sections"]) + '</div>'
             plain_body = [f'{s["label"]}: {s["text"]}' for s in e["sections"]]
         else:
-            body = f'<p class="original">{esc(e["text"])}</p><p class="habitat"><strong>Where to look</strong>{esc(e["habitat"])}</p>'
-            plain_body = [e["text"], f"Where to look: {e['habitat']}"]
+            original = esc(e["text"])
+            plain_text = e["text"]
+            if "footnote" in e:
+                assert e["footnote"].strip(), "Empty footnote"
+                original += f'* <span class="footnote" role="note">* {esc(e["footnote"])}</span>'
+                plain_text += f'*\n\n* {e["footnote"]}'
+            body = f'<p class="original">{original}</p><p class="habitat"><strong>Where to look</strong>{esc(e["habitat"])}</p>'
+            plain_body = [plain_text, f"Where to look: {e['habitat']}"]
             if e.get("observation"):
                 body += f'<p class="observation">{esc(e["observation"])}</p>'
                 plain_body.append(f"Field observation: {e['observation']}")
