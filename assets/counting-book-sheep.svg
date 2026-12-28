@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     fill="#243039" stroke-linejoin="round" stroke-linecap="round">
+  <title>The Counting-Book Sheep</title>
+  <desc>Seven black-faced sheep on page eight. Paired hoofprints lead through a gap in the fence to the water on page nine, where the red bow of a boat has come ashore.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fffae6"/><stop offset=".7" stop-color="#ffeac3"/><stop offset="1" stop-color="#efd29b"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#6b492b" stop-opacity="0"/><stop offset=".47" stop-color="#583420" stop-opacity=".34"/>
+      <stop offset=".51" stop-color="#432819" stop-opacity=".54"/><stop offset=".55" stop-color="#6b492b" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#6b492b" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="cut" width="5" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(29)">
+      <path d="M1 0V8" stroke="#364932" stroke-width="1.2" opacity=".38"/>
+    </pattern>
+    <clipPath id="spread">
+      <path d="M42 80Q184 39 300 94Q402 38 558 80L572 339Q432 309 300 366Q174 308 28 339Z"/>
+    </clipPath>
+    <g id="wool">
+      <ellipse cx="-2" cy="23" rx="28" ry="4" fill="#435e48" opacity=".6"/>
+      <path d="M-19 4L-16 21H-11L-9 6M10 7L13 21H18L17 4" fill="#55473c"/>
+      <path d="M-23 6L-26 25H-20L-14 7M6 6L4 25H10L14 7"/>
+      <path d="M-25-10Q-25-17-15-17Q-10-25-1-20Q7-24 14-17Q25-18 26-9Q33-3 26 4Q26 14 16 13Q12 20 2 16Q-6 21-13 15Q-23 18-25 10Q-34 8-29 0Q-35-7-25-10Z"
+            fill="#fff8dc" stroke="#243039" stroke-width="2.7"/>
+      <path d="M-28-3Q-26 6-20 4Q-18 11-10 7Q-6 14 3 10Q10 13 14 5L25 0Q26 13 15 11Q10 18 2 14Q-7 19-12 13Q-22 17-24 9Q-30 7-27 2Z" fill="#d9c39b"/>
+      <path d="M-20-4Q-20-11-13-9M-6-12Q0-17 4-11M-7 4Q-5-2 0 1M7-4Q12-3 12-8" fill="none" stroke="#987951" stroke-width="1.4"/>
+    </g>
+    <g id="face">
+      <path d="M-7-1Q-17 0-19-10Q-11-10-7-7Q-2-13 6-9Q12-14 18-11Q15-4 9-4Q11 3 14 9Q14 15 6 16Q-6 13-7-1Z"/>
+      <path d="M-8-6Q-12-12-6-13Q-3-18 2-15Q9-16 10-10L6-7Q2-4-1-7Z" fill="#fff8dc" stroke="#243039" stroke-width="2.2"/>
+      <path d="M0 1L1 9L6 13M-15-8L-10-5" fill="none" stroke="#bb9274" stroke-width="1.4"/>
+      <circle cx="4" cy="-1" r="1.9" fill="#fff9d7"/>
+    </g>
+    <g id="ewe"><use href="#wool"/><use href="#face" transform="translate(21 -10) rotate(-12)"/></g>
+    <g id="grazing"><use href="#wool"/><use href="#face" transform="translate(26 10) rotate(15)"/></g>
+    <g id="tuft" fill="none" stroke="#405b3b" stroke-width="2">
+      <path d="M-7-5L-3 0M0-9L1-1M4-1L8-6"/>
+    </g>
+    <g id="print" fill="#61482d">
+      <path d="M-3-1Q-7-7 1-6Q5-5 7-2L-1-1ZM-4 1Q2 0 7 2Q5 5-1 6Q-6 6-4 1"/>
+    </g>
+    <g id="cutter" stroke="#26343d" stroke-width="1.7">
+      <path d="M-16 6l8 1 6-1 15 1M-7 11h10" stroke="#e7efcc"/>
+      <path d="M-22-2L20-4L14 3L-13 4Z"/>
+      <path d="M1-4V-43M1-43L12-40L1-37" fill="#b9482f"/>
+      <path d="M-2-37L-2-8L-20-7Q-8-20-2-37Z" fill="#fff7d6"/>
+      <path d="M4-34Q16-23 18-9L4-8Z" fill="currentColor"/>
+    </g>
+    <g id="paling" stroke="#353030" stroke-width="2.4">
+      <path d="M-4 1L-7-41L-1-46L5-43L7-1" fill="#aa743d"/>
+      <path d="M-4-40L-1-42L1-5" fill="none" stroke="#ffe1a0" stroke-width="2"/>
+      <path d="M-2-30L2-31M0-16L3-17"/>
+    </g>
+  </defs>
+
+  <!-- Cloth, page edges and the two boards of the counting book. -->
+  <path d="M2 383Q130 337 296 374Q457 334 599 383L409 387L319 411H274L191 386Z" fill="#785331" opacity=".21"/>
+  <path d="M32 88Q166 33 300 85Q425 29 568 88L592 378Q458 353 329 396Q299 416 271 396Q130 353 8 378Z" fill="#254f4a" stroke="#202a31" stroke-width="4"/>
+  <path d="M19 370Q133 348 274 390Q301 407 326 390Q465 351 583 370" stroke="#d3a249" stroke-width="2.5" fill="none"/>
+  <path d="M34 76Q178 24 300 81Q430 24 566 76L583 362Q444 336 300 390Q162 335 17 362Z" fill="#d3ac71" stroke="#472f27" stroke-width="2.6"/>
+  <path d="M20 356Q161 327 300 383Q442 328 580 357M21 350Q157 323 300 379Q446 321 580 350" fill="none" stroke="#84613e" stroke-width="1.6"/>
+  <path d="M34 72Q177 27 300 82Q425 24 566 72L583 345Q439 319 300 376Q162 318 17 345Z" stroke="#472f27" stroke-width="2.7" fill="url(#paper)"/>
+
+  <g clip-path="url(#spread)">
+    <path d="M20 77H581V200H20Z" fill="#fff5d6"/>
+    <circle cx="385" cy="111" r="30" fill="#f1ae4b"/>
+    <path d="M324 106H370M356 128H420M402 118H449" fill="none" stroke="#fff5d6" stroke-width="4"/>
+    <path d="M169 107Q174 102 181 109Q186 99 193 101M207 93Q213 90 216 96Q219 90 226 91M233 110Q241 107 247 113Q255 105 262 107" fill="none" stroke="#384647" stroke-width="2.5"/>
+    <path d="M13 132Q115 158 171 126T308 138L371 143L483 132L580 121V173H13Z" fill="#829480"/>
+    <path d="M145 143Q230 105 303 140L351 145Q397 142 452 129T574 119V165H145Z" fill="#466b60"/>
+    <path d="M209 152Q289 143 351 146L574 134L584 395H218Z" fill="#6ab1ad"/>
+    <path d="M255 152Q380 145 559 133M303 157L337 155M370 150L422 149M487 145L553 140" stroke="#f1e5ba" stroke-width="2.5" fill="none"/>
+    <path d="M277 183Q309 161 344 170Q389 182 456 172Q534 168 573 151V365L287 385Z" fill="#458d93"/>
+    <path d="M239 198Q303 171 362 195T510 203L583 178L593 361L278 390Z" fill="#31717b"/>
+    <path d="M248 236Q319 207 351 233T455 243Q545 216 586 227V380H247Z" fill="#215062"/>
+    <path d="M242 259Q301 236 344 256T442 267T580 258V371H236Z" fill="#458d93"/>
+    <path d="M301 174l26-1m43 9l35-1m9-16l21-1m70 10l23-3m-213 55l32-3m80-20l20-1m40 15l22-4m-161 30l23 2m-64 36l53-9m35-9l37 1m27-7l22-3m31-53l26-2"
+          fill="none" stroke="#93ccba" stroke-width="3"/>
+    <path d="M320 188l19 1m53-22l6-1m55 18l25-2m44 36l18-3m-138 27l18-1m-40 13l10 1m97-12l27-2m-209 80l55-4m147 20l10 1"
+          fill="none" stroke="#fff1c6" stroke-width="2.6"/>
+    <use href="#cutter" color="#b84132" transform="translate(349 167) scale(.68)"/>
+    <use href="#cutter" color="#fff6d8" transform="translate(421 159) scale(-.45 .45)"/>
+    <use href="#cutter" color="#f1b14a" transform="translate(476 174) scale(.82)"/>
+    <use href="#cutter" color="#fff6d8" transform="translate(538 186) scale(-.63 .63)"/>
+    <use href="#cutter" color="#fff6d8" transform="translate(317 207) scale(.7)"/>
+    <use href="#cutter" color="#fbe6ab" transform="translate(395 216) scale(-1.14 1.14)"/>
+    <use href="#cutter" color="#c84a33" transform="translate(461 235) scale(.91)"/>
+    <use href="#cutter" color="#fff6d8" transform="translate(534 264) scale(-1.27 1.27)"/>
+
+    <!-- The strand widens across the gutter. -->
+    <path d="M281 146Q309 157 294 186Q276 207 300 221Q357 251 328 272Q300 297 390 302Q424 306 403 323Q375 336 416 361L308 398L259 313Z" fill="#fff6d6"/>
+    <path d="M112 141L278 144Q302 157 289 184Q269 214 302 229Q348 250 323 270Q290 299 379 306Q411 309 397 321Q361 351 419 364L286 386L12 337Z" fill="#e8c585"/>
+    <path d="M22 117Q88 114 148 153Q228 123 278 145Q297 157 280 180Q262 200 282 220Q310 254 266 277Q241 300 253 338L286 366L15 364Z" fill="#c7bf68"/>
+    <path d="M15 135Q116 131 234 185Q277 199 290 236Q153 205 15 263Z" fill="#9ca855"/>
+    <path d="M15 228Q133 202 265 244Q223 271 230 307Q171 366 215 375H9Z" fill="#7b934e"/>
+    <path d="M12 216Q98 200 271 244Q143 234 55 276L9 287ZM10 293Q161 239 219 312Q208 344 253 380H7Z" fill="url(#cut)"/>
+    <path d="M17 248Q125 258 199 330L257 380H12Z" fill="#557343"/>
+    <path d="M22 285Q86 244 204 308Q107 274 18 330Z" fill="#9fa850"/>
+    <path d="M30 164Q70 138 124 158M160 155Q213 138 272 154M30 227Q55 222 65 224M143 208Q203 205 243 221M117 259Q136 251 159 253M123 312L154 315" fill="none" stroke="#e1d37f" stroke-width="3"/>
+    <use href="#tuft" x="61" y="152"/><use href="#tuft" x="178" y="192"/>
+    <use href="#tuft" x="66" y="214"/><use href="#tuft" x="221" y="232"/>
+    <use href="#tuft" x="153" y="283"/><use href="#tuft" x="109" y="255"/>
+    <use href="#tuft" x="42" y="308"/><use href="#tuft" x="141" y="317"/>
+
+    <use href="#ewe" transform="translate(81 181) scale(.62)"/>
+    <use href="#ewe" transform="translate(147 166) scale(-.52 .52)"/>
+    <use href="#grazing" transform="translate(212 185) scale(.74)"/>
+    <use href="#grazing" transform="translate(116 217) scale(.86)"/>
+    <use href="#ewe" transform="translate(61 252) scale(.75)"/>
+    <use href="#ewe" transform="translate(177 262) scale(1.03)"/>
+    <use href="#grazing" transform="translate(96 295) scale(-1.06 1.06)"/>
+
+    <!-- Two lengths of fence. -->
+    <path d="M285 137L271 180L262 229L234 265L223 261L256 223L264 178L279 136ZM285 150L273 193L265 247L237 281L229 276L259 241L268 193L280 150Z" fill="#8d613b" stroke="#483529" stroke-width="2"/>
+    <use href="#paling" transform="translate(283 159) scale(.59)"/>
+    <use href="#paling" transform="translate(268 202) scale(.72)"/>
+    <use href="#paling" transform="translate(262 257) rotate(-4) scale(.93)"/>
+    <use href="#paling" transform="translate(232 291) rotate(-5) scale(1.03)"/>
+    <path d="M141 383L183 301L192 308L155 383ZM178 379L192 327L185 322L164 377Z" fill="#92623e" stroke="#483529" stroke-width="2"/>
+    <use href="#paling" transform="translate(192 343) rotate(-7) scale(1.16)"/>
+    <use href="#tuft" x="224" y="291"/><use href="#tuft" x="267" y="259"/>
+    <path d="M189 305Q195 299 195 308Q201 309 195 312" fill="none" stroke="#fff9df" stroke-width="3.6"/>
+
+    <g fill="#957547">
+      <ellipse cx="267" cy="332" rx="6" ry="2.5"/><ellipse cx="278" cy="328" rx="3" ry="2"/>
+      <ellipse cx="319" cy="272" rx="3" ry="1.7"/><ellipse cx="308" cy="256" rx="5" ry="2"/>
+      <ellipse cx="274" cy="275" rx="3" ry="2"/><ellipse cx="339" cy="338" rx="5" ry="2.2"/>
+      <circle cx="347" cy="332" r="1.7"/><circle cx="285" cy="243" r="2.3"/>
+    </g>
+    <use href="#print" transform="translate(208 297) rotate(27) scale(.77)"/>
+    <use href="#print" transform="translate(226 302) rotate(20) scale(.86)"/>
+    <use href="#print" transform="translate(242 314) rotate(19)"/>
+    <use href="#print" transform="translate(264 311) rotate(14)"/>
+    <use href="#print" transform="translate(285 318) rotate(-3)"/>
+    <use href="#print" transform="translate(310 311) rotate(-9)"/>
+    <use href="#print" transform="translate(334 317) rotate(-9)"/>
+    <use href="#print" transform="translate(358 312) rotate(-13)"/>
+
+    <!-- The ninth bow. The stern is beyond the edge of the paper. -->
+    <path d="M355 304Q469 298 578 293L582 325L418 338L384 334L442 330Z" fill="#133d4c"/>
+    <path d="M365 282Q474 289 596 259L614 318Q504 339 396 317Z" fill="#a22d23" stroke="#26272c" stroke-width="4"/>
+    <path d="M375 289Q466 296 586 277L592 300Q504 320 399 309Z" fill="#dc5633"/>
+    <path d="M362 276Q445 288 591 260L592 271Q444 300 363 285Z" fill="#ffdda0" stroke="#282831" stroke-width="3.5"/>
+    <path d="M362 268L374 269L402 316L392 317Z" fill="#bb442c" stroke="#292831" stroke-width="3"/>
+    <path d="M393 296Q458 305 578 284M405 312Q458 323 560 305" fill="none" stroke="#73281f" stroke-width="2"/>
+    <path d="M385 317Q396 306 414 318Q435 325 483 323M448 333L470 332M521 320L574 315" fill="none" stroke="#ffefc0" stroke-width="3.5"/>
+
+    <path d="M39 88Q175 44 300 98Q417 44 561 88" fill="none" stroke="#7e5b36" stroke-width="1.4" opacity=".65"/>
+    <path d="M272 65L332 65L334 384H270Z" fill="url(#fold)"/>
+  </g>
+  <path d="M300 83V375" stroke="#684a2f" stroke-width="1.4" opacity=".77"/>
+
+  <!-- Letterpress numerals. -->
+  <g fill="#ab3828" fill-rule="evenodd" stroke="#fff5d6" stroke-width="3" paint-order="stroke">
+    <path transform="translate(11 11) scale(.88)" d="M78 101C57 88 70 67 90 67C113 67 117 88 101 98C127 111 111 137 88 137C63 137 56 113 78 101Z
+             M95 95C106 88 105 72 91 72C78 72 74 85 95 95Z
+             M83 104C71 114 75 132 89 132C104 132 108 116 83 104Z"/>
+    <path transform="translate(71 11) scale(.88)" d="M516 111C498 128 478 112 483 89C486 75 495 68 508 69C540 70 539 135 487 140L486 136Q510 130 516 111Z
+             M516 104C519 93 517 74 507 74C493 74 491 111 506 111Q512 111 516 104Z"/>
+  </g>
+</svg>
