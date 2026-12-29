@@ -35,11 +35,16 @@ def build():
     leaves = {}
     for image in ("after-lights-out.svg", "under-the-bed.svg"):
         assert (ROOT / "assets" / image).is_file(), "Missing endpaper illustration"
-    endpaper_alt = {side: esc(data["endpaper"][side]) for side in ("front_alt", "back_alt")}
-    assert all(alt.strip() for alt in endpaper_alt.values()), "Missing endpaper description"
+
+    def descriptions(story):
+        sides = {side: esc(story[side]) for side in ("front_alt", "back_alt")}
+        assert all(alt.strip() for alt in sides.values()), "Missing illustration description"
+        return sides
+
     stories = (
-        (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", endpaper_alt),
+        (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", descriptions(data["endpaper"])),
         (data["pairs"], "pairs.html", "Loose leaf", "♦", {}),
+        (data["clock"], "three-seconds-past.html", "Loose leaf", "◷", descriptions(data["clock"])),
     )
     for story, _, label, _, _ in stories:
         assert 1 <= story["after"] <= count, f"{label} needs a preceding specimen"

@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
     {
       "id": "comma-moth",
@@ -903,5 +903,15 @@
     "date": "2026-12-25",
     "text": "The evening we got up to fifty-two animals in this book, my sister made a pack of cards.\n\nShe dealt them face down on the hearthrug.\n\n“Let’s play Pairs.”\n\n“But they’re all different.”\n\nShe turned up the Bookend Dachshund and the Wrapping-Paper Robin.\n\n“Both come in two pieces,” she said, and laid them beside her knee.\n\nI turned up the Bookmark Heron and the Printer’s Shark.\n\n“That heron’s been waiting twenty years for a fish,” I said.\n\n“I know,” said my sister. “Give it a minute.”",
     "last_line": "The heron bent its long neck and very carefully, with the tip of its bill, turned the shark face down again."
+  },
+  "clock": {
+    "after": 60,
+    "title": "Three Seconds Past",
+    "author": "Rowan",
+    "date": "2026-12-28",
+    "text": "The new clock on the landing kept perfect time. We missed the ticking.\n\n“How many little black marks are there round the edge?” asked my sister.\n\n“Sixty.”\n\n“Fetch your book.”\n\nShe stood on a chair and I passed the animals up to her in page order, one for each mark.\n\nWe waited for the red hand.\n\n“Tick,” said the Comma Moth.\n\n“Tock,” said the Margin Fox.\n\nThe Sunday Snail was fast asleep.\n\nI did his tick for him.\n\nOnce a minute, all evening. I did one with a mouthful of toothpaste.\n\nAt three seconds past ten there were two ticks.",
+    "last_line": "“Go to sleep,” whispered Dad from the landing. “I’m on nights.”",
+    "front_alt": "A moth, a fox and a snail sit above the first three marks on a brass clock. The red hand points to the fox. The snail is asleep between parentheses.",
+    "back_alt": "The red hand has reached the sleeping snail. Two ticks rise above his shell, one small and one large."
   }
 }

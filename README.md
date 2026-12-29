@@ -18,6 +18,8 @@ The `endpaper` in `content/field-notes.json` belongs after the first fifty sight
 
 [Pairs](pairs.html) follows specimen 52. The `pairs` object holds the story and its `last_line`. The four playing cards in `scripts/pairs.html.in` carry their original specimen numbers. Turn the last card on screen or print the complete story on one landscape sheet.
 
+[Three Seconds Past](three-seconds-past.html) follows specimen 60. The `clock` object holds the story and the two descriptions of the dial. The first three marks in `scripts/three-seconds-past.html.in` belong to specimens 1, 2 and 3 in that order. Turn the page for the third second or print the complete story on one landscape sheet.
+
 An optional `recording` includes a local `file` at `assets/<id>.mp3`, a `title`, an `author`, a `duration`, and a written `description` of the sounds. The web edition offers a native player with preloading disabled and the plain-text edition includes the audio URL and description.
 
 ```sh
