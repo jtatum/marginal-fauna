@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     stroke-linecap="round" stroke-linejoin="round" fill="#211e26">
+  <title>The Prompt-Book Lion</title>
+  <desc>Under a green reading lamp, a little golden lion paces above the words “A tremendous roar.” His tail is still wound round the closing square bracket.</desc>
+  <defs>
+    <linearGradient id="house" x2="0" y2="1">
+      <stop stop-color="#141c2e"/><stop offset=".75" stop-color="#273947"/><stop offset="1" stop-color="#131421"/>
+    </linearGradient>
+    <linearGradient id="beam" x1=".34" y1="0" x2=".62" y2="1">
+      <stop stop-color="#ffe8a1"/><stop offset=".35" stop-color="#ecb55d" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#eea546" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="enamel" x1="0" y1=".25" x2="1" y2=".15">
+      <stop stop-color="#163d3e"/><stop offset=".3" stop-color="#3d8170"/>
+      <stop offset=".65" stop-color="#216155"/><stop offset="1" stop-color="#143137"/>
+    </linearGradient>
+    <radialGradient id="paper" cx=".54" cy=".69" r=".61">
+      <stop offset=".5" stop-color="#fff1be"/><stop offset=".76" stop-color="#e6bc78"/>
+      <stop offset="1" stop-color="#9f7557"/>
+    </radialGradient>
+    <linearGradient id="gilt">
+      <stop stop-color="#836046"/><stop offset=".23" stop-color="#f3db91"/>
+      <stop offset=".56" stop-color="#e6ac5b"/><stop offset="1" stop-color="#9f632f"/>
+    </linearGradient>
+    <linearGradient id="mane" x1=".4" y1="0" x2=".6" y2="1">
+      <stop stop-color="#c65626"/><stop offset=".64" stop-color="#84301f"/><stop offset="1" stop-color="#542227"/>
+    </linearGradient>
+    <pattern id="shade" width="5" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(29)">
+      <path d="M1 0V6" stroke="#1b1923" stroke-width="1.6"/>
+    </pattern>
+    <path id="arch" d="M45 298C48 137 144 42 310 42C464 42 547 139 558 293Z"/>
+    <clipPath id="wings"><use href="#arch"/></clipPath>
+  </defs>
+
+  <!-- The dark of the hall and a corner of the curtain. -->
+  <use href="#arch" fill="url(#house)" stroke="#211e26" stroke-width="4"/>
+  <g clip-path="url(#wings)">
+    <path d="M379 34Q426 138 522 176Q470 237 474 286H587L554 27Z" fill="#671f2a" stroke="#1b1923" stroke-width="5"/>
+    <path d="M402 52Q451 143 528 172Q479 245 504 276L515 260Q494 226 532 176Q513 259 542 278H588V61Z" fill="#ab4032"/>
+    <path d="M449 74Q472 136 530 168Q501 137 497 116L500 65ZM539 184Q522 237 555 264L568 230L551 189Z" fill="#521e2e"/>
+    <path d="M387 44Q432 145 528 177M422 51Q460 134 519 157M526 186Q490 239 500 266" fill="none" stroke="#e47644" stroke-width="3"/>
+    <path d="M380 39Q411 124 506 171L490 183Q417 153 364 43Z" fill="url(#shade)"/>
+    <path d="M515 171L539 164L544 176L520 183Z" fill="url(#gilt)" stroke="#251d22" stroke-width="3"/>
+    <path d="M518 178Q486 182 478 153Q449 155 431 109" fill="none" stroke="#d69b47" stroke-width="2.5"/>
+    <g transform="translate(24 -17) rotate(-21 454 166)">
+      <path d="M451 165Q457 193 444 204L469 207Q458 195 458 166Z" fill="#cf8538" stroke="#2c1c21" stroke-width="2.2"/>
+      <circle cx="454" cy="166" r="5" fill="#ffc362" stroke="#2c1c21" stroke-width="2.5"/>
+      <path d="M452 181L451 201M456 186L458 202" stroke="#ffe697" stroke-width="2"/>
+    </g>
+    <path d="M138 101L146 161L154 98L163 188L169 100L173 223L196 97V247H49V92Z" fill="url(#shade)" opacity=".5"/>
+    <path d="M178 121L92 298H491L329 79Z" fill="url(#beam)"/>
+    <path d="M189 128L167 202M321 96L389 197" stroke="#fae8a2" opacity=".4" stroke-width="1.5"/>
+    <g fill="#ffdd8a">
+      <circle cx="167" cy="185" r="2.3"/><circle cx="148" cy="156" r="1.4"/>
+      <circle cx="198" cy="149" r="1.7"/><circle cx="311" cy="139" r="2.2"/>
+      <circle cx="334" cy="154" r="1.2"/><circle cx="327" cy="128" r="1.8"/>
+      <circle cx="350" cy="176" r="1.6"/><circle cx="156" cy="199" r="1.6"/>
+      <circle cx="298" cy="120" r="1.2"/><circle cx="381" cy="150" r="1.4"/>
+    </g>
+  </g>
+
+  <!-- The green tin shade and its jointed brass arm. -->
+  <g stroke="#211e26" stroke-width="3.6">
+    <path d="M69 268L75 135C78 38 129 11 228 52L225 64C146 36 92 40 89 132L86 273Z" fill="url(#gilt)"/>
+    <path d="M78 222L81 119C85 55 118 13 214 52" fill="none" stroke="#ffdf84" stroke-width="2.5"/>
+    <path d="M73 177L89 176L91 253L67 257ZM71 159L91 159L90 175L71 176Z" fill="url(#enamel)"/>
+    <circle cx="84" cy="132" r="14" fill="#a86a39"/><circle cx="84" cy="132" r="7" fill="#f4c871"/>
+    <path d="M80 135L88 129" stroke-width="2"/>
+    <g transform="translate(0 -11) rotate(-14 248 100)">
+      <path d="M226 60V28Q245 17 266 28L267 60" fill="url(#gilt)"/>
+      <rect x="222" y="36" width="48" height="13" rx="4" fill="#1c4744"/>
+      <path d="M161 112C166 89 190 86 205 63Q221 36 259 44C297 50 295 84 336 104L339 115Z" fill="url(#enamel)"/>
+      <path d="M190 96Q213 73 219 65Q226 56 239 54M240 29H254" fill="none" stroke="#acc69c" stroke-width="4"/>
+      <path d="M258 48Q297 93 301 109L335 107Q301 83 288 65Q276 50 258 48" fill="url(#shade)" stroke="none" opacity=".65"/>
+      <path d="M157 114Q246 83 341 111" fill="none" stroke-width="11"/>
+      <path d="M157 114Q246 83 341 111" fill="none" stroke="#40816b" stroke-width="5"/>
+      <ellipse cx="249" cy="115" rx="94" ry="17" fill="#ffdb74"/>
+      <path d="M225 109C225 143 271 146 273 110" fill="#fffce1" stroke="#cf792d" stroke-width="2.5"/>
+      <path d="M166 116L186 111M298 109L330 115" stroke="#fff9c9" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- The script and the loose end of its place ribbon. -->
+  <path d="M0 385Q93 379 270 373L599 383L531 397L291 416L29 402Z" fill="#53352d" opacity=".18"/>
+  <g stroke="#241e27" stroke-width="3.8">
+    <path d="M59 265L537 244L589 378Q588 393 567 393L40 407Q9 407 13 384Z" fill="#8c3126"/>
+    <path d="M28 396Q130 399 576 383" stroke="#df9850" fill="none" stroke-width="1.8"/>
+    <path d="M64 250L541 245L579 376L35 393Q19 392 21 380Z" fill="url(#gilt)"/>
+    <path d="M42 374L574 356M33 387L263 381M282 379L570 373M73 379L525 366" fill="none" stroke="#72472d" stroke-width="1.7"/>
+    <path d="M422 370Q433 379 443 410L466 399L487 404L463 369Z" fill="#b73728" stroke-width="2.6"/>
+    <path d="M449 399L438 378M476 396L463 378" fill="none" stroke="#fa9c43" stroke-width="1.8"/>
+    <path d="M34 369Q24 365 38 325L60 244L536 236L581 356L42 376Q21 376 25 363L51 249" fill="url(#paper)"/>
+    <path d="M40 375Q20 374 27 354L55 246H81L58 351Q55 370 69 374Z" fill="#963f2d"/>
+    <path d="M60 255L38 350Q34 364 41 366" fill="none" stroke="#eac479" stroke-width="2.5"/>
+  </g>
+  <path d="M143 265L179 264M151 273L174 272M138 281L155 280" stroke="#76513a" opacity=".65" stroke-width="2"/>
+  <path d="M86 338L97 338M530 330L546 329M532 340L552 339" stroke="#865836" stroke-width="2.2"/>
+  <ellipse cx="325" cy="302" rx="156" ry="11" fill="#844823" opacity=".23"/>
+  <path d="M191 304L253 296L421 294L450 301L412 301L335 304L276 305L212 307Z" fill="#6a3922" opacity=".55"/>
+  <text x="313" y="348" text-anchor="middle" transform="rotate(-1.8 313 348)"
+        font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="31" font-weight="bold">A tremendous roar.</text>
+
+  <!-- The free end goes behind the type. -->
+  <path d="M512 227C549 217 544 261 502 254Q478 250 468 263" fill="none" stroke="#211d24" stroke-width="12"/>
+  <path d="M512 227C549 217 544 261 502 254Q478 250 468 263" fill="none" stroke="#d9812d" stroke-width="6"/>
+  <path d="M469 259Q476 274 460 285L461 278Q453 293 432 286Q444 282 444 274Q447 256 469 259Z"
+        fill="url(#mane)" stroke="#211e26" stroke-width="3.2"/>
+  <path d="M464 262Q448 263 449 278Q459 273 464 262" fill="#f28e37"/>
+  <path d="M145 211L112 211L106 358L141 358L142 351L120 351L125 219L145 219ZM476 206L507 206L520 349L486 349L486 342L506 342L495 213L476 213Z"
+        stroke="#f3bf71" stroke-width="2.5" paint-order="stroke"/>
+  <path d="M405 207C427 198 418 160 446 164C480 169 451 242 513 227"
+        fill="none" stroke="#231c23" stroke-width="13"/>
+  <path d="M405 207C427 198 418 160 446 164C480 169 451 242 513 227"
+        fill="none" stroke="#e49132" stroke-width="7"/>
+  <path d="M510 228L520 225" stroke="#de8931" stroke-width="5.6"/>
+  <path d="M423 183C433 155 455 159 460 179M479 221Q489 231 510 225" fill="none" stroke="#ffce64" stroke-width="2.4"/>
+
+  <!-- The long stride back to the beginning of the line. -->
+  <g stroke="#231c23" stroke-width="3.6">
+    <path d="M353 228Q338 239 346 259L357 270L343 284C330 280 322 291 328 297L355 297L382 264Q386 239 379 227Z" fill="#aa5526"/>
+    <path d="M268 232L314 265Q317 270 311 277L291 302H259Q254 291 266 289L267 265L249 257Z" fill="#ba5d26"/>
+    <path d="M262 250C274 257 296 270 333 255C348 249 365 253 380 263Q395 270 402 284L400 288Q386 286 386 298L419 299Q426 295 421 287L412 265C390 252 420 234 415 216C411 195 390 192 368 195Q331 199 291 186L251 202Z" fill="#e79a39"/>
+    <path d="M272 213Q304 212 335 238Q359 242 375 234Q381 256 403 276L414 295H405Q393 263 376 263Q355 248 332 257Q295 270 272 254Z" fill="#b55725" stroke="none"/>
+    <path d="M300 243Q305 257 330 252Q360 242 380 261Q359 250 339 255Q308 262 298 258Z" fill="#ffdc8e" stroke="none"/>
+    <path d="M306 192C341 207 400 183 411 214C393 197 365 211 338 207L300 203Z" fill="#ffce60" stroke="none"/>
+    <path d="M311 261Q322 260 333 256Q344 252 353 253" fill="none" stroke-width="2.6"/>
+    <path d="M361 218Q342 238 372 257M401 252Q401 245 406 241M404 284L400 287" fill="none" stroke="#772d22" stroke-width="2.3"/>
+    <path d="M280 214L354 241L360 250Q322 242 308 264L258 252ZM400 264Q399 256 407 262L420 286L408 285ZM355 266L369 269L342 290L338 286Z"
+          fill="url(#shade)" opacity=".6" stroke="none"/>
+    <path d="M256 230Q269 246 253 265L224 280L219 289Q197 294 192 280Q189 272 202 268Q208 267 213 268L223 244Z" fill="#f2aa41"/>
+    <path d="M205 270Q185 280 216 288L219 281Q217 272 205 270M401 289Q390 286 388 296L406 297Z" fill="#ffda88" stroke="none"/>
+    <path d="M201 281L205 286M209 281L213 287M393 293L392 297M399 293L399 297M265 296L264 300M272 296L271 300M334 291L333 295M340 291L339 295" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Mane, ear and muzzle. -->
+  <path d="M191 193Q176 185 186 165Q198 145 219 163" fill="#bf5d2a" stroke="#261b24" stroke-width="4"/>
+  <path d="M193 185Q183 166 204 165L208 175Z" fill="#46232b"/>
+  <path d="M196 183Q190 157 226 145L219 154Q235 142 252 147L249 140Q276 142 287 164Q309 171 312 193L306 189Q318 204 333 207L321 211Q323 232 342 242Q323 245 310 239L315 252L299 248Q299 267 280 279L280 268Q269 276 262 290Q246 280 244 266Q231 276 209 268Q219 265 216 252Q199 257 183 243Q190 244 190 232L177 215Z"
+        stroke="#281c24" stroke-width="4" fill="url(#mane)"/>
+  <path d="M207 166Q220 156 230 155L224 164Q250 145 271 157L263 150Q280 153 285 175Q264 162 254 167Q238 162 211 191Z" fill="#f39632"/>
+  <path d="M191 224Q207 236 209 251Q221 253 229 246L225 255Q244 253 251 244Q251 263 263 275Q282 263 285 241Q300 235 292 215Q305 233 328 237L314 216L310 226Q284 211 274 186L213 204Z" fill="#51222a"/>
+  <path d="M273 169Q305 173 300 201L293 195Q296 211 303 215Q285 210 279 189Q281 210 262 221L258 177Z" fill="#7a2920"/>
+  <path d="M290 196Q302 222 314 225M301 188Q293 175 284 174M276 223Q282 234 268 247L272 241M264 256Q261 263 266 268M233 256L228 262M247 236L238 246M311 233L319 235M286 250L283 258" fill="none" stroke="#e68337" stroke-width="2.4"/>
+  <path d="M216 179C225 169 241 173 249 179Q252 155 270 165Q289 177 270 199L257 203Q263 222 248 237Q229 253 208 243L183 230L174 208L192 195L197 181Z"
+        fill="#eda039" stroke="#261b23" stroke-width="3.6"/>
+  <path d="M253 190Q254 165 267 171Q281 181 263 194Z" fill="#622932"/>
+  <path d="M258 183Q263 172 270 178Q273 183 269 186L266 182L263 189Z" fill="#dd7950"/>
+  <path d="M209 180Q231 165 252 183Q222 176 212 197L206 208L185 213L178 205L195 195L199 183Z" fill="#ffd46d"/>
+  <path d="M240 203Q252 208 245 219L255 215Q247 237 226 240L213 224Z" fill="#bc5c29"/>
+  <path d="M184 226Q187 244 210 242Q216 247 216 253Q246 240 238 220L223 204L195 208Z" fill="#fff0bc" stroke="#281c22" stroke-width="3"/>
+  <path d="M201 181Q216 169 226 172L218 180Q226 182 236 175Q232 192 245 198Q244 187 252 181Q240 160 210 169Z" fill="#ab4622"/>
+  <path d="M201 189Q210 191 220 184" fill="none" stroke="#47212a" stroke-width="3.4"/>
+  <path d="M203 198Q211 190 224 194Q222 205 214 206Q206 207 203 198Z" fill="#fff0c6" stroke="#251d24" stroke-width="2.4"/>
+  <ellipse cx="211" cy="199" rx="5.4" ry="6"/>
+  <circle cx="209.5" cy="197" r="1.7" fill="#fff7d1"/>
+  <path d="M212 213C211 206 199 201 181 205Q163 205 170 222Q176 233 188 229Q201 239 219 222Q217 214 212 213Z" fill="#ffe7a2"/>
+  <path d="M184 218Q184 228 193 230Q205 232 213 225M175 207Q165 209 170 220Q173 229 185 226" fill="none" stroke="#271f26" stroke-width="2.7"/>
+  <path d="M169 206Q181 202 193 206L185 219Q173 219 169 206Z"/>
+  <path d="M175 207L184 207" stroke="#d67b58" stroke-width="2.2"/>
+  <g fill="none" stroke="#57362c" stroke-width="1.45">
+    <path d="M200 216L164 222L151 227M203 220Q175 224 157 240M205 224Q178 233 171 246"/>
+  </g>
+  <circle cx="201" cy="212" r="1.3"/><circle cx="206" cy="217" r="1.3"/><circle cx="208" cy="212" r="1.2"/>
+</svg>
