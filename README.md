@@ -12,6 +12,8 @@ The Paper-Chain Elephants use `paper_action` set to `"cut"`. The builder puts th
 
 The Dot-to-Dot Starlings use `paper_action` set to `"join the dots"`. The SVG contains 55 numbered dots and their matching birds. The station clock controls the scene on screen. Printing always gives the unjoined puzzle. Keep the first seven birds and their line together when changing the second formation.
 
+[The Sewing-Card Spider](sewing-card-spider.html) has a `card_back` description. The loose leaf shows the street side of the plate, then reveals the hall in the same SVG. Mirror the holes across the door when changing the stitching so the two faces still line up when folded.
+
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.

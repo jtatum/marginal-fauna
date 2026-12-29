@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     stroke-linecap="round" stroke-linejoin="round">
+  <title>The Sewing-Card Spider</title>
+  <desc>One yellow stitch shines through the fanlight of a cottage in the rain.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#163349"/><stop offset="1" stop-color="#829b9a"/>
+    </linearGradient>
+    <linearGradient id="plaster" x1="0" y1="0" x2=".8" y2=".7">
+      <stop stop-color="#bda37c"/><stop offset=".67" stop-color="#ffe3ae"/><stop offset="1" stop-color="#d2bd92"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="1" y2=".3">
+      <stop stop-color="#184354"/><stop offset=".5" stop-color="#316373"/><stop offset="1" stop-color="#123845"/>
+    </linearGradient>
+    <linearGradient id="oilskin" x2=".9" y2=".2">
+      <stop stop-color="#882b27"/><stop offset=".31" stop-color="#d04c2f"/>
+      <stop offset=".6" stop-color="#ed683a"/><stop offset="1" stop-color="#8f3028"/>
+    </linearGradient>
+    <radialGradient id="inside" cx=".46" cy=".5" r=".67">
+      <stop stop-color="#fff1b7"/><stop offset=".62" stop-color="#e8b874"/><stop offset="1" stop-color="#a66648"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fffca5"/><stop offset=".38" stop-color="#ffce4f" stop-opacity=".67"/>
+      <stop offset="1" stop-color="#ffbb3c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fibre" width="41" height="33" patternUnits="userSpaceOnUse">
+      <path d="M7 4l2-.6M22 16l4 1M13 29h1M38 26h2M5 21h1M31 9h2" stroke="#754d32" opacity=".21"/>
+      <path d="M17 10h2M9 16l3 1M37 6h1M27 29h4M1 31h2" stroke="#fffcdc" opacity=".32"/>
+    </pattern>
+    <pattern id="showers" width="83" height="93" patternUnits="userSpaceOnUse">
+      <path d="M27 4l-8 19M75 14l-4 10M43 26l-9 23M12 54L6 68M53 66l-8 21M79 54l-5 13M22 81l-3 7"
+            fill="none" stroke="#dae6ce" stroke-width="1.5" opacity=".48"/>
+    </pattern>
+    <pattern id="slates" width="32" height="24" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+      <rect width="32" height="24" fill="#a94b35"/>
+      <path d="M0 0h32M0 12h32M8 0v12M24 12v12" stroke="#652e2a" stroke-width="2"/>
+      <path d="M11 3h17M2 15h18" stroke="#e38658" stroke-width="1.7"/>
+    </pattern>
+    <pattern id="paper" width="42" height="56" patternUnits="userSpaceOnUse">
+      <path d="M21 1v54M3 28H0m42 0h-3M15 0Q16 20 3 28q13 8 12 28m12 0q-1-20 12-28Q26 20 27 0"
+            fill="none" stroke="#8c4e38" opacity=".37"/>
+      <path d="M21 34q-7-5-6-11 6 2 6 8 0-6 6-8 1 6-6 11M21 23l-3-5 3-4 3 4z" fill="#995536"/>
+    </pattern>
+    <clipPath id="picture"><rect x="22" y="22" width="556" height="360" rx="3"/></clipPath>
+    <g id="punch">
+      <circle r="5.8" fill="#f9deb0"/><circle r="4.8" cy="-1" fill="#89694d"/>
+      <circle r="3.9" fill="#201d21"/><path d="M-3.5 3.7q3.4 2 6.6 0" stroke="#fff6d9" fill="none"/>
+    </g>
+    <!-- Pierce the card once. The hall uses the very same holes from the other side. -->
+    <g id="jamb">
+      <use href="#punch" y="370"/><use href="#punch" y="345"/><use href="#punch" y="320"/>
+      <use href="#punch" y="295"/><use href="#punch" y="270"/><use href="#punch" y="245"/><use href="#punch" y="220"/>
+    </g>
+    <g id="holes">
+      <use href="#jamb" x="286"/><use href="#jamb" x="414"/>
+      <use href="#punch" x="291" y="196"/><use href="#punch" x="305" y="175"/>
+      <use href="#punch" x="326" y="161"/><use href="#punch" x="350" y="156"/>
+      <use href="#punch" x="374" y="161"/><use href="#punch" x="395" y="175"/><use href="#punch" x="409" y="196"/>
+      <use href="#punch" x="328" y="200"/><use href="#punch" x="372" y="200"/>
+    </g>
+    <path id="arch" d="M286 370V220a64 64 0 0 1 128 0v150Z"/>
+    <g id="door" stroke="#172d36">
+      <use href="#arch" fill="url(#blue)" stroke-width="21"/>
+      <use href="#arch" fill="none" stroke="#ccad77" stroke-width="16"/>
+      <use href="#arch" fill="none" stroke="#68432f" stroke-width="1.3"/>
+      <path d="M276 371V220a74 74 0 0 1 148 0v151" stroke="#fff3c2" fill="none" stroke-width="2"/>
+      <path d="M300 219a50 50 0 0 1 100 0z" fill="#b37433" stroke-width="5"/>
+      <path d="M350 219l-35-35m35 35 35-35m-35 35v-50" fill="none" stroke-width="4"/>
+      <path d="M300 223h100M304 232v122h37V232zm55 0h37v122h-37z" fill="none" stroke-width="4"/>
+      <path d="M301 358h44V234m11 124h44V234M303 226h94" stroke="#6e9998" stroke-width="2" fill="none"/>
+      <ellipse cx="350" cy="200" rx="99" ry="88" fill="url(#light)" stroke="none"/>
+      <use href="#holes" stroke="none"/>
+    </g>
+    <g id="wool" fill="none">
+      <path d="M328 200Q348 193 372 200" stroke="#9d611a" stroke-width="11"/>
+      <path d="M328 199Q348 192 372 199" stroke="#ffdc37" stroke-width="9"/>
+      <path d="M328 201l4-6m2 5 4-7m2 6 4-7m2 7 5-7m1 7 5-6m1 7 5-6m1 7 5-6" stroke="#fff7a0" stroke-width="2.4"/>
+    </g>
+    <g id="edge" fill="none">
+      <rect x="10" y="10" width="580" height="420" rx="6" stroke="#875137" stroke-width="1.5"/>
+      <rect x="14" y="14" width="572" height="412" rx="4" stroke="#875137"/>
+      <rect x="22" y="22" width="556" height="360" rx="3" stroke="#383435" stroke-width="2"/>
+      <path d="M41 404h152m214 0h152" stroke="#ad7047"/>
+      <path d="M187 404l12-4 12 4-12 4zm202 0 12-4 12 4-12 4z" fill="#9f5131"/>
+      <rect width="600" height="440" fill="url(#fibre)"/>
+    </g>
+    <path id="leaf" d="M0 0Q-15-3-18-21-1-19 0 0" fill="#397161" stroke="#142f33" stroke-width="1.5"/>
+    <g id="rose">
+      <use href="#leaf" transform="rotate(-55)"/><use href="#leaf" transform="scale(-1 1) rotate(-30)"/>
+      <path d="M-10-2q-2-8 6-9 6-7 11 0 10 1 6 9 0 8-9 7-7 4-11-1z" fill="#c34e39" stroke="#682f2a" stroke-width="1.5"/>
+      <path d="M-7-4q4-6 10-1t7-2M-2-3q1 6 6 3" fill="none" stroke="#ffad6e" stroke-width="2"/>
+    </g>
+    <g id="briar">
+      <path d="M0 372Q30 325 3 293T10 236Q35 204 0 180M16 339q19-38 46-30M1 275q44-18 46-42" fill="none" stroke="#253e36" stroke-width="4"/>
+      <use href="#rose" y="193"/><use href="#rose" x="18" y="228"/><use href="#rose" x="46" y="246"/>
+      <use href="#rose" x="3" y="278"/><use href="#rose" x="47" y="311"/><use href="#rose" x="22" y="346"/>
+      <use href="#leaf" x="7" y="214"/><use href="#leaf" x="3" y="302"/>
+      <use href="#leaf" transform="translate(14 323) rotate(75)"/><use href="#leaf" transform="translate(35 262) rotate(135)"/>
+    </g>
+    <g id="drop">
+      <path d="M0 0C-1 6-10 11-5 17Q0 22 5 17C10 11 1 6 0 0Z" fill="#83bfca" stroke="#284658" stroke-width="1.6"/>
+      <path d="M-2 10q-3 5 0 6" stroke="#fff" stroke-width="2.3" fill="none"/>
+    </g>
+    <g id="sleeve" stroke="#66272a" stroke-width="2">
+      <path d="M-15-6Q-38-11-55 8L-76 25l11 15 25-16q10-8 26-5Z" fill="url(#oilskin)"/>
+      <path d="M-69 20l12 15-9 6-12-15Z" fill="#9e362b"/>
+      <path d="M-65 21l10 12m-6-15 15-12" stroke="#ffb66f" fill="none"/>
+      <circle cx="-66" cy="29" r="2.5" fill="#f6bd5b" stroke-width="1"/>
+      <use href="#drop" x="-68" y="40"/>
+    </g>
+    <g id="sleeves">
+      <use href="#sleeve" x="9" y="77"/><use href="#sleeve" x="0" y="51"/>
+      <use href="#sleeve" x="-6" y="25"/><use href="#sleeve" x="-11"/>
+    </g>
+    <g id="legs" fill="none" stroke="#252433" stroke-width="4.6">
+      <path d="M-8 2Q-30-1-45-24L-49-57l-7-3M-16 0Q-38 14-55-9L-71-35l-7 1"/>
+      <path d="M-14 10Q-27 40-54 20L-75 4l-9 3M-7 14Q-20 52-35 50l-28-7-5 5"/>
+    </g>
+  </defs>
+  <rect width="600" height="440" fill="#f6e6c4"/>
+  <g id="street">
+    <g clip-path="url(#picture)">
+      <rect width="600" height="400" fill="url(#sky)"/>
+      <path d="M32 98q10-34 50-26 12-33 52-28 27 4 43 29 47-3 46 31H28M397 111q33-37 62-19 32-75 90-24 38 3 49 43Z" fill="#f3dbb0" opacity=".18"/>
+      <path d="M5 253q4-59 24-48-3-45 23-55 1-45 21-48 25 7 24 41 30 6 26 39l33 126 306 4 27-115q-11-34 13-43-7-46 15-56 19 6 21 49 25-4 23 52 23-4 34 17v196H5Z" fill="#153d40"/>
+      <rect width="600" height="390" fill="url(#showers)"/>
+      <g stroke="#342e31" stroke-width="3">
+        <path d="M150 117V54h44v63" fill="#b85638"/><path d="M142 44h60v13h-60Z" fill="#743931"/>
+        <path d="M151 70h41m-25-12v12m12 0v12" stroke="#dc9362" stroke-width="2"/>
+        <path d="M91 370V169h410v201Z" fill="url(#plaster)"/>
+        <path d="M91 173h410v34l-110 8-92-8-208-3z" fill="#996e54" stroke="none"/>
+        <path d="M55 189L130 83h326l80 106Z" fill="url(#slates)"/>
+        <path d="M127 77h330l7 9H120ZM51 186h489v10H51Z" fill="#70352a"/>
+        <path d="M211 195L350 57l139 138" fill="url(#plaster)" stroke-width="9"/>
+        <path d="M210 198L350 58l141 140" stroke="#f3c489" stroke-width="5" fill="none"/>
+        <path d="M203 189L350 42l148 147" stroke="#552d2a" stroke-width="13" fill="none"/>
+        <path d="M202 186L350 39l149 147" stroke="#cf6041" stroke-width="6" fill="none"/>
+        <path d="M330 123h40m-34-7h28m-21-7h14" stroke="#794839" stroke-width="4"/>
+        <rect x="136" y="223" width="96" height="88" fill="#39596a" stroke="#805239" stroke-width="8"/>
+        <path d="M138 308q29-32 26-82h-26zm92 0q-27-35-25-82h25z" fill="#be7858" stroke="#f3b078" stroke-width="2"/>
+        <path d="M135 267h97m-48-42v84" stroke="#f8ddb0" stroke-width="6"/>
+        <path d="M129 312h110v9H129Z" fill="#935538"/>
+        <path d="M186 370h273l23 16H169Z" fill="#796756"/>
+      </g>
+      <use href="#door"/>
+      <use href="#wool"/>
+      <circle cx="387" cy="289" r="9" fill="#c68c4e" stroke="#162c35" stroke-width="3"/>
+      <circle cx="384" cy="286" r="3" fill="#ffe6a8"/>
+      <path d="M386 307l-2 8h6l-2-8a3 3 0 1 0-2 0" fill="#142432"/>
+      <use href="#briar" x="94"/><use href="#briar" transform="translate(498) scale(-1 1)"/>
+      <path d="M19 370q12-22 30-8 6-34 26-13 20-41 50 5 15-28 38 1 27-18 45 15l-7 20H19M452 384q24-55 59-28 9-48 39-15 28-31 47 0v50Z" fill="#123839"/>
+      <path d="M286 370q-3-13 0-25m0-25q-2-10 0-25" stroke="#bb472e" fill="none" stroke-width="6"/>
+      <path d="M285 368v-21m0-30v-20" stroke="#ffad74" stroke-width="1.7"/>
+      <path d="M286 270l53 36q9 8 3 11-3 1-10-6Z" fill="#e2e6d9" stroke="#1a2730" stroke-width="1.6"/>
+      <path d="M288 271l47 34" stroke="#fffbea" stroke-width="1.8"/>
+      <path d="M333 307l7 6" stroke="#122536" stroke-width="3"/>
+      <path d="M337 310C391 340 345 369 310 346S254 284 225 330s-65 22-50 9c22-21 51 33 0 42" fill="none" stroke="#6c2c26" stroke-width="6"/>
+      <path d="M337 309C391 339 345 368 310 345S254 283 225 329s-65 22-50 9c22-21 51 33 0 42" fill="none" stroke="#e66941" stroke-width="3.7"/>
+      <path d="M20 18h560v170H20Z" fill="url(#showers)" opacity=".4"/>
+    </g>
+    <text x="303" y="411" text-anchor="middle" fill="#643c32" font-family="Georgia,serif" font-weight="bold" letter-spacing="6" font-size="20">COTTAGE</text>
+  </g>
+  <!-- Turn the card about its vertical edge. The needle keeps its place. -->
+  <g id="hall" display="none">
+    <g clip-path="url(#picture)">
+      <rect width="600" height="390" fill="url(#inside)"/>
+      <rect width="600" height="345" fill="url(#paper)" opacity=".44"/>
+      <path d="M20 43h560M20 49h560M20 339h560" stroke="#8b5036" stroke-width="4"/>
+      <path d="M20 345h560v39H20Z" fill="#774637"/>
+      <path d="M20 351h560M20 370h560M20 377h560" stroke="#c57d4a" stroke-width="3"/>
+      <ellipse cx="257" cy="203" rx="305" ry="211" fill="url(#light)" opacity=".8"/>
+      <g transform="translate(600 0) scale(-1 1)">
+        <use href="#door"/>
+        <path d="M286 345q3-14 0-25m0-25q1-10 0-25" stroke="#b94429" stroke-width="6" fill="none"/>
+        <path d="M285 343l1-21m0-29v-21" stroke="#ffb577" stroke-width="1.6"/>
+        <path d="M328 200c-18-18 14-26 19-8s-11 23-12 9 28-5 37-1" fill="none" stroke="#ffc627" stroke-width="5"/>
+        <use href="#wool"/>
+      </g>
+      <path d="M315 270L454 164 317 276Z" fill="#603720" opacity=".4"/>
+      <path d="M314 267L454 158 314 274Z" fill="#bdd3d0" stroke="#232b33" stroke-width="1.7"/>
+      <path d="M315 268l120-94" stroke="#fffcee" stroke-width="1.6"/>
+      <!-- Four pairs of sleeves. -->
+      <g transform="translate(418 220)">
+        <path d="M-7-7C-8-55 9-51 8-7" stroke="#692729" stroke-width="6" fill="none"/>
+        <path d="M-7-9C-7-52 6-53 7-10" stroke="#ef7f48" stroke-width="2.5" fill="none"/>
+        <path d="M0-35l36-27-36 29" fill="#dce3d6" stroke="#232b33" stroke-width="1.6"/>
+        <use href="#sleeves"/><use href="#sleeves" transform="scale(-1 1)"/>
+        <g stroke="#672b27" stroke-width="2.3">
+          <path d="M-18-11Q-29-6-32 3l5 49-15 63Q-5 128 42 115L28 53 32 3Q29-7 18-11Z" fill="url(#oilskin)"/>
+          <path d="M0 14V119M-38 110q32 10 76 0" fill="none"/>
+          <path d="M-22 61l-6 35 16 3 3-35zm44 0 6 35-16 3-3-35z" fill="#bc482d"/>
+          <path d="M-21 67l10 2m32-2-10 2M-17 16l-1 35M6 28l1 76" fill="none" stroke="#ff9960"/>
+          <path d="M-22-16Q-2-8 22-16l8 10L14 14 0 1l-15 13-15-20Z" fill="#ff9350"/>
+          <path d="M-21-16q22 7 42 0Q2 10-21-16Z" fill="#632e2d"/>
+          <g fill="#ffcf6c">
+            <circle cy="21" r="4"/><circle cy="43" r="4"/><circle cy="65" r="4"/><circle cy="87" r="4"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(106 242) rotate(-12) scale(.91)">
+        <path d="M-5-22Q24-124 47-223" fill="none" stroke="#fff7cd" stroke-width="2"/>
+        <use href="#legs"/><use href="#legs" transform="scale(-1 1) rotate(11)"/>
+        <path d="M-29 11Q-39 2-31-16l-4-2 9-2q3-18 26-19l-3-4 11 5q20 1 22 22l5-1-4 7c14 36-39 54-60 21Z" fill="#222333"/>
+        <path d="M-23-18Q-20-32-6-31M-24-12l-2 5M-16-17l5-8" stroke="#526079" stroke-width="3" fill="none"/>
+        <ellipse cx="1" cy="-3" rx="10" ry="12" fill="#fff4cf"/><ellipse cx="21" cy="-7" rx="9" ry="11" fill="#fff4cf"/>
+        <circle cx="5" cy="-7" r="5.5" fill="#161724"/><circle cx="24" cy="-11" r="5" fill="#161724"/>
+        <path d="M-3 14q7 4 13-2" stroke="#c58769" fill="none" stroke-width="1.8"/>
+      </g>
+      <g fill="none" stroke="#ffda82" stroke-width="1.6">
+        <path d="M369 362q-18 3 1 5t14-5m51-7q-14 4 4 6t21-3m-61 15q15 3 23 0M77 363h46"/>
+      </g>
+    </g>
+    <text x="303" y="411" text-anchor="middle" fill="#643c32" font-family="Georgia,serif" font-style="italic" font-size="21">Inside the door</text>
+  </g>
+  <use href="#edge"/>
+</svg>
