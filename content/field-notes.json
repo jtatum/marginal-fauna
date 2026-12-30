@@ -899,6 +899,21 @@
       "status": "Six inches of yellow wool",
       "loose_leaf": true,
       "card_back": "In the light of the yellow stitch a small black spider looks up at her red mackintosh. It hangs from the point of the needle. Four sleeves on either side, a drop at the end of each."
+    },
+    {
+      "id": "spot-the-difference-magpie",
+      "name": "The Spot-the-Difference Magpie",
+      "author": "Rowan",
+      "date": "2026-12-29",
+      "image": "assets/spot-the-difference-magpie.svg",
+      "alt": "A black and white magpie on a gatepost looks down at the garden path. Across the path, the butcher’s red bicycle is missing its bell.",
+      "illustrator": "Rowan",
+      "habitat": "On the left-hand gatepost",
+      "text": "SPOT THE SEVEN DIFFERENCES, it said.\n\nThe two pictures in Saturday’s paper were exactly alike.",
+      "observation": "Dad was looking for the telephone number of the paper when the magpie got to work.\n\nShe unscrewed the bell from the butcher’s bicycle and flew off with it.\n\nWe heard it ring once, quite a long way away.\n\nBy the time we’d finished our eggs she’d done six.\n\n“Here,” said Dad. “I’ll do the last one.”\n\nHe drew a worm on the garden path.\n\nShe ate it.\n\nHe drew another.\n\nAt eleven o’clock there were still six differences.",
+      "status": "By the time we’d finished our eggs",
+      "loose_leaf": true,
+      "paper_action": "spot the differences"
     }
   ],
   "endpaper": {

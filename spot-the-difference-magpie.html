@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Spot-the-Difference Magpie · Saturday’s paper · Marginal Fauna</title>
+<meta name="description" content="Two gardens in Saturday’s paper, a hungry magpie and a pencil. A puzzle to play or print.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/spot-the-difference-magpie.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#f3efe5; color:#302f24; font:18px/1.45 Baskerville,Georgia,serif}
+  main {max-width:1260px; padding:clamp(12px,3vw,30px); margin:auto; text-align:center}
+  header,footer {display:flex; align-items:baseline; justify-content:space-between; gap:6px 16px; flex-wrap:wrap}
+  header {border-block:3px double #6e624b; padding:5px 1px; font-size:19px}
+  header span {font:600 11px/1.5 'Avenir Next',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#793d27}
+  h1 {font:normal clamp(30px,5vw,54px)/1.07 Baskerville,Georgia,serif; letter-spacing:-.035em; margin:.38em 0 .18em}
+  p {margin:0}
+  p,h1 {text-wrap:balance}
+  a {color:#783a24; text-underline-offset:.2em}
+  input {position:absolute; width:1px; height:1px; clip-path:inset(50%)}
+  label {display:inline-block; margin:15px 2px; min-width:8.3em; padding:9px 12px; min-height:44px; cursor:pointer;
+         color:#1f4946; background:#fcf7eb; border:1px solid #5c746d; border-radius:3px; font-size:17px}
+  label:hover {box-shadow:0 2px #bb9863}
+  input:checked + label {color:#fff9e9; background:#1c4948}
+  input:focus-visible + label,a:focus-visible {outline:3px solid #973c21; outline-offset:4px}
+  .pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1%; margin:auto}
+  .pair svg {display:block; width:100%; height:auto}
+  .line {font-style:italic; color:#713c28; margin:.55em auto}
+  .key {font-size:17px; max-width:60ch; margin:0 auto 1em}
+  footer {border-top:1px solid #b9aa8b; padding-top:12px; font-size:15px; color:#5d543e}
+  .eat,.hide,.seven,.key,.marks,.paper {display:none}
+  @media screen {
+    #pencil:checked + label .draw, #pencil:checked ~ .line .six, #answers:checked + label .show {display:none}
+    #pencil:checked + label .eat, #pencil:checked ~ .line .seven, #answers:checked + label .hide,
+    #answers:checked ~ .pair .marks {display:inline}
+    #answers:checked ~ .key {display:block}
+    #pencil-worm {display:inline; stroke-dasharray:90; stroke-dashoffset:90}
+    #pencil:checked ~ .pair #pencil-worm {stroke-dashoffset:0}
+    #pencil:checked ~ .pair .across {transform:translateX(76px)}
+    #pencil:checked ~ .pair .down {transform:translateY(154px)}
+    .stoop {transform-origin:133px 190px}
+    #pencil:checked ~ .pair .stoop {transform:rotate(47deg)}
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    #pencil-worm {transition:stroke-dashoffset .24s}
+    .across {transition:transform .54s linear .42s}
+    .down {transition:transform .54s cubic-bezier(.33,-.34,.67,0) .42s}
+    .stoop {transition:transform .2s ease .22s}
+    #pencil:checked ~ .pair #pencil-worm {transition:stroke-dashoffset .5s ease}
+    #pencil:checked ~ .pair .stoop {transition-delay:.96s}
+  }
+  @media screen and (max-width:760px) {
+    .pair {grid-template-columns:1fr; gap:8px; max-width:490px}
+    main {font-size:17px}
+    header {font-size:17px}
+    header span {font-size:10px}
+    label {font-size:16px; margin:12px 1px; padding-inline:6px}
+    footer {justify-content:center}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white}
+    main {padding:0; max-width:none}
+    h1 {font-size:26pt; margin:3mm 0}
+    .screen,.line,input,label,footer a {display:none}
+    .paper {display:block; font-size:12pt; margin:0 auto 5mm}
+    footer {justify-content:center; margin-top:5mm}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><strong>Marginal Fauna</strong><span>Saturday’s paper · 62</span></header>
+  <h1>Spot the seven differences</h1>
+  <p class="screen">Find what the magpie took from the first picture. Dad will help with the last one.</p>
+  <p class="paper">Ring six things missing from the first picture. For the seventh, draw a worm on the garden path.</p>
+  <input type="checkbox" id="pencil" aria-controls="gardens tally">
+  <label for="pencil"><span class="draw">Draw a worm</span><span class="eat">Let her eat it</span></label>
+  <input type="checkbox" id="answers" aria-controls="gardens key">
+  <label for="answers"><span class="show">Ring the six</span><span class="hide">Hide the rings</span></label>
+  <div class="pair" id="gardens" role="img" aria-label="Two views of a cottage garden with a magpie, a gatepost and the butcher’s bicycle. Ring the six to read the list of missing things.">
+    <svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440"
+     stroke-linejoin="round" stroke-linecap="round">
+  <title>The Spot-the-Difference Magpie</title>
+  <desc>A magpie keeps watch from a garden gate. The butcher’s bicycle has lost its bell.</desc>
+  <defs>
+    <clipPath id="border"><rect x="11" y="11" width="578" height="418" rx="2"/></clipPath>
+    <linearGradient id="morning" x2="0" y2="1">
+      <stop stop-color="#80b4bd"/><stop offset="1" stop-color="#f6e6ba"/>
+    </linearGradient>
+    <linearGradient id="wing" x1=".8" y1="0" x2=".2" y2="1">
+      <stop stop-color="#121e30"/><stop offset=".38" stop-color="#133d53"/>
+      <stop offset=".6" stop-color="#217176"/><stop offset=".8" stop-color="#374463"/><stop offset="1" stop-color="#131f32"/>
+    </linearGradient>
+    <linearGradient id="oak">
+      <stop stop-color="#916037"/><stop offset=".23" stop-color="#cf9052"/>
+      <stop offset=".8" stop-color="#dda66a"/><stop offset="1" stop-color="#a26939"/>
+    </linearGradient>
+    <pattern id="print" width="37" height="31" patternUnits="userSpaceOnUse">
+      <path d="M4 8h1m18-3 2 1M32 19l2-1M15 23h2M4 27h2" stroke="#663f27" opacity=".24"/>
+      <path d="M24 13h3M9 19l2 1M36 3h1M29 29l1-1" stroke="#fff7d2" opacity=".43"/>
+    </pattern>
+    <pattern id="tiles" width="20" height="18" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+      <rect width="20" height="18" fill="#b55135"/>
+      <path d="M0 9h20M0 0h20M4 0v9m10 0v9" stroke="#76372d" stroke-width="1.8"/>
+      <path d="M8 3h8M1 12h8" stroke="#ec9564" stroke-width="2"/>
+    </pattern>
+    <pattern id="basket" width="16" height="10" patternUnits="userSpaceOnUse">
+      <rect width="16" height="10" fill="#c98c47"/>
+      <path d="M0 2h16M0 7h16M4 2v5m8 0v5" stroke="#764727" stroke-width="1.6"/>
+      <path d="M7 4h5M1 9h6" stroke="#ffdc96" stroke-width="1.6"/>
+    </pattern>
+    <path id="sprig" d="M0 0Q-18-2-23-17-6-17 0 0M0 0Q-8-14 5-26 12-9 0 0M0 0Q10-17 23-13 18 0 0 0Z"/>
+    <g id="bush">
+      <path d="M-58 21q-4-26 12-25-1-18 18-18 7-25 33-13c20-10 32 11 31 22q28 1 23 34Z" fill="#356953" stroke="#29452e" stroke-width="2"/>
+      <use href="#sprig" x="-17" y="-9" fill="#70964d"/>
+      <use href="#sprig" transform="translate(22 6) rotate(30)" fill="#91a94d"/>
+      <use href="#sprig" transform="translate(-31 16) rotate(-25) scale(.73)" fill="#183f3f"/>
+    </g>
+    <g id="bough">
+      <path d="M-59-19c-17 42 31 56 41 42Q6 42 23 18C53 33 77 0 50-29Z" stroke="#213e36" stroke-width="2" fill="#345b44"/>
+      <use href="#sprig" x="-25" y="3" fill="#83a450"/>
+      <use href="#sprig" x="13" y="10" fill="#497849"/>
+      <use href="#sprig" transform="translate(33) rotate(22)" fill="#8ea74a"/>
+    </g>
+    <g id="daisy" fill="#fff7da" stroke="#78592c" stroke-width="1">
+      <path d="M0-3C-10-20-17-6-5-2-21-6-19 9-5 4-14 18 1 20 1 6 5 20 18 14 6 3 23 4 16-10 5-4 15-18-2-21 0-3Z"/>
+      <circle r="5" fill="#eba23e"/>
+    </g>
+    <g id="tree">
+      <path d="M0 0l5-70m-3 31-14-20M2-28l17-26" stroke="#5c4635" stroke-width="6"/>
+      <path d="M-3-39Q-28-33-30-67c-8-39 24-71 43-48 17 9 23 48 13 66Q19-36-3-39Z" fill="#437050" stroke="#304935" stroke-width="2"/>
+      <path d="M-12-44c-16-9-21-64 7-74q-14 28-7 74" fill="#8eaa54"/>
+      <use href="#sprig" x="2" y="-70" fill="#759049"/>
+    </g>
+    <g id="window" stroke="#644b38" stroke-width="2">
+      <rect width="45" height="45" fill="#427083"/>
+      <path d="M1 2h13l-13 37m43 4L32 2h12Z" fill="#c5d6c7" stroke="none"/>
+      <path d="M22 1v43M1 22h43" stroke="#f8deb0" stroke-width="4"/>
+      <path d="M-5 45h55v6H-5Z" fill="#bf7444"/>
+    </g>
+    <g id="pale" fill="#efcd8b" stroke="#563d31" stroke-width="2">
+      <path d="M0 88V0l11-16L22 0v88Z"/>
+      <path d="M6 3v57m10-47v30" stroke="#ab774c" stroke-width="1.4"/>
+    </g>
+    <g id="rail">
+      <path d="M-8 10h171v16H-8Zm0 46h171v16H-8Z" stroke="#603e2c" fill="#9f6338" stroke-width="2"/>
+      <use href="#pale"/><use href="#pale" x="33"/><use href="#pale" x="66"/>
+      <use href="#pale" x="99"/><use href="#pale" x="132"/>
+    </g>
+    <g id="spokes" stroke="#554a3b" stroke-width="1.3">
+      <path d="M0-53V53M-53 0H53M-37-37l74 74M-37 37l74-74"/>
+    </g>
+    <g id="wheel">
+      <circle r="57" fill="none" stroke="#232c32" stroke-width="8"/>
+      <circle r="52" fill="none" stroke="#766548" stroke-width="3"/>
+      <use href="#spokes"/><use href="#spokes" transform="rotate(15)"/><use href="#spokes" transform="rotate(30)"/>
+      <circle r="6" stroke="#332f2b" stroke-width="3" fill="#e8ca8a"/>
+    </g>
+    <g id="delivery" stroke="#402b29" stroke-width="2.5">
+      <use href="#wheel" x="358" y="307"/><use href="#wheel" x="511" y="307"/>
+      <g fill="none">
+        <path d="M513 307l-56-71-13 91 69-20m-69 20-62-80 75-11m-99 71 24-60-12-38" stroke-width="10"/>
+        <path d="M513 307l-56-71-13 91 69-20m-69 20-62-80 75-11m-99 71 24-60-12-38" stroke="#c54632" stroke-width="5.8"/>
+        <path d="M382 244l74-11m-72 17 58 73" stroke="#f7995c" stroke-width="1.7"/>
+        <path d="M495 245a64 64 0 0 1 80 62M301 278a64 64 0 0 1 111-5" stroke-width="5"/>
+        <path d="M459 221l-3 16m-86-19-4-16h-24" stroke="#262c2c" stroke-width="7"/>
+        <path d="M368 216l-4-13h-23" stroke="#efdbb1"/>
+        <path d="M383 214h13q16 0 10-11t-17-1h-23" stroke-width="5"/>
+        <path d="M442 311l70-12a9 9 0 0 1 2 17l-68 26" stroke-width="2"/>
+      </g>
+      <path d="M430 219q-7-6 2-8l39-4q14-1 9 11l-11 7-16-6Z" fill="#5c3026"/>
+      <path d="M440 213l29-3" stroke="#db9361"/>
+      <circle cx="444" cy="327" r="16" fill="#ded1af"/>
+      <circle cx="444" cy="327" r="10" fill="#75624c"/>
+      <path d="M444 327l18 17m-6 1h18" stroke-width="5"/>
+      <path d="M309 233l5-32 40 5 1 29Z" fill="#ffedca"/>
+      <path d="M311 210l42 7m-23-12-3 25" fill="none" stroke="#a5533a" stroke-width="2"/>
+      <path d="M297 224h71l-8 29h-54Z" fill="url(#basket)"/>
+      <path d="M296 221h73v7h-73Z" fill="#d7a25b"/>
+      <path d="M372 218l-5 27m-55 8 46 54" stroke-width="3"/>
+    </g>
+    <g id="garden">
+      <rect width="600" height="440" fill="#f9edce"/>
+      <g clip-path="url(#border)">
+        <rect width="600" height="268" fill="url(#morning)"/>
+        <path d="M80 91q19-19 42-14 20-40 61-15 10 3 11 16 18-2 36 13Zm217-29q11-15 26-14 1-21 26-20 17-21 42 7 23-3 30 12 25-2 37 15Z" fill="#fff6d9"/>
+        <path d="M5 179Q86 124 153 140q133-60 237 13l212-44v139H5Z" fill="#799a87"/>
+        <path d="M4 190q68-73 225-43 53 13 104-6 115-56 267 15v68H4Z" fill="#b5ba64"/>
+        <path d="M218 138l58 16m-38-23 48 18m-30-22 44 20m-23-20 32 16m36-9-19 5" stroke="#446c61" stroke-width="2"/>
+        <path d="M3 181q65-17 184-14t196 0l220-7v284H1Z" fill="#94a347"/>
+        <use href="#tree" transform="translate(300 181) scale(.61)"/>
+        <use href="#tree" transform="translate(336 194) scale(.83)"/>
+        <g stroke="#684132" stroke-width="2.8">
+          <path d="M385 91h183v118H385Z" fill="#ffe4a6"/>
+          <path d="M386 99h182v15L386 108Z" fill="#ce8c50" stroke="none"/>
+          <path d="M513 72V28h24v44Z" fill="#bd5e3d"/>
+          <path d="M509 25h32v8h-32Z" fill="#85422d"/>
+          <path d="M366 99l38-46h135l42 46Z" fill="url(#tiles)"/>
+          <path d="M360 96h226v7H360ZM402 48h140v6H402Z" fill="#89422b"/>
+          <use href="#window" x="419" y="112"/><use href="#window" x="498" y="112"/>
+          <path d="M372 198v-58a16 16 0 0 1 32 0v58" fill="#305e57"/>
+          <path d="M379 191v-51m7 1v51m10-52v52" stroke="#233b38" stroke-width="1.8"/>
+          <circle cx="396" cy="160" r="3.4" fill="#f8c971"/>
+        </g>
+        <use href="#tree" transform="translate(579 228) scale(1.42)"/>
+        <path d="M377 178q-47 7-68 16t-16 24q24 35 12 62c-15 35-21 62 139 159H82q202-109 170-185-28-62 125-76Z" fill="#f3d496"/>
+        <path d="M90 433q156-73 165-140m-85 139q83-53 90-101m47-13q12 33 102 105M271 210q11-11 54-22" stroke="#c69659" stroke-width="2" fill="none"/>
+        <path d="M279 285l16-3m-45 63 6-2m14 6 6-2m-95 68 17-4m65-10 12-3m-3 16 8-2m43-6 7-2m-71-160 7-2m9-18 6-1" stroke="#bf8e52" stroke-width="3"/>
+        <use href="#bush" x="51" y="245"/><use href="#bush" x="123" y="240"/>
+        <use href="#bush" x="193" y="255"/>
+        <use href="#bush" x="437" y="206"/><use href="#bush" x="515" y="208"/><use href="#bush" x="584" y="230"/>
+        <use href="#rail" x="3" y="248"/><use href="#rail" x="312" y="240"/>
+        <use href="#rail" x="477" y="240"/>
+        <g stroke="#422c25" stroke-width="3">
+          <path d="M-2 271q45-53 42-160l-8-53 19 6 6 51 56-81 9 5-36 76-29 36q-7 85-49 141Z" fill="#7f4d31"/>
+          <path d="M112 52L87 94m-39 37q-6 75-26 98" fill="none" stroke="#bf8550" stroke-width="3"/>
+        </g>
+        <use href="#bough" transform="translate(17 49) scale(1.33)"/>
+        <use href="#bough" transform="translate(87 16) scale(1.6)"/>
+        <use href="#bough" transform="translate(114 45) scale(.88)"/>
+        <use href="#sprig" x="77" y="86" fill="#779947"/>
+        <use href="#sprig" x="105" y="66" fill="#265948"/>
+        <path d="M58 436l91-57 84-27-10 13-46 18 3 8-44 13-14 14Z" fill="#6e713e" opacity=".64"/>
+        <path d="M116 218h44v163h-44Z" fill="url(#oak)" stroke="#492e22" stroke-width="3"/>
+        <path d="M144 229v140m-17-125-3 80m30-63-1 73m-19-37-4 65" stroke="#99643b" stroke-width="2.5"/>
+        <path d="M109 215h58v14h-58Z" fill="#deb173" stroke="#462e23" stroke-width="3"/>
+        <path d="M111 220h53" stroke="#ffdc9e" stroke-width="3"/>
+        <path d="M116 239h43" stroke="#805132" stroke-width="4"/>
+        <ellipse cx="126" cy="341" rx="4" ry="8" fill="none" stroke="#855234" stroke-width="2"/>
+        <ellipse cx="445" cy="365" rx="138" ry="9" fill="#627439"/>
+        <use href="#delivery"/>
+        <use href="#bush" transform="translate(59 371) scale(1.5)"/>
+        <use href="#bush" transform="translate(101 404) scale(1.12)"/>
+        <use href="#bush" transform="translate(9 416) scale(1.2)"/>
+        <use href="#bush" transform="translate(579 403) scale(.97)"/>
+        <path d="M358 383h37l14-7m3 15 12-8 15 7m21-8 9-6m-42 42 20-4m31-15 13-1m68 9 30-8M146 369l23-9-8 9 21-4" fill="none" stroke="#4b7136" stroke-width="3"/>
+        <g stroke="#244d38" stroke-width="3" fill="none">
+          <path d="M36 379l15-44m-6 59 37-34m-12 38 48-20m339 59-16-42m0 45 29-44m81 44 15-60"/>
+        </g>
+        <use href="#daisy" x="50" y="334"/><use href="#daisy" x="83" y="361"/>
+        <use href="#daisy" x="116" y="379"/><use href="#daisy" x="440" y="393"/>
+        <use href="#daisy" x="470" y="396"/><use href="#daisy" x="566" y="377"/>
+        <rect width="600" height="440" fill="url(#print)"/>
+      </g>
+      <g fill="none" stroke="#36372c">
+        <rect x="6" y="6" width="588" height="428"/><rect x="11" y="11" width="578" height="418" rx="2" stroke-width="2.5"/>
+      </g>
+    </g>
+    <g id="feet" stroke="#171f2b" fill="none">
+      <path d="M122 174l-9 19 11 20m13-29-1 10 11 20" stroke-width="5"/>
+      <path d="M113 218q1-8 11-4l10-2 3 5m-14-3 6 2v4m7-3q0-6 10-3l12-2 3 6m-14-5 6 2 2 5" stroke-width="3"/>
+    </g>
+    <g id="bird" stroke="#151b28" stroke-width="2.6">
+      <path d="M116 169Q76 237 22 285q-5-18 30-71t53-69Z" fill="url(#wing)"/>
+      <path d="M94 172Q58 216 27 272m81-95q-52 69-74 86" fill="none" stroke="#729d9c" stroke-width="2"/>
+      <path d="M98 166q-3 11-15 15c6-26 21-55 52-58 10-1 15-13 31-12 22 1 24 21 22 31-14 6-18 20-24 32q-8 21-32 21l-3 4-6-5-6 1Z" fill="#162638"/>
+      <path d="M117 175q16 3 34-16l12 15q-8 21-30 21l-7-5-6 3Z" fill="#fff8dc" stroke="none"/>
+      <path d="M149 142q-10 28-44 34l-31 7 29-35q23-23 46-6Z" fill="url(#wing)"/>
+      <path d="M149 141q-21-5-41 12l-19 8q24-35 52-29Z" fill="#fff9e4" stroke-width="1.5"/>
+      <path d="M132 145l-19 15-21 9m42-16-17 10-14 5M81 181l23-7" stroke="#73a5ae" stroke-width="1.5" fill="none"/>
+      <path d="M154 119q11-10 24 0m-33 7 7-2" stroke="#436376" stroke-width="2" fill="none"/>
+      <path d="M186 132q18 6 27 20l-30-11Z" fill="#30333b"/>
+      <path d="M188 138l22 12" stroke="#879092" stroke-width="1.7"/>
+      <circle cx="173" cy="130" r="6" fill="#e3b75f" stroke-width="1.5"/>
+      <circle cx="174" cy="131" r="4" fill="#111424" stroke="none"/>
+      <circle cx="175" cy="129" r="1.6" fill="white" stroke="none"/>
+    </g>
+    <!-- Only the other picture has these six things. -->
+    <g id="finds" stroke="#452e27" stroke-width="2.4">
+      <g id="apple" transform="translate(85 99)">
+        <path d="M0-8q-4-12 2-21" stroke-width="3" fill="none"/>
+        <path d="M0-12Q21-21 17 2 9 23 0 15-12 23-17 2-21-20 0-12Z" fill="#c13a2d"/>
+        <path d="M-11 1q-2-6 3-7" fill="none" stroke="#ffdb9f" stroke-width="3"/>
+      </g>
+      <g id="kite" transform="translate(234 54)">
+        <path d="M2 24q1 16 20 17t11 22" fill="none" stroke-width="1.6"/>
+        <path d="M2 35l6-6 3 12zm26 6 6-5-1 11Z" fill="#df5732" stroke-width="1.5"/>
+        <path d="M-23-7L0-26 19-9 2 27Z" fill="#c34230"/>
+        <path d="M-23-7L0-26 1-8 19-9 2 27 1-8Z" fill="#f6d16e" stroke-width="1.4"/>
+      </g>
+      <g id="pot" transform="translate(445 151)">
+        <use href="#sprig" transform="translate(0 -5) scale(.7)" fill="#4e803e" stroke-width="1.7"/>
+        <path d="M-11-9h22L8 5H-8ZM-13-11h26v5h-26Z" fill="#cb5637"/>
+      </g>
+      <g id="bell" transform="translate(383 189)">
+        <path d="M0 2v11m-1-8 13-6" fill="none" stroke-width="5"/>
+        <path d="M-13 3Q-13-11 0-11T13 3Z" fill="#f2b745"/>
+        <path d="M-13 3h27" stroke-width="4"/>
+        <path d="M-7-2q0-4 5-5" stroke="#fff5c1" stroke-width="3" fill="none"/>
+        <circle cy="-11" r="2.4" fill="#dc8b32"/>
+      </g>
+      <g id="letter" transform="translate(137 288) rotate(-11)">
+        <path d="M-23-15h46v30h-46Z" fill="#cee6e5"/>
+        <path d="M-21 13L0-3l21 16M-22-13L0 6l22-19" fill="none" stroke="#36566a" stroke-width="1.8"/>
+        <circle cy="-10" r="3.5" fill="#b0392d" stroke-width="1.5"/>
+      </g>
+      <g id="snail" transform="translate(514 394)">
+        <path d="M-22 11Q-7 6 5 7q3 1 5-10 10-9 13 0 2 6-4 6-3 10-11 10Z" fill="#ffdf95"/>
+        <path d="M12-5l-1-9m9 8 5-7M9-14h3m12 0h3" fill="none" stroke-width="2.8"/>
+        <circle cx="-4" cy="-1" r="13" fill="#a95332"/>
+        <path d="M-5 10C-21-5-2-16 2-3S-10 1-5-3" fill="none" stroke="#f5bb65"/>
+      </g>
+    </g>
+    <g id="rings" fill="none" stroke-width="3.6">
+      <ellipse cx="85" cy="99" rx="26" ry="27"/>
+      <ellipse cx="235" cy="54" rx="32" ry="35"/>
+      <ellipse cx="445" cy="143" rx="24" ry="24"/>
+      <ellipse cx="383" cy="189" rx="23" ry="22"/>
+      <ellipse cx="137" cy="288" rx="34" ry="29"/>
+      <ellipse cx="514" cy="394" rx="34" ry="25"/>
+    </g>
+  </defs>
+  <use href="#garden"/>
+  <g id="pencil-worm" display="none" fill="none" stroke="#3b3640" stroke-width="4.3">
+    <path d="M292 377c12 6 17-2 21-8s9-6 12 3 4 13 16 8"/>
+    <path d="M292 380q14 6 23-12t12 7q4 11 15 7" stroke-width="1.3" opacity=".7"/>
+  </g>
+  <g class="across"><g class="down">
+    <use href="#feet"/>
+    <use class="stoop" href="#bird"/>
+  </g></g>
+</svg>
+
+    <svg width="600" height="440" viewBox="0 0 600 440" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#garden"/>
+      <g class="across"><g class="down">
+        <use href="#feet"/>
+        <use class="stoop" href="#bird"/>
+      </g></g>
+      <use href="#finds"/>
+      <g class="marks" fill="none">
+        <use href="#rings" stroke="#fffce2" transform="translate(1 2)"/>
+        <use href="#rings" stroke="#992c22"/>
+      </g>
+    </svg>
+  </div>
+  <p class="line" id="tally" aria-live="polite" aria-atomic="true">
+    <span class="six">Six. Dad still has his pencil.</span>
+    <span class="seven">Seven, for the moment. Both birds came down for the one worm.</span>
+  </p>
+  <p class="key" id="key" aria-live="polite">An apple, a kite, the pot on the windowsill, the bicycle bell, a letter pinned to the gatepost and a snail among the daisies.</p>
+  <footer><p>The Spot-the-Difference Magpie · Drawing by Rowan</p><a href="index.html#spot-the-difference-magpie">Back to the field note</a></footer>
+</main>
+</body>
+</html>

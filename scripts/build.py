@@ -88,10 +88,11 @@ def build():
         elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
             action = e.get("paper_action", "fold")
-            assert action in ("fold", "roll", "cut", "join the dots"), "Unknown paper action"
+            illustrated = ("cut", "join the dots", "spot the differences")
+            assert action in ("fold", "roll", *illustrated), "Unknown paper action"
             if "card_back" in e:
                 assert e["card_back"].strip(), "Missing description of the back of the card"
-            if action in ("cut", "join the dots") or "card_back" in e:
+            if action in illustrated or "card_back" in e:
                 # Print and screen use the same drawing as the entry.
                 template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
                 leaves[leaf] = template.substitute(

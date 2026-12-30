@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>$title · Saturday’s paper · Marginal Fauna</title>
+<meta name="description" content="Two gardens in Saturday’s paper, a hungry magpie and a pencil. A puzzle to play or print.">
+<link rel="canonical" href="$url">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; background:#f3efe5; color:#302f24; font:18px/1.45 Baskerville,Georgia,serif}
+  main {max-width:1260px; padding:clamp(12px,3vw,30px); margin:auto; text-align:center}
+  header,footer {display:flex; align-items:baseline; justify-content:space-between; gap:6px 16px; flex-wrap:wrap}
+  header {border-block:3px double #6e624b; padding:5px 1px; font-size:19px}
+  header span {font:600 11px/1.5 'Avenir Next',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#793d27}
+  h1 {font:normal clamp(30px,5vw,54px)/1.07 Baskerville,Georgia,serif; letter-spacing:-.035em; margin:.38em 0 .18em}
+  p {margin:0}
+  p,h1 {text-wrap:balance}
+  a {color:#783a24; text-underline-offset:.2em}
+  input {position:absolute; width:1px; height:1px; clip-path:inset(50%)}
+  label {display:inline-block; margin:15px 2px; min-width:8.3em; padding:9px 12px; min-height:44px; cursor:pointer;
+         color:#1f4946; background:#fcf7eb; border:1px solid #5c746d; border-radius:3px; font-size:17px}
+  label:hover {box-shadow:0 2px #bb9863}
+  input:checked + label {color:#fff9e9; background:#1c4948}
+  input:focus-visible + label,a:focus-visible {outline:3px solid #973c21; outline-offset:4px}
+  .pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1%; margin:auto}
+  .pair svg {display:block; width:100%; height:auto}
+  .line {font-style:italic; color:#713c28; margin:.55em auto}
+  .key {font-size:17px; max-width:60ch; margin:0 auto 1em}
+  footer {border-top:1px solid #b9aa8b; padding-top:12px; font-size:15px; color:#5d543e}
+  .eat,.hide,.seven,.key,.marks,.paper {display:none}
+  @media screen {
+    #pencil:checked + label .draw, #pencil:checked ~ .line .six, #answers:checked + label .show {display:none}
+    #pencil:checked + label .eat, #pencil:checked ~ .line .seven, #answers:checked + label .hide,
+    #answers:checked ~ .pair .marks {display:inline}
+    #answers:checked ~ .key {display:block}
+    #pencil-worm {display:inline; stroke-dasharray:90; stroke-dashoffset:90}
+    #pencil:checked ~ .pair #pencil-worm {stroke-dashoffset:0}
+    #pencil:checked ~ .pair .across {transform:translateX(76px)}
+    #pencil:checked ~ .pair .down {transform:translateY(154px)}
+    .stoop {transform-origin:133px 190px}
+    #pencil:checked ~ .pair .stoop {transform:rotate(47deg)}
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    #pencil-worm {transition:stroke-dashoffset .24s}
+    .across {transition:transform .54s linear .42s}
+    .down {transition:transform .54s cubic-bezier(.33,-.34,.67,0) .42s}
+    .stoop {transition:transform .2s ease .22s}
+    #pencil:checked ~ .pair #pencil-worm {transition:stroke-dashoffset .5s ease}
+    #pencil:checked ~ .pair .stoop {transition-delay:.96s}
+  }
+  @media screen and (max-width:760px) {
+    .pair {grid-template-columns:1fr; gap:8px; max-width:490px}
+    main {font-size:17px}
+    header {font-size:17px}
+    header span {font-size:10px}
+    label {font-size:16px; margin:12px 1px; padding-inline:6px}
+    footer {justify-content:center}
+  }
+  @page {size:landscape; margin:12mm}
+  @media print {
+    body {background:white}
+    main {padding:0; max-width:none}
+    h1 {font-size:26pt; margin:3mm 0}
+    .screen,.line,input,label,footer a {display:none}
+    .paper {display:block; font-size:12pt; margin:0 auto 5mm}
+    footer {justify-content:center; margin-top:5mm}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><strong>Marginal Fauna</strong><span>Saturday’s paper · $number</span></header>
+  <h1>Spot the seven differences</h1>
+  <p class="screen">Find what the magpie took from the first picture. Dad will help with the last one.</p>
+  <p class="paper">Ring six things missing from the first picture. For the seventh, draw a worm on the garden path.</p>
+  <input type="checkbox" id="pencil" aria-controls="gardens tally">
+  <label for="pencil"><span class="draw">Draw a worm</span><span class="eat">Let her eat it</span></label>
+  <input type="checkbox" id="answers" aria-controls="gardens key">
+  <label for="answers"><span class="show">Ring the six</span><span class="hide">Hide the rings</span></label>
+  <div class="pair" id="gardens" role="img" aria-label="Two views of a cottage garden with a magpie, a gatepost and the butcher’s bicycle. Ring the six to read the list of missing things.">
+    $plate
+    <svg width="600" height="440" viewBox="0 0 600 440" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#garden"/>
+      <g class="across"><g class="down">
+        <use href="#feet"/>
+        <use class="stoop" href="#bird"/>
+      </g></g>
+      <use href="#finds"/>
+      <g class="marks" fill="none">
+        <use href="#rings" stroke="#fffce2" transform="translate(1 2)"/>
+        <use href="#rings" stroke="#992c22"/>
+      </g>
+    </svg>
+  </div>
+  <p class="line" id="tally" aria-live="polite" aria-atomic="true">
+    <span class="six">Six. Dad still has his pencil.</span>
+    <span class="seven">Seven, for the moment. Both birds came down for the one worm.</span>
+  </p>
+  <p class="key" id="key" aria-live="polite">An apple, a kite, the pot on the windowsill, the bicycle bell, a letter pinned to the gatepost and a snail among the daisies.</p>
+  <footer><p>$title · Drawing by $artist</p><a href="index.html#$anchor">Back to the field note</a></footer>
+</main>
+</body>
+</html>
