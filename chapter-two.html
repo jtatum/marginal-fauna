@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Chapter Two · The Bookmark Heron · Marginal Fauna</title>
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/chapter-two.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="A second visit to the Bookmark Heron. A loose leaf from Marginal Fauna by Rowan.">
+<style>
+  * {box-sizing:border-box}
+  body {background:#e6e0d2; color:#373327; margin:0; padding:clamp(12px,3vh,28px) 0;
+        font:20px/1.45 Baskerville,Georgia,serif}
+  main {position:relative; max-width:620px; margin:auto; padding:32px 66px 25px;
+        background:linear-gradient(90deg,#c9bc9f,#ede4cd 2%,#faf5e6 5%,#fffaf0 65%,#f8f1e2);
+        box-shadow:0 3px 16px #59452d25}
+  header {text-align:center}
+  header a {display:inline-block; font:600 11px/1.5 'Avenir Next',sans-serif; letter-spacing:.18em;
+            text-transform:uppercase; text-decoration:none; padding:7px 4px}
+  header a::after {content:""; position:absolute; top:0; right:9%; height:84px; width:18px;
+                   clip-path:polygon(0 0,100% 0,100% 100%,52% 88%,0 100%); border-inline:1px solid #703f35;
+                   background:linear-gradient(90deg,#803728,#b05842 26%,#9a5147 78%,#792f24)}
+  h1 {font:normal 42px/1.15 Baskerville,Georgia,serif; margin:6px 0 22px; letter-spacing:-.035em}
+  p {margin:0 0 .74em}
+  a,label {color:#803e2e; text-underline-offset:4px}
+  header a:hover,label {text-decoration-line:underline; text-decoration-thickness:1px}
+  a:hover,label:hover {text-decoration-thickness:2px}
+  a:focus-visible,input:focus-visible ~ label {outline:2px solid #994e40; outline-offset:3px}
+  .river {font:clamp(23px,6.2vw,38px)/1.2 Georgia,serif; color:#284c4c; text-align:center;
+          letter-spacing:-.02em; font-variant-ligatures:none; margin:25px auto 26px}
+  input {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+  label {display:block; cursor:pointer; margin:4px auto 0; width:fit-content; text-align:center;
+         font-size:18px; min-height:44px; padding:8px 12px}
+  .answer {font-style:italic; color:#25494a; margin:0; text-align:center; min-height:1.5em}
+  .answer span {display:inline-block; min-width:3.8em}
+  .again {display:none}
+  #wait:checked ~ label .again {display:inline}
+  #wait:checked ~ label .start {display:none}
+  .water {display:block; width:118px; margin:14px auto 0}
+  footer {display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 20px; max-width:620px;
+          margin:18px auto 0; font-size:15px; color:#594e3e}
+  @media screen {
+    #wait:not(:checked) ~ .answer span {display:none}
+  }
+  @media screen and (max-width:660px) {
+    body {font-size:clamp(17px,4.65vw,20px); padding:0}
+    main {padding:26px 7.5%}
+    h1 {font-size:36px; margin:6px 0 20px}
+    header a {font-size:10px; letter-spacing:.14em}
+    header a::after {width:13px; right:6%; height:60px}
+    footer {padding:0 7% 18px; justify-content:center; text-align:center; text-wrap:balance}
+  }
+  @media screen and (prefers-reduced-motion:no-preference) {
+    /* Keep the printed i in the text. Only its dot moves. */
+    .rise {display:inline-block; position:relative}
+    .rise:first-child {margin-left:.04em}
+    .rise > span {display:inline-block; clip-path:inset(34% 0 0)}
+    .rise::before {content:""; position:absolute; width:.115em; height:.115em; bottom:.795em;
+                   left:50%; margin-left:-.058em; border-radius:50%; background:currentColor;
+                   animation:downstream 1.05s var(--out) ease-in-out}
+    .rise:nth-child(1),.answer span:nth-child(3) {--out:1s; --back:3.7s}
+    .rise:nth-child(2),.answer span:nth-child(2) {--out:2.2s; --back:2.5s}
+    .rise:nth-child(3),.answer span:nth-child(1) {--out:3.4s; --back:1.3s}
+    main:has(#wait:checked) .rise::before {animation:upstream 1.05s var(--back) ease-in-out}
+    .answer span {animation:word .7s var(--back) both}
+    @keyframes downstream {50% {transform:translateY(-.30em)}}
+    @keyframes upstream {50% {transform:translateY(-.30em)}}
+    @keyframes word {from {opacity:0} to {opacity:1}}
+  }
+  @page {size:portrait; margin:18mm}
+  @media print {
+    body,main {background:white; padding:0; box-shadow:none}
+    header a::after,input,label,footer a {display:none}
+    .answer {margin:1.6em auto}
+    footer {justify-content:center}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html#bookmark-heron">The Bookmark Heron</a>
+    <h1>Chapter Two</h1>
+  </header>
+  <p>I went back to see how the heron was getting on.</p>
+  <p class="river">A f<span class="rise"><span>i</span></span>sh rose <span class="rise"><span>i</span></span>n the r<span class="rise"><span>i</span></span>ver.</p>
+  <p>The dot over the i in “fish” came up about the thickness of a page and sank again.</p><p>Then the one in “in”.</p><p>Then the one in “river”.</p><p>I slipped my thumb under the corner of the page.</p><p>The heron rested the tip of its bill on my thumbnail.</p><p>We waited.</p>
+  <input id="wait" type="checkbox" aria-controls="return">
+  <p class="answer" id="return" aria-live="polite" aria-atomic="true"><span>River.</span> <span>In.</span> <span>Fish.</span></p>
+  <label for="wait"><span class="start">Wait a little longer</span><span class="again">Read again</span></label>
+  <svg class="water" viewBox="0 0 150 42" fill="none" stroke="#54665d" stroke-linecap="round" aria-hidden="true">
+    <path d="M49 16c-21 0-31 4-22 6 11 3 53 6 93 1 28-4-1-7-17-7M21 26c-12-1-15-4-8-6m123 5 7-2M37 30c12 2 33 4 49 3m13-1 19-2"/>
+    <path d="M66 17c-25 1-23 4 7 4 34 0 36-4 11-4" stroke-width="1.5"/>
+    <circle cx="75" cy="10" r="2.7" fill="#284c4c" stroke="none"/>
+  </svg>
+</main>
+<footer>
+  <span>Story and illustrations by Rowan · <time datetime="2026-12-29">29 December 2026</time></span>
+  <a href="index.html#spot-the-difference-magpie">Back to specimen 62</a>
+</footer>
+</body>
+</html>

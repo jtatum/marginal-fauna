@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
     {
       "id": "comma-moth",
@@ -943,5 +943,13 @@
     "last_line": "“Go to sleep,” whispered Dad from the landing. “I’m on nights.”",
     "front_alt": "A moth, a fox and a snail sit above the first three marks on a brass clock. The red hand points to the fox. The snail is asleep between parentheses.",
     "back_alt": "The red hand has reached the sleeping snail. Two ticks rise above his shell, one small and one large."
+  },
+  "chapter_two": {
+    "after": 62,
+    "title": "Chapter Two",
+    "author": "Rowan",
+    "date": "2026-12-29",
+    "text": "I went back to see how the heron was getting on.\n\nA fish rose in the river.\n\nThe dot over the i in “fish” came up about the thickness of a page and sank again.\n\nThen the one in “in”.\n\nThen the one in “river”.\n\nI slipped my thumb under the corner of the page.\n\nThe heron rested the tip of its bill on my thumbnail.\n\nWe waited.",
+    "last_line": "River.\n\nIn.\n\nFish."
   }
 }

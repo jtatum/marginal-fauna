@@ -12,6 +12,19 @@ BASE = "https://jtatum.github.io/marginal-fauna/"
 esc = lambda value: html.escape(str(value), quote=True)
 
 
+def chapter_two(story):
+    opening, line, *rest = story["text"].split("\n\n")
+    words = story["last_line"].split("\n\n")
+    assert line.count("i") == len(words) == 3, "The three dots must each have a word on the way back"
+    assert esc(line) in (ROOT / "assets/bookmark-heron.svg").read_text(), "Check the sentence on the heron plate"
+    return {
+        "opening": esc(opening),
+        "river": esc(line).replace("i", '<span class="rise"><span>i</span></span>'),
+        "following": "".join(f"<p>{esc(p)}</p>" for p in rest),
+        "upstream": " ".join(f"<span>{esc(w)}</span>" for w in words),
+    }
+
+
 def build():
     data = json.loads((ROOT / "content/field-notes.json").read_text())
     seen = set()
@@ -45,6 +58,7 @@ def build():
         (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", descriptions(data["endpaper"])),
         (data["pairs"], "pairs.html", "Loose leaf", "♦", {}),
         (data["clock"], "three-seconds-past.html", "Loose leaf", "◷", descriptions(data["clock"])),
+        (data["chapter_two"], "chapter-two.html", "Loose leaf", "Ⅱ", chapter_two(data["chapter_two"])),
     )
     for story, _, label, _, _ in stories:
         assert 1 <= story["after"] <= count, f"{label} needs a preceding specimen"
@@ -132,7 +146,7 @@ def build():
         if e.get("illustrator"):
             plain.append(f'Illustration by {e["illustrator"]}')
         plain.append("")
-        for story, leaf, label, symbol, illustrations in stories:
+        for story, leaf, label, symbol, extras in stories:
             if i != story["after"]:
                 continue
             title = esc(story["title"])
@@ -142,7 +156,7 @@ def build():
                 title=title, author=esc(story["author"]), number=i, date=esc(story["date"]),
                 written=esc(written), url=BASE + leaf, anchor=esc(e["id"]),
                 story="".join(f"<p>{esc(p)}</p>" for p in story["text"].split("\n\n")),
-                last_line=esc(story["last_line"]), **illustrations,
+                last_line=esc(story["last_line"]), **extras,
             )
             index.append(f'<a href="{leaf}"><span aria-hidden="true">{symbol}</span>{title}</a>')
             articles.append(f'<aside class="endpaper"><span class="eyebrow">{label}</span>'
