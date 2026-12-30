@@ -16,6 +16,8 @@ The Dot-to-Dot Starlings use `paper_action` set to `"join the dots"`. The SVG co
 
 [The Spot-the-Difference Magpie](spot-the-difference-magpie.html) uses `paper_action` set to `"spot the differences"`. Both pictures share the garden and bird in the specimen SVG. Keep the six missing objects and their answer rings in the same order. The pencil worm belongs to the reader. Printing leaves the path clear.
 
+[The Colouring-Book Zebra](colouring-book-zebra.html) uses `paper_action` set to `"colour"`. The wash reveals the last paragraph of the observation. Print before the wash for a page to colour with white wax crayon and blue watercolour, or afterwards to keep the evening.
+
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.

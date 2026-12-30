@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Colouring-Book Zebra · Marginal Fauna</title>
+<meta name="description" content="A white crayon and a waterhole on page eight. Wash the page blue on screen or print it to colour by hand.">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/colouring-book-zebra.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+* {box-sizing:border-box}
+body {margin:0; padding:clamp(0px,2vw,24px) 0; background:#e5dfd1; color:#332e26; font:20px/1.34 Baskerville,Georgia,serif}
+main {max-width:712px; margin:0 auto; padding:23px 24px 20px; background:#fffaf0; box-shadow:0 3px 17px #41372124; text-align:center}
+header, footer {font:600 11px/1.4 "Avenir Next",system-ui,sans-serif; text-transform:uppercase; letter-spacing:.22em; color:#705443}
+h1 {font:normal clamp(26px,6.1vw,45px)/1.1 Baskerville,Georgia,serif; letter-spacing:-.027em; margin:9px 0 16px; text-wrap:balance}
+p {margin:.37em auto; text-wrap:pretty}
+.lead {font-style:italic; color:#2e536a; line-height:1.35; margin-bottom:20px}
+section {max-width:25em; margin:auto; text-align:left}
+.description,input {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+label {display:block; margin:10px auto 0; cursor:pointer; user-select:none; -webkit-tap-highlight-color:transparent}
+a {color:inherit; text-underline-offset:.3em}
+a:focus-visible {outline:2px solid #984825; outline-offset:4px}
+.drawing {display:block; aspect-ratio:760/350; overflow:hidden}
+svg {display:block; width:100%; height:auto}
+.desk, .paper {display:none}
+.scene {transform:translate(0,0)}
+.hint, .paper {color:#66513f; font:italic 16px/1.35 Baskerville,Georgia,serif; text-wrap:balance}
+.hint {margin:.35em auto .75em}
+.action {display:inline-flex; min-height:44px; align-items:center; margin-top:5px; padding:5px 14px; color:#21577b; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; font-size:18px}
+input:focus-visible + label .action {outline:2px solid #984825; outline-offset:1px}
+.action:hover {text-decoration-thickness:2px}
+.again, .ending {display:none}
+.ending {font-size:1.04em; color:#1f4660; max-width:22em; margin:.42em auto .85em; text-wrap:balance}
+.wash {clip-path:none; transform:translateX(810px)}
+.foal {opacity:0; transform-origin:130px 275px}
+#evening:checked + label .wash {transform:none; animation:paint 1.6s ease-in-out both}
+#evening:checked + label .foal {opacity:1;animation:stand 3.75s 1.23s both}
+#evening:checked + label .start {display:none}
+#evening:checked + label .again {display:inline}
+#evening:checked ~ #last .ending {display:block; animation:appear .65s 4.48s both}
+footer {margin-top:15px; font-size:10px}
+@keyframes paint {0% {transform:translateX(810px)} 100% {transform:none}}
+@keyframes appear {0% {opacity:0} 100% {opacity:1}}
+@keyframes stand {
+  0% {opacity:0;transform:translateY(60px)}
+  9%,18% {opacity:1;transform:translateY(60px)}
+  31% {transform:translateY(27px) rotate(-4deg)}
+  39%,45% {transform:translateY(60px)}
+  58% {transform:translateY(11px) rotate(3deg)}
+  67%,72% {transform:translateY(60px)}
+  90% {transform:translateY(-2px) rotate(-1deg)}
+  100% {transform:none}
+}
+.bent {opacity:0}
+#evening:checked + label .legs {animation:legs 3.75s 1.23s both}
+#evening:checked + label .bent {animation:fold 3.75s 1.23s both}
+@keyframes legs {
+  0%,22%,39%,48%,66%,74% {opacity:0;transform:scaleY(.29)}
+  29%,32% {opacity:1;transform:scaleY(.65)}
+  56%,58% {opacity:1;transform:scaleY(.87)}
+  90%,100% {opacity:1;transform:none}
+}
+@keyframes fold {0%,22%,39%,48%,66%,74% {opacity:1} 27%,34%,53%,61%,80%,100% {opacity:0}}
+.legs {transform-origin:139px 191px}
+@media (max-width:570px) {
+ body {padding:0;font-size:18px}
+ main {padding:24px 12px}
+ section {max-width:22em; padding:0 8px}
+ .ending {padding:0 4px}
+}
+@media (prefers-reduced-motion:reduce) {* {animation:none!important}}
+@page {margin:13mm}
+@media print {
+ body, main {padding:0; background:white; box-shadow:none; font-size:14pt; max-width:100%; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+ * {animation:none!important}
+ a {text-decoration:none}
+ .action, input, .hint {display:none}
+ #evening:not(:checked) + label :is(.wash, .foal) {display:none}
+ #evening:not(:checked) + label .zebra {fill:white}
+ #evening:not(:checked) ~ .paper {display:block; margin:1.4em auto; max-width:29em; font-size:13pt}
+}
+</style>
+</head>
+<body>
+<main>
+<header><a href="index.html#colouring-book-zebra">Marginal Fauna · 63</a></header>
+<h1>The Colouring-Book Zebra</h1>
+<p class="lead">The black stripes come with the book.<br>The white ones are up to you.</p>
+<section>
+<p>I tried the white crayon in the margin.</p>
+<p>“It doesn’t work,” said my brother.</p>
+<p>I did all her white stripes anyway.</p>
+<p>Halfway down her neck I had to peel the paper back a little.</p>
+<p>I washed the whole page blue for evening.</p>
+</section>
+<p class="description" id="waterhole">On page eight a zebra bends her head towards the left margin.</p>
+<input type="checkbox" id="evening" aria-controls="last" aria-describedby="waterhole">
+<label for="evening">
+<span class="drawing" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 760 557.33"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>The Colouring-Book Zebra</title>
+<desc>A blue wash is halfway across a white crayon drawing in the margin of page eight.</desc>
+<defs>
+ <clipPath id="edge">
+  <path d="M130 0H760V330H104Q73 322 94 310L107 309 92 305Q85 294 98 285L136 281Q107 274 114 263L119 259 116 251Q118 233 167 236Q131 229 142 219L147 217 143 207Q136 185 182 182Q145 178 141 171L137 166Q134 151 159 150L134 143Q119 128 134 122L151 116Q94 115 108 97L105 92Q93 69 150 70Q119 64 120 55L122 52Q109 29 142 30L123 27Q118 11 130 0Z"/>
+ </clipPath>
+ <linearGradient id="wax" x2="0" y2="1">
+  <stop stop-color="#f5ecd6"/><stop offset=".36" stop-color="#fffefa"/><stop offset="1" stop-color="#d6cdb9"/>
+ </linearGradient>
+ <linearGradient id="wrapper" x2="0" y2="1">
+  <stop stop-color="#9d492e"/><stop offset=".32" stop-color="#d97c56"/><stop offset="1" stop-color="#a34c32"/>
+ </linearGradient>
+</defs>
+<g class="desk">
+ <path d="M12 59L734 26 752 411 29 445Z" fill="#e5d8bd" stroke="#a59573" stroke-width="1.5"/>
+ <path d="M15 56L744 31 751 417 27 438Z" fill="#fbf2db" stroke="#a59573" stroke-width="1.5"/>
+ <path d="M6 38Q333 35 752 41L754 417Q500 413 8 414Z" fill="#f2e9d6" stroke="#a59573" stroke-width="1.6"/>
+ <path d="M8 42Q333 39 749 44L750 412Q500 409 10 411Z" fill="#fffaf0"/>
+ <g transform="translate(62 496) rotate(-7)" stroke="#76634c" stroke-width="1.8">
+  <path d="M0 7Q86 2 208 7L241 31Q112 41 5 30Z" fill="#baaa86" opacity=".32" stroke="none"/>
+  <path d="M0 0Q0-15 9-17H187L219-6Q226 0 219 6L187 17H9Q0 15 0 0Z" fill="url(#wax)"/>
+  <path d="M10-18H145L141-12 145-9 140-4 143 0 140 10 143 18H10Q3 3 10-18Z" fill="url(#wrapper)"/>
+  <path d="M21-17Q16 3 21 17M120-17Q116-2 120 17" stroke="#ffe6b9" stroke-width="5"/>
+  <path d="M30-17Q25 3 30 17M110-17Q106-2 110 17" stroke="#793323" stroke-width="2"/>
+  <path d="M43 0Q60-13 96 0Q60 13 43 0Z" fill="#fffaed" stroke="none"/>
+  <path d="M184-15Q179 4 186 15M208-8Q205 1 210 8" opacity=".4"/>
+  <path d="M129 8C140 33 163 53 190 44C219 34 196 14 180 30L192 40Q180 49 145 2Z" fill="#f0cc9f"/>
+  <path d="M187 44Q210 38 195 27Q223 16 217 32T187 44Z" fill="#b85d3e"/>
+ </g>
+ <g transform="translate(368 470) rotate(5)" stroke="#584531" stroke-width="1.8">
+  <path d="M0 6Q82-7 352 6Q377 13 349 15L82 23Z" stroke="none" fill="#b5a27c" opacity=".31"/>
+  <path d="M121-11Q248-9 351-4Q362 0 351 5L121 12Z" fill="#385e59"/>
+  <path d="M152-6L333-2" stroke="#a4c4a3" stroke-width="2.5"/>
+  <path d="M1 0C35 1 51-23 78-10L79 11Q58 21 1 0Z" fill="#61412c"/>
+  <path d="M2 0Q26-1 53-12L44-6 64-10 37 0 56 2 29 3 48 10Q28 9 2 0Z" fill="#2e638a" stroke="none"/>
+  <path d="M28-2L48-8M51 6L72 7M46-2L73-7" stroke="#c8ddcf" opacity=".52"/>
+  <path d="M76-12L131-13V13L76 12Z" fill="url(#wax)"/>
+  <path d="M84-11V11M119-11V11M125-11V11M88 6H116"/>
+  <path d="M90-5H114" stroke="white" stroke-width="3"/>
+ </g>
+ <path d="M326 465Q339 453 348 467Q353 481 333 480Q321 478 326 465M310 476q-2-8 5-5t-5 5" fill="#447a9c"/>
+ <path d="M330 468L334 465" stroke="#d8e5da" stroke-width="3"/>
+</g>
+<g class="scene" transform="translate(0 53)">
+<defs>
+ <clipPath id="paper"><path d="M8 23L127 13 160 16 358 9 391 14 517 10 579 17 724 12 746 23 740 83 751 120 742 214 751 272 743 310 658 321 562 317 502 324 397 318 374 325 273 317 91 323 15 316 21 274 9 253 18 163 7 107 13 76Z"/></clipPath>
+ <linearGradient id="ink" x2="0" y2="1">
+ <stop stop-color="#24416a"/><stop offset=".44" stop-color="#437ca8"/><stop offset=".73" stop-color="#6095ad"/><stop offset=".94" stop-color="#346993"/><stop offset="1" stop-color="#2a577d"/>
+ </linearGradient>
+ <filter id="tooth" x="-8%" y="-12%" width="116%" height="124%" color-interpolation-filters="sRGB">
+ <feTurbulence type="fractalNoise" baseFrequency=".22 .53" numOctaves="3" seed="21" result="noise"/>
+ <feDisplacementMap in="SourceGraphic" in2="noise" xChannelSelector="R" yChannelSelector="G" scale="5"/>
+ </filter>
+ <filter id="brush" x="-6%" y="-12%" width="112%" height="124%" color-interpolation-filters="sRGB">
+ <feTurbulence type="fractalNoise" baseFrequency=".016 .11" numOctaves="3" seed="16" result="noise"/>
+ <feDisplacementMap in="SourceGraphic" in2="noise" xChannelSelector="R" yChannelSelector="G" scale="15"/>
+ </filter>
+ <path id="mare" d="M320 89Q354 54 400 71Q447 91 465 94C510 98 543 83 586 85Q653 87 651 145Q650 167 658 184L668 209Q667 218 651 237L637 274L637 288L618 287L620 276Q636 255 636 236L646 214Q623 198 604 170C584 179 570 193 525 196Q486 199 451 180Q434 176 427 182L412 219L387 268L386 281L364 282L370 269Q390 254 395 219Q395 211 399 208L399 164Q386 150 373 137L350 124Q355 144 331 148L298 179Q297 194 279 192Q265 188 269 176L279 156Q298 138 301 116Q302 97 320 89Z"/>
+ <clipPath id="body"><use href="#mare"/></clipPath>
+</defs>
+<g clip-path="url(#paper)">
+ <g class="wash" clip-path="url(#edge)">
+  <g filter="url(#brush)">
+   <path fill="url(#ink)" d="M-16 2H782V330H-8L31 304 9 291 23 275-13 248 19 216 2 201 27 182-5 138 22 122 8 84 37 64 14 52Z"/>
+   <path d="M-7 38Q376 14 761 52M9 96Q241 65 778 95M-6 177Q363 187 778 145M12 280Q378 244 762 258" stroke="#c9efeb" stroke-width="22" opacity=".09"/>
+   <path d="M3 198Q248 168 768 187M1 299Q337 269 756 293" stroke="#1b5172" stroke-width="6" opacity=".28"/>
+   <path d="M23 76Q191 48 282 60M656 218L745 221M28 248L229 244M276 309Q453 293 594 304" stroke="#fffaf0" stroke-width="4" opacity=".16"/>
+  </g>
+  <g fill="#fffaf0" filter="url(#tooth)">
+   <path d="M152 46Q163 74 192 66A24 24 0 0 1 152 46"/>
+   <path d="M244 77l2 6 6 2-6 1-2 7-2-7-6-1 6-2Z M523 43l1 6 5 2-5 1-1 5-2-5-4-1 5-2Z"/>
+   <circle cx="84" cy="103" r="2.7"/><circle cx="308" cy="45" r="2.5"/><circle cx="217" cy="110" r="1.8"/>
+   <circle cx="697" cy="90" r="2.6"/><circle cx="610" cy="66" r="1.8"/><circle cx="66" cy="52" r="1.6"/>
+  </g>
+  <path d="M63 283h145m-98 7h54m244 2h22m-169-36h85m-103 7h45m249 33h110" stroke="#c5dfe1" opacity=".72" stroke-width="3" filter="url(#tooth)"/>
+ </g>
+</g>
+<g stroke="#423e36" stroke-width="1.7">
+ <path d="M28 277L49 274m11 1 18-2M178 280l33-4m114-3 33 2m44 4 43 1m21-4 20 1m47-3 33 3m38 12 71-1m-11 7 15-1m18-7 31-2"/>
+ <path d="M200 305q130-7 238 1m-340 0 62 1m354 0 29 1"/>
+ <path d="M269 292q38-8 87 1m-62 3 29 1m-74-7-24 2"/>
+ <path d="M693 273q-2-31-16-58 16 17 21 46 4-33 18-50-10 27-10 50 6-17 18-21-8 11-14 30m-29 4 39 1M49 265q0-18-12-30 14 7 17 21 1-22 7-26l-3 33"/>
+ <path d="M233 278l5-10 2 10 7-4m231-15-10-14 14 9 5-17 2 21 12-10"/>
+</g>
+<g class="zebra" stroke="#27282a" fill="#fffaf0" stroke-width="2.5">
+ <path d="M632 104q39 15 49 52t36 35" stroke-width="4" fill="none"/>
+ <path fill="#27282a" d="M698 179q29 7 36 30l-14-10 4 10q-20-8-26-30"/>
+ <path d="M569 157Q558 186 576 204L591 216L579 260L570 271L590 271L591 260L614 209Q604 192 604 148Z"/>
+ <path d="M449 163L455 207L462 216Q463 242 468 257L464 271H484L480 255L476 214L479 208L471 167Z"/>
+ <path fill="#27282a" stroke="none" d="M456 205l21-11 1 9-21 5m5 11 14-7 1 9-15 4m1 9 14-6 1 10-14 1m1 10 15-6v8l-14 3m-2 16 4-13 12-1 4 14ZM564 180l44-1 3 10-45-4m3 9 42 6 2 8-39-7m12 10 23 7-4 8-16-6m-3 10 16 5-4 8-15-5m-2 10 14 5-4 6-13-5m-8 17 9-13 12 2-1 11Z"/>
+ <path fill="#27282a" d="M320 91Q342 65 357 55L356 62L368 51L368 56L382 49L380 54L402 53L397 58Q423 60 461 94L412 99Z"/>
+ <path d="M337 80Q337 56 355 43Q363 61 344 83Z"/>
+ <use href="#mare"/>
+ <g clip-path="url(#body)" fill="#27282a" stroke="none">
+  <path d="M309 87L331 76Q341 102 352 108Q331 103 309 87M343 62Q344 92 365 114Q345 106 332 70M358 54Q360 86 385 125Q357 108 348 58M376 56Q371 93 402 140Q374 122 365 65M392 57Q380 105 414 157Q380 132 382 58M413 64Q382 125 422 169Q391 153 398 66M435 78Q395 146 433 179Q407 164 410 144L419 74"/>
+  <path d="M447 76Q416 148 447 185L438 187Q410 143 434 77M468 81Q434 147 465 196Q423 165 455 85M481 81Q463 163 496 203Q469 187 465 152L466 85M495 81Q479 132 517 194Q487 177 478 106L477 81M514 77Q509 116 526 124Q509 160 538 203Q519 192 508 163L505 131Q490 123 497 79M542 76Q507 155 565 198Q524 186 523 138L525 78M570 70Q531 124 555 160L585 204Q563 197 540 149Q528 115 553 73"/>
+  <path d="M603 75Q566 93 556 125Q563 99 576 77M629 91Q574 92 555 139Q565 88 612 77M656 110Q612 93 560 151Q600 86 634 93M665 130Q627 108 569 161Q605 118 626 114L653 114M667 148Q625 127 579 170Q603 132 664 131M666 166Q632 143 591 177Q615 144 666 151M675 182Q638 159 595 185Q613 159 656 168M668 208Q646 182 615 183L608 189Q651 192 660 218M634 204L661 222 654 228 631 211M633 227L655 237 652 243 630 235M627 244L649 253 642 259 620 251M620 260L645 267 641 274 610 267M611 275H646V296H610Z"/>
+  <path d="M389 170Q408 183 435 173L430 182Q405 191 387 179M393 188Q413 199 426 186L422 198Q403 206 391 195M392 204L416 207V216L390 212M392 217L419 224 413 231 386 224M388 231L412 238 405 244 382 239M381 245L405 253 399 260 375 252M372 258L394 264 390 268 367 266M363 270L392 270 388 290H356Z"/>
+  <path d="M300 92L321 93 303 124 308 91M316 90Q330 121 347 119Q323 124 308 95M303 105L313 118 282 160 286 145M296 152L316 124 321 126 301 153M345 125L323 128 304 161Q320 136 345 125M352 131Q326 136 319 152Q347 139 352 131M267 156Q301 149 310 195L260 197Z"/>
+ </g>
+ <path d="M326 93Q299 84 307 63Q321 65 332 90"/>
+ <path d="M342 75L353 51Q355 61 342 75M326 89L311 70Q310 80 326 89M312 113Q319 105 326 112Q319 120 312 113" fill="#27282a" stroke-width="1.5"/>
+ <circle cx="319" cy="112" r="1.7" stroke="none"/>
+ <path stroke="#fffaf0" stroke-width="1.8" d="M277 173q4-6 8-3m-15 11q9 6 17 1" fill="none"/>
+ <path d="M616 169Q592 150 607 133M438 153Q450 172 427 182" fill="none" stroke-width="1.7"/>
+</g>
+<g class="foal" fill="none" stroke="#fffaf0" stroke-width="7" filter="url(#tooth)">
+ <path d="M83 175Q82 152 103 145Q112 163 103 195M119 146Q131 162 118 197M137 147L134 173 143 196M154 146Q144 168 158 194M169 142Q164 175 178 187M178 130L198 160M183 117L207 147M190 105L213 132M202 98L224 118M213 94L237 114M220 110L231 123M238 117L249 127M252 124L257 135 247 142 235 137"/>
+ <path stroke-width="4.5" d="M98 151Q83 144 78 172T58 208L57 199M86 182L102 162M88 192L102 177M190 108L196 85 201 99M207 99L219 77 220 98M176 135L170 117M169 140L162 131M186 113L179 101M181 123L174 110"/>
+ <path class="bent" opacity="0" d="M95 193L82 208 117 213M113 198L107 206 127 210M163 194L188 205 151 213M179 186L203 205 168 214"/>
+ <path class="legs" d="M94 191L82 231 86 268 95 270M112 193L111 221 127 263 134 264M162 191L170 223 158 271 166 273M181 182L190 222 211 263 219 265"/>
+</g>
+<text x="380" y="344" font-size="17" text-anchor="middle" fill="#332e26" font-family="Georgia,serif">8</text>
+</g>
+</svg>
+</span>
+<span class="action"><span class="start">Wash the page blue</span><span class="again">Try the white crayon again</span></span>
+</label>
+<div aria-live="polite" id="last"><p class="ending">It took the stripes in the margin three goes to get to their feet.<span class="description"> The wash reveals a foal in white crayon, facing the mare.</span></p></div>
+<p class="hint">Print before the wash to colour your own. Print afterwards to keep the evening.</p>
+<p class="paper">Try a white wax crayon in the margin and between her black stripes. Brush a thin blue watercolour over the page.</p>
+<footer>Rowan &nbsp; · &nbsp; 30 December 2026</footer>
+</main>
+</body>
+</html>

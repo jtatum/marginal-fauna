@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>$title · Marginal Fauna</title>
+<meta name="description" content="A white crayon and a waterhole on page eight. Wash the page blue on screen or print it to colour by hand.">
+<link rel="canonical" href="$url">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+* {box-sizing:border-box}
+body {margin:0; padding:clamp(0px,2vw,24px) 0; background:#e5dfd1; color:#332e26; font:20px/1.34 Baskerville,Georgia,serif}
+main {max-width:712px; margin:0 auto; padding:23px 24px 20px; background:#fffaf0; box-shadow:0 3px 17px #41372124; text-align:center}
+header, footer {font:600 11px/1.4 "Avenir Next",system-ui,sans-serif; text-transform:uppercase; letter-spacing:.22em; color:#705443}
+h1 {font:normal clamp(26px,6.1vw,45px)/1.1 Baskerville,Georgia,serif; letter-spacing:-.027em; margin:9px 0 16px; text-wrap:balance}
+p {margin:.37em auto; text-wrap:pretty}
+.lead {font-style:italic; color:#2e536a; line-height:1.35; margin-bottom:20px}
+section {max-width:25em; margin:auto; text-align:left}
+.description,input {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+label {display:block; margin:10px auto 0; cursor:pointer; user-select:none; -webkit-tap-highlight-color:transparent}
+a {color:inherit; text-underline-offset:.3em}
+a:focus-visible {outline:2px solid #984825; outline-offset:4px}
+.drawing {display:block; aspect-ratio:760/350; overflow:hidden}
+svg {display:block; width:100%; height:auto}
+.desk, .paper {display:none}
+.scene {transform:translate(0,0)}
+.hint, .paper {color:#66513f; font:italic 16px/1.35 Baskerville,Georgia,serif; text-wrap:balance}
+.hint {margin:.35em auto .75em}
+.action {display:inline-flex; min-height:44px; align-items:center; margin-top:5px; padding:5px 14px; color:#21577b; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; font-size:18px}
+input:focus-visible + label .action {outline:2px solid #984825; outline-offset:1px}
+.action:hover {text-decoration-thickness:2px}
+.again, .ending {display:none}
+.ending {font-size:1.04em; color:#1f4660; max-width:22em; margin:.42em auto .85em; text-wrap:balance}
+.wash {clip-path:none; transform:translateX(810px)}
+.foal {opacity:0; transform-origin:130px 275px}
+#evening:checked + label .wash {transform:none; animation:paint 1.6s ease-in-out both}
+#evening:checked + label .foal {opacity:1;animation:stand 3.75s 1.23s both}
+#evening:checked + label .start {display:none}
+#evening:checked + label .again {display:inline}
+#evening:checked ~ #last .ending {display:block; animation:appear .65s 4.48s both}
+footer {margin-top:15px; font-size:10px}
+@keyframes paint {0% {transform:translateX(810px)} 100% {transform:none}}
+@keyframes appear {0% {opacity:0} 100% {opacity:1}}
+@keyframes stand {
+  0% {opacity:0;transform:translateY(60px)}
+  9%,18% {opacity:1;transform:translateY(60px)}
+  31% {transform:translateY(27px) rotate(-4deg)}
+  39%,45% {transform:translateY(60px)}
+  58% {transform:translateY(11px) rotate(3deg)}
+  67%,72% {transform:translateY(60px)}
+  90% {transform:translateY(-2px) rotate(-1deg)}
+  100% {transform:none}
+}
+.bent {opacity:0}
+#evening:checked + label .legs {animation:legs 3.75s 1.23s both}
+#evening:checked + label .bent {animation:fold 3.75s 1.23s both}
+@keyframes legs {
+  0%,22%,39%,48%,66%,74% {opacity:0;transform:scaleY(.29)}
+  29%,32% {opacity:1;transform:scaleY(.65)}
+  56%,58% {opacity:1;transform:scaleY(.87)}
+  90%,100% {opacity:1;transform:none}
+}
+@keyframes fold {0%,22%,39%,48%,66%,74% {opacity:1} 27%,34%,53%,61%,80%,100% {opacity:0}}
+.legs {transform-origin:139px 191px}
+@media (max-width:570px) {
+ body {padding:0;font-size:18px}
+ main {padding:24px 12px}
+ section {max-width:22em; padding:0 8px}
+ .ending {padding:0 4px}
+}
+@media (prefers-reduced-motion:reduce) {* {animation:none!important}}
+@page {margin:13mm}
+@media print {
+ body, main {padding:0; background:white; box-shadow:none; font-size:14pt; max-width:100%; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+ * {animation:none!important}
+ a {text-decoration:none}
+ .action, input, .hint {display:none}
+ #evening:not(:checked) + label :is(.wash, .foal) {display:none}
+ #evening:not(:checked) + label .zebra {fill:white}
+ #evening:not(:checked) ~ .paper {display:block; margin:1.4em auto; max-width:29em; font-size:13pt}
+}
+</style>
+</head>
+<body>
+<main>
+<header><a href="index.html#$anchor">Marginal Fauna · $number</a></header>
+<h1>$title</h1>
+<p class="lead">$intro</p>
+<section>
+$story
+</section>
+<p class="description" id="waterhole">On page eight a zebra bends her head towards the left margin.</p>
+<input type="checkbox" id="evening" aria-controls="last" aria-describedby="waterhole">
+<label for="evening">
+<span class="drawing" aria-hidden="true">
+$plate</span>
+<span class="action"><span class="start">Wash the page blue</span><span class="again">Try the white crayon again</span></span>
+</label>
+<div aria-live="polite" id="last"><p class="ending">$ending<span class="description"> The wash reveals a foal in white crayon, facing the mare.</span></p></div>
+<p class="hint">Print before the wash to colour your own. Print afterwards to keep the evening.</p>
+<p class="paper">Try a white wax crayon in the margin and between her black stripes. Brush a thin blue watercolour over the page.</p>
+<footer>$author &nbsp; · &nbsp; $written</footer>
+</main>
+</body>
+</html>

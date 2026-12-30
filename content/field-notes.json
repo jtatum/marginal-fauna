@@ -914,6 +914,21 @@
       "status": "By the time we’d finished our eggs",
       "loose_leaf": true,
       "paper_action": "spot the differences"
+    },
+    {
+      "id": "colouring-book-zebra",
+      "name": "The Colouring-Book Zebra",
+      "author": "Rowan",
+      "date": "2026-12-30",
+      "image": "assets/colouring-book-zebra.svg",
+      "alt": "A zebra lowers her muzzle to a little white nose. Half a foal has appeared where the blue wash has reached the margin. Below the page lies a white crayon with its wrapper curling off.",
+      "illustrator": "Rowan",
+      "habitat": "At the waterhole on page eight",
+      "text": "The black stripes come with the book.\n\nThe white ones are up to you.",
+      "observation": "I tried the white crayon in the margin.\n\n“It doesn’t work,” said my brother.\n\nI did all her white stripes anyway.\n\nHalfway down her neck I had to peel the paper back a little.\n\nI washed the whole page blue for evening.\n\nIt took the stripes in the margin three goes to get to their feet.",
+      "status": "The short white crayon",
+      "loose_leaf": true,
+      "paper_action": "colour"
     }
   ],
   "endpaper": {
