@@ -54,7 +54,15 @@ def build():
         assert all(alt.strip() for alt in sides.values()), "Missing illustration description"
         return sides
 
+    bookmark = data["bookmark"]
+    assert data["entries"][bookmark["after"] - 1]["id"] == "margin-fox", "Keep the bookmark with The Margin Fox"
+    voice, rims, sound = bookmark["last_line"].rsplit("\n\n", 2)
     stories = (
+        (bookmark, "two-tumblers.html", "Bookmark", "✶", {
+            **descriptions(bookmark),
+            "voice": "".join(f"<p>{esc(p)}</p>" for p in voice.split("\n\n")),
+            "rims": esc(rims), "sound": esc(sound),
+        }),
         (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", descriptions(data["endpaper"])),
         (data["pairs"], "pairs.html", "Loose leaf", "♦", {}),
         (data["clock"], "three-seconds-past.html", "Loose leaf", "◷", descriptions(data["clock"])),
@@ -169,7 +177,7 @@ def build():
             written = dt.date.fromisoformat(story["date"]).strftime("%d %B %Y").lstrip("0")
             template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
             leaves[leaf] = template.substitute(
-                title=title, author=esc(story["author"]), number=i, date=esc(story["date"]),
+                title=title, author=esc(story["author"]), number=f"{i:02}", date=esc(story["date"]),
                 written=esc(written), url=BASE + leaf, anchor=esc(e["id"]),
                 story="".join(f"<p>{esc(p)}</p>" for p in story["text"].split("\n\n")),
                 last_line=esc(story["last_line"]), **extras,

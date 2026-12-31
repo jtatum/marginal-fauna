@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>$title · Marginal Fauna</title>
+<meta name="description" content="A folding bookmark for The Margin Fox. Put your ear to the bottom of the glass.">
+<meta name="theme-color" content="#e2e7e0">
+<link rel="canonical" href="$url">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  * {box-sizing:border-box}
+  :root {--ink:#293c3b; --blue:#345d65; --rust:#9c492a; --trim:#bb9d71; --paper:#fff9e9}
+  body {margin:0; background:#e2e7e0; color:var(--ink); font:18px/1.34 'Iowan Old Style',Georgia,serif}
+  main {margin:auto; width:min(21em,100% - 24px); padding:1em 0; text-align:center; outline:none}
+  .face {
+    display:flex; align-items:center; flex-direction:column; justify-content:space-between;
+    background:var(--paper); min-height:41em; padding:1.7em 1.85em 1.5em; margin-bottom:.72em;
+    border:1px solid #b8ac91; box-shadow:0 4px 18px #393b2b20; outline:1px solid var(--trim); outline-offset:-.55em
+  }
+  .label,.author,footer,.turn,.print {
+    font:600 .62em/1.4 'Avenir Next',Arial,sans-serif; letter-spacing:.19em; text-transform:uppercase; color:var(--blue)
+  }
+  h1 {font:italic 2.12em/1.1 'Iowan Old Style',Georgia,serif; letter-spacing:-.045em; color:var(--rust); margin:.22em 0 0}
+  p {margin:.76em 0 0; text-wrap:pretty}
+  .front .words {text-align:left; width:100%}
+  .picture img {display:block; width:100%; height:auto}
+  .front .picture {width:90%; margin:.46em 0}
+  .author {letter-spacing:.14em; font-size:.56em}
+  .back {padding-top:2.2em; padding-bottom:2em}
+  .back .words {width:100%; margin:.5em 0}
+  .back p {margin:0 0 1.1em}
+  .back p:last-child {margin:0}
+  .small p:first-child,.small p:last-child {font-size:1.29em; font-style:italic}
+  .marks {width:6em}
+  .back .picture {width:108%}
+  .sound p:last-child {font-size:1.6em; color:var(--rust); font-style:italic; word-spacing:.15em; line-height:1}
+  .sound p:first-child {margin:0 0 .45em}
+  a {color:inherit; text-underline-offset:.24em; text-decoration-thickness:1px}
+  .label a {text-decoration:none; border-bottom:1px solid var(--trim)}
+  a:focus-visible {outline:3px solid #a35120; outline-offset:4px}
+  .turn {
+    display:inline-flex; align-items:center; text-transform:none; text-decoration:none; font-size:.9em;
+    letter-spacing:.03em; background:#294b4c; color:var(--paper); min-height:46px; padding:.5em 1.5em; border-radius:3em
+  }
+  .turn:hover {background:#1b393a}
+  footer {font-size:.65em; margin:1.3em auto .6em; letter-spacing:.04em; text-transform:none; font-weight:500}
+  .print {display:none}
+  @media screen {
+    main:not(:target) .back,main:not(:target) .again,main:target .front,main:target .over {display:none}
+  }
+  @media screen and (max-width:410px) {
+    body {font-size:17px}
+    main {padding:.7em 0}
+    .face {padding-inline:1.6em}
+  }
+  @media screen and (max-width:360px) {
+    .front p {text-wrap:balance}
+  }
+  @page {margin:12mm; size:portrait}
+  @media print {
+    html,body {background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+    main {width:144mm; margin:6mm auto; padding:0; font-size:11.5pt; line-height:1.3}
+    .turn,footer {display:none}
+    .print {display:block; margin:0 auto 6mm; font-size:9pt; text-transform:none; letter-spacing:.025em; font-weight:500}
+    .sheet {display:flex; position:relative; border:.2mm solid #777; width:144mm; height:210mm; break-inside:avoid}
+    .face {box-shadow:none; width:50%; flex:none; border:0; min-height:0; height:100%; margin:0; padding:9mm 7.3mm 8mm; outline-offset:-3mm}
+    .label a {border:0}
+    .sheet:after {content:""; position:absolute; inset:-3mm auto -3mm 50%; border-left:.25mm dashed #777}
+    .back {padding:13mm 4.2mm 11mm}
+    .back .words {padding-inline:3.8mm}
+    .front .words {font-size:11pt}
+    .face .picture {width:100%}
+    .author {font-size:7pt}
+  }
+</style>
+</head>
+<body id="start">
+<main id="overleaf" tabindex="-1">
+  <div class="print">Cut round the edge. Fold along the dotted line, pictures out. Keep at The Margin Fox.</div>
+  <div class="sheet">
+    <section class="face front" aria-label="Front">
+      <header>
+        <div class="label"><a href="index.html#$anchor">Marginal Fauna &nbsp; · &nbsp; $number</a></div>
+        <h1>$title</h1>
+      </header>
+      <div class="words">$story</div>
+      <a class="picture" href="#overleaf"><img src="assets/two-tumblers.svg" width="320" height="170" alt="$front_alt Turn the bookmark over."></a>
+      <div class="author">A bookmark by $author</div>
+    </section>
+    <section class="face back" aria-label="$title · Overleaf">
+      <svg viewBox="0 0 120 22" role="img" aria-label="Seventeen tally marks." class="marks" fill="none" stroke="#ae592f" stroke-linecap="round" stroke-width="1.65">
+        <path id="five" d="M6 4l1 14M13 3l-1 14M18 5l1 14M25 2l-1 16M3 17L28 5"/>
+        <use href="#five" x="35"/><use href="#five" x="70"/>
+        <path d="M108 4l1 14m7-15-1 14"/>
+      </svg>
+      <div class="words small">$voice</div>
+      <a class="picture" href="#start"><img src="assets/fox-cubs.svg" width="320" height="268" alt="$back_alt Back to the beginning."></a>
+      <div class="words sound"><p>$rims</p><p>$sound</p></div>
+      <div class="label"><a href="index.html#$anchor">The Margin Fox &nbsp; · &nbsp; $number</a></div>
+    </section>
+  </div>
+  <a class="turn over" href="#overleaf">Turn the bookmark over</a>
+  <a class="turn again" href="#start">Back to the beginning</a>
+  <footer>Print to make a folding bookmark.</footer>
+</main>
+</body>
+</html>

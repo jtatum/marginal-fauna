@@ -24,6 +24,8 @@ The Dot-to-Dot Starlings use `paper_action` set to `"join the dots"`. The SVG co
 
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
+[Two Tumblers](two-tumblers.html) is a folding bookmark for [The Margin Fox](index.html#margin-fox), specimen 02. The `bookmark` object holds the story. The final two paragraphs of `last_line` sit below the cubs. Print either side to get both faces on one sheet, then cut and fold with the pictures out.
+
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.
 
 [Pairs](pairs.html) follows specimen 52. The `pairs` object holds the story and its `last_line`. The four playing cards in `scripts/pairs.html.in` carry their original specimen numbers. Turn the last card on screen or print the complete story on one landscape sheet.

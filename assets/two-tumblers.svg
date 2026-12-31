@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="170" viewBox="0 0 320 170" role="img" aria-label="Two upturned tumblers stand on a leaf of the book. Their rims just touch. One glass has little blue boats on it." fill="none" stroke="#364746" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <g id="glass">
+  <path d="M-48 24Q-48 16 0 16T48 24L66 133Q66 144 0 144T-66 133Z" fill="#c5dddc" fill-opacity=".45"/>
+  <ellipse cy="24" rx="48" ry="8" fill="#c2d8d4"/>
+  <ellipse cy="24" rx="39" ry="4.4" fill="#fdf5df" stroke-width="1"/>
+  <path d="M-49 32C-38 44 39 44 49 32M-64 130C-51 118 50 118 64 130M-66 131C-64 144 63 142 65 131" stroke-width=".95"/>
+  <path d="M-38 39L-50 126M-32 44L-37 83M39 53L45 95" stroke="#fffdf3" stroke-width="5"/>
+  <path d="M41 40L52 124M45 39L50 76M-44 58L-53 120M-55 133l10 2m5 1 4 .5M-36 34l14 2m6 0h2" stroke-width="1" stroke="#466c71"/>
+ </g>
+ <g id="yacht" fill="#37647c" stroke="#37647c" stroke-width=".9">
+  <path d="M-17 0Q-2 2 18-1L11 6H-10ZM-2-25V-3H-14ZM2-20L13-4L2-3Z"/>
+  <path d="M-1-29v26M-1-29l-9 3 8 2" fill="#b45731" stroke="#b45731"/>
+  <path d="M-13 10q6-3 13 0t12 0m-29 4h6m5 0h12" fill="none"/>
+ </g>
+</defs>
+<path d="M5 130Q67 125 160 132Q215 127 315 130L308 149Q191 146 160 158Q110 147 13 150Z" fill="#fffaf0"/>
+<path d="M13 138Q124 137 160 151Q201 137 307 138M19 145q92-2 129 7m23 1q44-12 129-9m-140 7v6" stroke-width=".9"/>
+<use href="#glass" x="94"/><use href="#glass" x="226"/>
+<g transform="translate(226 87)"><use href="#yacht"/><use href="#yacht" transform="translate(-43 -6) skewY(12) scale(.49 .88)"/><use href="#yacht" transform="translate(43 -6) skewY(-12) scale(.49 .88)"/></g>
+<g stroke="#ae552d" stroke-width="1.3"><path d="M47 70q44 10 94 0M43 96q51 12 102 0" stroke-width="1"/>
+<path d="M93 78l1.8 5.6L101 84l-5 4 1.5 6-5-3.5-5 3.5 2-6-5-4 6-.4Z" fill="#be693d" stroke="none"/>
+<path d="M62 80l.6 9m-4-5 8 1m57-5-.6 9m4-5-8 1" /></g>
+</svg>
