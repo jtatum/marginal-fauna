@@ -20,6 +20,8 @@ The Dot-to-Dot Starlings use `paper_action` set to `"join the dots"`. The SVG co
 
 [The Chess-Book Rook](chess-book-rook.html) uses `paper_action` set to `"make a paper ring"`. The young rook flies from f7 to f3 and takes twenty minutes to move one foot. The printed ring uses the same bird. Keep his feet on the fold when adjusting the drawing.
 
+[The Diary Doe](diary-doe.html) uses `paper_action` set to `"keep"`. The plate shows June. The loose leaf brings December and January together. The first three paragraphs of the observation precede the crossing. The last four appear in time with the illustration. Printing gives the complete story on one sheet.
+
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.

@@ -102,25 +102,28 @@ def build():
         elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
             action = e.get("paper_action", "fold")
-            illustrated = ("cut", "join the dots", "spot the differences", "colour", "make a paper ring")
+            illustrated = ("cut", "join the dots", "spot the differences", "colour", "make a paper ring", "keep")
             assert action in ("fold", "roll", *illustrated), "Unknown paper action"
             if "card_back" in e:
                 assert e["card_back"].strip(), "Missing description of the back of the card"
             if action in illustrated or "card_back" in e:
                 words = {}
-                if action in ("colour", "make a paper ring"):
+                if action in ("colour", "make a paper ring", "keep"):
                     story = e["observation"].split("\n\n")
                     if action == "colour":
                         ending = story.pop()
                         assert story and ending, "The wash needs a final paragraph to reveal"
                         words["ending"] = esc(ending)
+                    elif e["id"] == "diary-doe":
+                        assert len(story) == 7, "The crossing needs three opening paragraphs and four timed lines"
+                        story, ending = story[:3], story[3:]
+                        words["ending"] = "".join(f"<p>{esc(p)}</p>" for p in ending)
                     words.update(
                         intro=esc(e["text"]).replace("\n\n", "<br>"),
                         story="\n".join(f"<p>{esc(p)}</p>" for p in story),
                         habitat=esc(e["habitat"]), caption=esc(e["status"]), author=esc(e["author"]),
                         written=dt.date.fromisoformat(e["date"]).strftime("%d %B %Y").lstrip("0"),
                     )
-                # Print and screen use the same drawing as the entry.
                 template = Template((ROOT / "scripts" / (leaf + ".in")).read_text())
                 leaves[leaf] = template.substitute(
                     title=esc(e["name"]), number=f"{i:02}", artist=esc(e["illustrator"]),

@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
     {
       "id": "comma-moth",
@@ -944,6 +944,21 @@
       "status": "Black to move. You to keep quite still.",
       "loose_leaf": true,
       "paper_action": "make a paper ring"
+    },
+    {
+      "id": "diary-doe",
+      "name": "The Diary Doe",
+      "author": "Rowan",
+      "date": "2026-12-31",
+      "image": "assets/diary-doe.svg",
+      "alt": "Two tawny ears tip out of the long grass growing through the ruled lines of Monday, 15 June. A little blue fly sits on the lower ear.",
+      "illustrator": "Rowan",
+      "habitat": "In the long grass about the middle of June",
+      "text": "For Christmas I had a diary with a whole page for every day.\n\nI got as far as the third of January.",
+      "observation": "At first I could only see one ear.\n\nThen a fly settled on the other.\n\nOn New Year’s Eve I laid the two diaries side by side, the old one open at the thirty-first of December and the new one at the first of January.\n\nThe doe cleared the ditch between them in one easy bound.\n\nI was just going to shut the old one.\n\n“Wait,” said my sister.\n\nThe little one had gone back as far as Boxing Day for a run at it.",
+      "status": "The other ear",
+      "loose_leaf": true,
+      "paper_action": "keep"
     }
   ],
   "endpaper": {
