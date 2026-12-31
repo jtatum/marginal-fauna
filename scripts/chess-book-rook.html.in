@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>$title · Marginal Fauna</title>
+<meta name="description" content="Take a turn at being the corner in Diagram 12, or print a rook to wear on your finger.">
+<link rel="canonical" href="$url">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+* {box-sizing:border-box}
+body {background:#ded4bc; color:#2e2821; font:clamp(17px,1.85vw,21px)/1.36 Baskerville,Georgia,serif; margin:0; padding:3vw 2vw}
+main {background:#fff9e9; margin:auto; max-width:1160px; display:grid; grid-template-columns:1fr 1fr; box-shadow:0 4px 22px #47331232,0 3px #fff9e9,0 4px #ad9266,0 7px #fff9e9}
+article,aside {text-align:center; padding:clamp(20px,3vw,45px)}
+article {background:linear-gradient(90deg,transparent 94%,#c9b99355 100%)}
+aside {background:linear-gradient(90deg,#a6987655,transparent 5%); display:flex; flex-direction:column; align-items:center; justify-content:center}
+h1 {font:normal clamp(32px,3.75vw,46px)/1.08 Baskerville,Georgia,serif; letter-spacing:-.033em; margin:.5em 0 .28em; text-wrap:balance}
+small,header {font:600 11px/1.55 'Avenir Next',system-ui,sans-serif; text-transform:uppercase; letter-spacing:.21em; color:#86462b}
+a {color:inherit; text-underline-offset:.29em}
+p {margin:.52em 0; text-wrap:pretty}
+.lead {font-style:italic; color:#435734; margin:.88em 0 1.18em; text-wrap:balance}
+.story {text-align:left; max-width:26em; margin:auto}
+.story p:last-child {margin-bottom:1.1em}
+svg,label {display:block; width:100%}
+label {cursor:pointer; -webkit-tap-highlight-color:transparent; touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none}
+.hint {display:block; font-size:.88em; font-style:italic; color:#814124; margin-top:.5em}
+.print-note {font-size:.78em; color:#545034; text-wrap:balance}
+input,.sr {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+input:focus-visible + label,a:focus-visible {outline:2px solid #9b3c24; outline-offset:3px}
+.paper,.again {display:none}
+@media screen {
+ .rook {pointer-events:none}
+ :is(input:checked + label,label:active) .target {opacity:0}
+ input:checked + label .first {display:none}
+ input:checked + label .again {display:inline}
+ :is(input:checked + label,label:active) .rook {transform:translateY(256px); animation:down 1.4s both}
+ :is(input:checked + label,label:active) .wing {transform-origin:0 -39px; animation:spread .36s ease-in-out 4}
+ /* Twenty minutes from landing, allowing for the flight. */
+ :is(input:checked + label,label:active) .foot {transform-origin:4px -19px; animation:step 1.3s 1201.4s forwards}
+ input:checked ~ .sr .arrival {display:inline}
+ .arrival {display:none}
+}
+@keyframes down {from {transform:none} 78% {transform:translateY(249px)} 89% {transform:translateY(258px)} to {transform:translateY(256px)}}
+@keyframes spread {50% {transform:rotate(-86deg) scale(1.23)}}
+@keyframes step {60% {transform:rotate(58deg) translateY(-4px)} to {transform:rotate(15deg) translate(-2px,-1px)}}
+@media (prefers-reduced-motion:reduce) {* {animation:none!important}}
+@media screen and (max-width:880px) {
+ body {padding:0; font-size:19px}
+ main {display:block; max-width:600px}
+ article,aside {background:none; padding:24px clamp(15px,5vw,30px)}
+ aside {border-top:1px solid #bfae89}
+}
+@page {margin:12mm; size:landscape}
+@media print {
+ * {print-color-adjust:exact; -webkit-print-color-adjust:exact}
+ body {padding:0; background:white; font-size:12pt}
+ main,aside,article {background:none; box-shadow:none}
+ article,aside {padding:0 4mm}
+ article {align-self:center}
+ h1 {font-size:26pt}
+ a {text-decoration:none}
+ .hint,input,.sr,.print-note {display:none}
+ label svg {width:105mm; margin:auto}
+ .paper {display:block; font-size:10.5pt; text-wrap:balance; max-width:110mm}
+ .paper svg {width:90mm; margin:1mm auto 0}
+}
+</style>
+</head>
+<body>
+<main>
+<article>
+<header><a href="index.html#$anchor">Marginal Fauna &nbsp; · &nbsp; $number</a></header>
+<h1>$title</h1>
+<p class="lead">$intro</p>
+<div class="story">
+$story
+</div>
+<small>$author &nbsp; · &nbsp; $written</small>
+</article>
+<aside aria-label="Diagram 12">
+<header>Diagram 12</header>
+<p>$habitat</p>
+<p class="sr" id="route">$alt</p>
+<input type="checkbox" id="corner" aria-label="Be the corner for the young rook" aria-describedby="route">
+<label for="corner">
+<span aria-hidden="true">
+$plate</span>
+$caption
+<span class="hint"><span class="first">Put a fingertip on the ring in the grass.</span><span class="again">Tap again to give him another go.</span></span>
+</label>
+<div class="sr" role="status"><span class="arrival">The young rook has flown down from the elm to perch on your finger at f3.</span></div>
+<p class="print-note">Print this page for a rook to wear on your finger.</p>
+<div class="paper">
+<p>Cut round the dotted line. Fold the rook up at his feet. Loop the strip loosely round a finger and tape the ends together.</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-label="Paper ring with a rook above the fold">
+  <path d="M8 104H472V152H8Z" fill="#fbf3d9"/>
+  <path d="M11 112H469M11 144H469" stroke="#427794" stroke-width="2"/>
+  <use href="#boat" x="135" y="127"/><use href="#boat" x="188" y="127"/>
+  <use href="#boat" x="292" y="127"/><use href="#boat" x="345" y="127"/>
+  <text x="240" y="135" fill="#224d7c" font-family="Georgia,serif" font-size="22" text-anchor="middle">$number</text>
+  <use href="#fledgling" x="240" y="97"/>
+  <path d="M8 104H210L177 78V38L210 7H265L307 62V84L270 104H472V152H8Z" stroke="#493823" stroke-width="2" stroke-dasharray="2 7"/>
+  <path d="M210 104H270" stroke="#493823" stroke-width="1.7"/>
+</svg>
+</div>
+</aside>
+</main>
+</body>
+</html>

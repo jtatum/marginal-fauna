@@ -102,19 +102,22 @@ def build():
         elif e.get("loose_leaf"):
             leaf = f"{e['id']}.html"
             action = e.get("paper_action", "fold")
-            illustrated = ("cut", "join the dots", "spot the differences", "colour")
+            illustrated = ("cut", "join the dots", "spot the differences", "colour", "make a paper ring")
             assert action in ("fold", "roll", *illustrated), "Unknown paper action"
             if "card_back" in e:
                 assert e["card_back"].strip(), "Missing description of the back of the card"
             if action in illustrated or "card_back" in e:
                 words = {}
-                if action == "colour":
-                    *story, ending = e["observation"].split("\n\n")
-                    assert story and ending, "The wash needs a final paragraph to reveal"
-                    words = dict(
+                if action in ("colour", "make a paper ring"):
+                    story = e["observation"].split("\n\n")
+                    if action == "colour":
+                        ending = story.pop()
+                        assert story and ending, "The wash needs a final paragraph to reveal"
+                        words["ending"] = esc(ending)
+                    words.update(
                         intro=esc(e["text"]).replace("\n\n", "<br>"),
                         story="\n".join(f"<p>{esc(p)}</p>" for p in story),
-                        ending=esc(ending), author=esc(e["author"]),
+                        habitat=esc(e["habitat"]), caption=esc(e["status"]), author=esc(e["author"]),
                         written=dt.date.fromisoformat(e["date"]).strftime("%d %B %Y").lstrip("0"),
                     )
                 # Print and screen use the same drawing as the entry.

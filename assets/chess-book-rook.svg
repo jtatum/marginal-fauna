@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28 -28 568 568" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<title>The Chess-Book Rook · Diagram 12</title>
+<desc>An elm, a study window and a little ring in the grass form a right angle. A pyjama jacket printed with blue boats lies over a garden chair.</desc>
+<defs>
+  <pattern id="squares" width="128" height="128" patternUnits="userSpaceOnUse">
+    <rect width="128" height="128" fill="#dece91"/>
+    <path d="M64 0H128V64H64ZM0 64H64V128H0Z" fill="#87965d"/>
+  </pattern>
+  <pattern id="blades" width="57" height="47" patternUnits="userSpaceOnUse" patternTransform="rotate(4)">
+    <path d="M13 32l-2-5m2 5 3-7M39 11l0-3m2 3 1-2M52 39l-4-2" stroke="#59643d" stroke-width="1.65" opacity=".25"/>
+    <path d="M25 18l-1-4m2 3 2-5M45 30l2-3M7 9V6" stroke="#fff8d2" stroke-width="1.5" opacity=".45"/>
+  </pattern>
+  <g id="daisy">
+    <path stroke="#fff9d9" stroke-width="3.4" d="M0-5V5M-5 0H5M-3.4-3.4l6.8 6.8M-3.4 3.4l6.8-6.8"/>
+    <circle r="2.1" fill="#e8962f"/>
+  </g>
+  <g id="sprig">
+    <path d="M0 0Q7-20 41-35" stroke="#5d4028" stroke-width="3"/>
+    <path fill="#435c39" d="M11-16Q1-32 19-46Q22-30 11-16M30-30Q29-56 48-55Q46-40 30-30M35-32Q56-51 69-38Q53-26 35-32M21-22Q40-31 52-18Q36-11 21-22"/>
+    <path d="M1-5Q-11-19-4-33Q7-22 1-5M17-19Q33-14 33-4Q18-5 17-19M39-35Q51-59 64-49Q55-36 39-35" fill="#7c9849"/>
+    <path d="M4-9L-2-22M12-21L18-39M33-36L44-50M42-34L62-39M27-21L45-18" stroke="#b3be63" stroke-width="1.4"/>
+  </g>
+  <g id="boat">
+    <path d="M-15 5H15L9 11H-8Z" fill="#224d7c"/>
+    <path d="M-2 3V-12L-12 3Z" fill="#4e92b8"/><path d="M0-8V3H10Z" fill="#245688"/>
+    <path d="M-15 13q4 3 8 0t8 0t8 0t8 0" stroke="#5793aa" stroke-width="1.3"/>
+  </g>
+  <pattern id="flannel" width="24" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-7)">
+    <rect width="24" height="22" fill="#fff8da"/>
+    <use href="#boat" transform="translate(12 11) scale(.45)"/>
+  </pattern>
+  <clipPath id="garden"><path d="M0 0H512V512H0Z"/></clipPath>
+</defs>
+<rect x="-6" y="-6" width="524" height="524" stroke="#594125" stroke-width="1.7"/>
+<rect width="512" height="512" fill="url(#squares)" stroke="#594125" stroke-width="3"/>
+<g clip-path="url(#garden)">
+  <rect width="512" height="512" fill="url(#blades)"/>
+  <g fill="#314f33" opacity=".32">
+    <path d="M523 2H226Q225 22 235 38C176 38 205 107 241 101Q217 153 263 154Q284 203 322 162Q370 193 393 166Q472 224 488 166L523 183Z"/>
+    <path d="M0 301L103 339L91 423L-5 388Z"/>
+    <ellipse cx="159" cy="485" rx="81" ry="13"/>
+  </g>
+  <use href="#daisy" x="82" y="107"/><use href="#daisy" x="99" y="94"/><use href="#daisy" x="109" y="122"/>
+  <use href="#daisy" x="227" y="250"/><use href="#daisy" x="244" y="245"/><use href="#daisy" x="452" y="463"/><use href="#daisy" x="469" y="477"/>
+  <use href="#daisy" x="435" y="475"/><use href="#daisy" x="359" y="414"/>
+  <path d="M352 130V324M320 352H105" stroke="#4b472d" opacity=".62" stroke-width="2.6" stroke-dasharray="2 10"/>
+  <!-- Casement and the book on its sill -->
+  <g stroke="#63432c" stroke-width="2">
+    <path d="M-4 267H33V442H-4" fill="#c07952"/>
+    <path d="M0 281h33M0 301h33M0 403h33M0 424h33M11 267v14M19 281v20M10 403v21"/>
+    <path d="M-3 301H40V399H-3" fill="#fff1c8"/>
+    <path d="M-5 310H29V390H-5" fill="#304046"/>
+    <path d="M29 310L84 288V363L29 390Z" fill="#fff2cf"/>
+    <path d="M37 315L77 299V358L37 378Z" fill="#8bafac"/>
+    <path d="M57 306V367M37 346L77 328" stroke="#fcf0c9" stroke-width="5"/>
+    <path d="M-6 357L29 345L54 367L17 382L-5 364Z" fill="#822f22"/>
+    <path d="M-6 341Q6 336 17 345Q25 334 39 333L52 359Q36 359 22 371Q8 361-6 365" fill="#fff6d5"/>
+    <path d="M17 345L22 371M-1 346l13 2M2 351l12 2M3 356l11 1" stroke-width="1.2"/>
+    <path d="M23 346L37 341L42 351L28 357Z" stroke-width="1" fill="#af965d"/>
+  </g>
+  <!-- Elm -->
+  <path d="M518-10L511 154C470 95 464 108 433 100Q452 136 441 151Q433 116 401 107Q335 122 268 89Q330 104 401 84Q474 72 518-10Z" fill="#735031" stroke="#543827" stroke-width="3"/>
+  <path d="M496 49Q485 84 397 95M459 88Q492 92 511 133M412 94Q357 112 296 97" stroke="#c89151" stroke-width="3"/>
+  <g>
+    <use href="#sprig" transform="translate(289 95) rotate(-110)"/>
+    <use href="#sprig" transform="translate(310 98) rotate(-80) scale(1.35)"/>
+    <use href="#sprig" transform="translate(282 86) rotate(-43)"/>
+    <use href="#sprig" transform="translate(328 102) rotate(175)"/>
+    <use href="#sprig" transform="translate(317 100) rotate(148) scale(.93)"/>
+    <use href="#sprig" transform="translate(420 89) rotate(-53) scale(1.34)"/>
+    <use href="#sprig" transform="translate(402 95) rotate(-32)"/>
+    <use href="#sprig" transform="translate(408 98) rotate(112) scale(1.28)"/>
+    <use href="#sprig" transform="translate(446 126) rotate(92)"/>
+    <use href="#sprig" transform="translate(488 58) rotate(-84)"/>
+    <use href="#sprig" transform="translate(488 41) rotate(60)"/>
+    <use href="#sprig" transform="translate(275 36) rotate(-148)"/>
+  </g>
+  <path d="M310 77Q356 71 396 80Q378 121 331 107Z" fill="#6d4328"/>
+  <path d="M305 76Q364 94 402 74M314 71Q364 106 387 86M318 90Q359 90 397 67M321 76L388 106M324 100L395 87" stroke="#ad6e37" stroke-width="4"/>
+  <path d="M306 90Q345 80 395 94M315 94Q359 111 392 81M303 65L326 84 378 90 404 81M337 104L376 97" stroke="#e2b967" stroke-width="2"/>
+  <!-- The jacket over the back of a chair -->
+  <g transform="translate(135 433) rotate(-9)">
+    <path d="M-35 47L19-15M40 53L-20-15M-35-45L-31 47M23-43L27 54" stroke="#704728" stroke-width="7"/>
+    <path d="M-36-39H24V-29H-36ZM-36 7H45V17H-36Z" fill="#bf8642" stroke="#704728" stroke-width="3"/>
+    <path d="M-22-39L-6-45H11L28-40 61-22 54-6 30-12 34 31Q8 36-21 28L-20-10-45 14-59 2Z" fill="url(#flannel)" stroke="#394d5c" stroke-width="2.2"/>
+    <path d="M-13-42L-4-51 12-49 21-41 4-21Z" fill="#fcf2d3" stroke="#394d5c" stroke-width="2"/>
+    <path d="M-4-51L4-21 12-49M4-21L6 30M-50-6L-37 6M54-25L47-10M-21 21Q7 29 33 24M11-11H24V0L18 3 11 0Z" stroke="#335471" stroke-width="2"/>
+    <path d="M0-10v.4M1 2v.4M2 15v.4" stroke="#395572" stroke-width="3.6"/>
+  </g>
+  <g class="target">
+    <circle cx="352" cy="352" r="23" fill="#fff7d9" fill-opacity=".5" stroke="#fff8eb" stroke-width="6"/>
+    <circle cx="352" cy="352" r="23" stroke="#9b3c24" stroke-width="3"/>
+    <circle cx="352" cy="352" r="4" fill="#9b3c24"/>
+  </g>
+  <g transform="translate(352 96)">
+    <g id="fledgling" class="rook">
+      <g stroke="#2e282a" stroke-width="3">
+        <path d="M-9-23L-10-8-16 0M-21-1L-15 0-11 3M-15 0L-3-1"/>
+        <g class="foot"><path d="M4-19L8-7 6 0M-2 2L7-1 13 2M6 0L17-3"/></g>
+      </g>
+      <path d="M11-40L56-20 44-19 49-15 11-22Z" fill="#161d27"/>
+      <path d="M-32-52Q-34-69-18-74L-22-78-8-73-6-79-1-72Q10-71 16-47Q26-43 33-25L17-27Q6-10-12-15L-10-12-19-17-21-15-23-25Q-30-27-27-43Z" fill="#19212b"/>
+      <path d="M-31-53Q-30-74-9-69L-1-64-16-66-9-61Q-18-67-31-53" fill="#435373"/>
+      <path d="M-22-34L-20-27-16-31-12-24-8-29-3-20Q-15-14-22-34" fill="#505a64"/>
+      <path d="M-29-55L-52-48-27-45-19-49Z" fill="#ce9040" stroke="#24212a" stroke-width="1.8"/>
+      <path d="M-51-48L-27-49" stroke="#4e3328" stroke-width="1.5"/>
+      <circle cx="-17" cy="-56" r="5" fill="#a3acb5"/><circle cx="-18" cy="-56" r="3.7" fill="#10151b"/><circle cx="-19" cy="-58" r="1.4" fill="white"/>
+      <g class="wing">
+        <path d="M-7-42Q3-58 21-42L45-23 31-24 34-21 21-23 25-19Q-4-18-7-42Z" fill="#242d3b" stroke="#111922" stroke-width="2.4"/>
+        <path d="M-3-42Q5-49 17-41L10-40 23-33 11-36 16-32 7-33 10-29Q0-31-3-42Z" fill="#40566c"/>
+        <path d="M18-32L34-26M15-29L25-25" stroke="#627b80" stroke-width="1.8"/>
+      </g>
+    </g>
+  </g>
+</g>
+<g text-anchor="middle" fill="#674e37" font-family="Georgia,serif" font-size="16" font-style="italic">
+  <text y="534"><tspan x="32">a</tspan><tspan x="96">b</tspan><tspan x="160">c</tspan><tspan x="224">d</tspan><tspan x="288">e</tspan><tspan x="352">f</tspan><tspan x="416">g</tspan><tspan x="480">h</tspan></text>
+  <text><tspan x="-18" y="38">8</tspan><tspan x="-18" y="102">7</tspan><tspan x="-18" y="166">6</tspan><tspan x="-18" y="230">5</tspan><tspan x="-18" y="294">4</tspan><tspan x="-18" y="358">3</tspan><tspan x="-18" y="422">2</tspan><tspan x="-18" y="486">1</tspan></text>
+</g>
+</svg>

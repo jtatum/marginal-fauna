@@ -929,6 +929,21 @@
       "status": "The short white crayon",
       "loose_leaf": true,
       "paper_action": "colour"
+    },
+    {
+      "id": "chess-book-rook",
+      "name": "The Chess-Book Rook",
+      "author": "Rowan",
+      "date": "2026-12-30",
+      "image": "assets/chess-book-rook.svg",
+      "alt": "A young rook in an elm on f7 looks down at a ring in the grass on f3, in line with the open study window on a3. A pyjama jacket printed with little blue boats hangs over a garden chair.",
+      "illustrator": "Rowan",
+      "habitat": "On the lawn between the study window and the elm",
+      "text": "A rook can fly as far as he likes in a straight line.\n\nTo turn a corner he has to put his feet down.",
+      "observation": "All through April my sister and I took it in turns to be the corner.\n\nYou stood on the lawn with one arm out. He came out of Diagram 12 with a twig in his beak, flew straight through the open window, turned on your wrist and went on to the elm.\n\nYou hardly felt him.\n\nThe young ones left the nest while I was in the bath.\n\n“CORNER!” yelled my sister.\n\nBy the time I got there in my towel she had one on each arm.\n\nThe third one landed on me.\n\nIt took him twenty minutes to move one foot.\n\nDad brought my pyjamas out.\n\nWe managed the bottoms.",
+      "status": "Black to move. You to keep quite still.",
+      "loose_leaf": true,
+      "paper_action": "make a paper ring"
     }
   ],
   "endpaper": {
