@@ -22,6 +22,8 @@ The Dot-to-Dot Starlings use `paper_action` set to `"join the dots"`. The SVG co
 
 [The Diary Doe](diary-doe.html) uses `paper_action` set to `"keep"`. The plate shows June. The loose leaf brings December and January together. The first three paragraphs of the observation precede the crossing. The last four appear in time with the illustration. Printing gives the complete story on one sheet.
 
+[The Page-Number Tadpoles](page-number-tadpoles.html) belong at specimen 66. On screen the guide stops at the first paragraph of the observation. Turning the book reveals the next three. The slower second turn gives the last line. Both passes use the same keyframes. Print and reduced motion show the pond at the start, on end and upside down.
+
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
 [Two Tumblers](two-tumblers.html) is a folding bookmark for [The Margin Fox](index.html#margin-fox), specimen 02. The `bookmark` object holds the story. The final two paragraphs of `last_line` sit below the cubs. Print either side to get both faces on one sheet, then cut and fold with the pictures out.

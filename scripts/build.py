@@ -89,7 +89,11 @@ def build():
             body = f'<p class="original">{original}</p><p class="habitat"><strong>Where to look</strong>{esc(e["habitat"])}</p>'
             plain_body = [plain_text, f"Where to look: {e['habitat']}"]
             if e.get("observation"):
-                body += f'<p class="observation">{esc(e["observation"])}</p>'
+                observation = esc(e["observation"])
+                if e["id"] == "page-number-tadpoles":
+                    opening, rest = observation.split("\n\n", 1)
+                    observation = f'{opening}<span class="overleaf">\n\n{rest}</span>'
+                body += f'<p class="observation">{observation}</p>'
                 plain_body.append(f"Field observation: {e['observation']}")
         if "postcard" in e:
             card = e["postcard"]
@@ -126,6 +130,14 @@ def build():
                         assert len(story) == 7, "The crossing needs three opening paragraphs and four timed lines"
                         story, ending = story[:3], story[3:]
                         words["ending"] = "".join(f"<p>{esc(p)}</p>" for p in ending)
+                    elif e["id"] == "page-number-tadpoles":
+                        assert i == 66 and len(story) == 5, "Check the two sixes and the two turns"
+                        words["heading"] = esc(e["name"]).replace("Page-Number", "<span>Page-Number</span>")
+                        lead = "\n".join(f"<p>{esc(p)}</p>" for p in e["text"].split("\n\n"))
+                        words["lead"] = lead.replace("Pond Life", "<cite>Pond Life</cite>")
+                        words["opening"] = esc(story.pop(0))
+                        words["ending"] = esc(story.pop())
+                        words["date"] = esc(e["date"])
                     words.update(
                         intro=esc(e["text"]).replace("\n\n", "<br>"),
                         story="\n".join(f"<p>{esc(p)}</p>" for p in story),
@@ -140,7 +152,10 @@ def build():
                 )
             else:
                 assert (ROOT / leaf).is_file(), "Missing loose leaf"
-            body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and {action}</p>'
+            if e["id"] == "page-number-tadpoles":
+                body += f'<p class="habitat turn-book"><a href="{esc(leaf)}">Open the loose leaf</a> · Turn the book twice or print all three views</p>'
+            else:
+                body += f'<p class="habitat"><a href="{esc(leaf)}">Open the loose leaf</a> · Try it on screen or print and {action}</p>'
             plain_body.append(f"Loose leaf to print and {action}: {BASE}{leaf}")
         recording = ""
         if "recording" in e:

@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>The Page-Number Tadpoles · Marginal Fauna</title>
+<meta name="description" content="Two sixes, two nines and one little hind leg. Turn the page number in Pond Life, then try it again slowly.">
+<meta name="theme-color" content="#faf5e5">
+<link rel="canonical" href="https://jtatum.github.io/marginal-fauna/page-number-tadpoles.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+ *{box-sizing:border-box}
+ :root{--ink:#193b38;--paper:#faf5e5;--line:#b8b596;--reed:#52634b;--rust:#9b4226}
+ body{margin:0 auto;padding:1.2em clamp(18px,5vw,74px);max-width:1250px;background:var(--paper);color:var(--ink);font:clamp(18px,1.65vw,22px)/1.4 'Iowan Old Style',Palatino,Georgia,serif}
+ header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8em 2em;align-items:baseline}
+ header{border-bottom:1px solid var(--line);padding-bottom:.7em}
+ header em{font-size:1.15em}
+ header span,h2,.actions,footer,.ordinal{font:600 12px/1.5 'Avenir Next',Arial,sans-serif;color:var(--reed);text-transform:uppercase;letter-spacing:.14em}
+ .ordinal{color:var(--rust)}
+ h1{color:var(--ink);font-size:min(4.8vw,62px);font-weight:400;line-height:.97;letter-spacing:-.045em;margin:.26em 0 .43em;text-wrap:balance}
+ h1 span{white-space:nowrap}
+ h2{margin:0 0 .95em;color:var(--rust)}
+ p{margin:0 0 .72em;text-wrap:pretty}
+ p:last-child{margin:0}
+ .answer p{font-style:italic;color:var(--rust);font-size:1.08em}
+ .answer,.field{margin-top:.72em}
+ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:auto 1fr;gap:1.25em 4%;margin:1.4em auto}
+ .watch{grid-column:2;grid-row:1 / 3;align-self:start}
+ .notes{border-top:1px solid var(--line);padding-top:1.1em}
+ figure{margin:0;text-align:center}
+ #again,#turn{outline:none;scroll-margin:1em}
+ .dish,.stills svg{width:100%;height:auto;display:block}
+ .plate{max-width:540px;width:100%;margin:auto}
+ .stills{display:none}
+ figcaption{font:italic .84em/1.3 Georgia,serif;color:var(--reed);margin:0 0 1.1em}
+ .actions{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;text-transform:none;font-size:15px;letter-spacing:.01em}
+ a{color:inherit;text-underline-offset:.22em}
+ .actions a{display:inline-flex;align-items:center;justify-content:center;padding:.72em 1.24em;min-height:46px;border-radius:3em;background:var(--ink);color:var(--paper);text-decoration:none}
+ a:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+ .actions a:hover{background:#304e39}
+ .actions a.reset{color:var(--ink);background:none;text-decoration:underline;text-underline-offset:4px}
+ .actions a span{font-size:1.3em;line-height:1;padding-right:.55em}
+ footer{border-top:1px solid var(--line);padding:1em 0 .3em;letter-spacing:.05em;text-transform:none;font-weight:500}
+ @media screen and (prefers-reduced-motion:no-preference) {
+   #turn:target .begin,#again:target .begin,#again:target .repeat,#turn:not(:target) #again:not(:target) .repeat,#turn:not(:target) #again:not(:target) .reset{display:none}
+   #turn:not(:target):not(:has(:target)) + .notes .field,#turn:not(:has(:target)) + .notes .answer{display:none}
+   /* A fresh group restarts the same strokes at half speed. */
+   #again:target .ordinary{display:none}
+   #again:target .slow{display:inline}
+   #turn:target{--duration:4.2s}
+   #again:target{--duration:8.4s}
+   .move{animation-duration:var(--duration,0s);animation-timing-function:linear;animation-fill-mode:both}
+   .wave,.flick{transform-origin:-32px -12px}
+   .ring{opacity:0;transform-origin:7px -11px}
+   :target:is(#turn,#again) .ring{animation-name:wake}
+   @keyframes wake{
+    0%,55%{transform:scale(.15);opacity:0}
+    60%{opacity:.75}
+    78%,100%{transform:scale(1);opacity:0}
+   }
+   .kick{transform-origin:-31px 14px}
+   #turn:target + .notes .field{animation:appear .4s 3.6s both}
+   #turn:has(:target) + .notes .answer{animation:appear .4s 7.2s both}
+   @keyframes appear{from{opacity:0;visibility:hidden}to{opacity:1;visibility:visible}}
+  :target:is(#turn,#again) .page {animation-name:page}
+  @keyframes page {
+   0% {transform:rotate(0deg)}
+   6% {transform:rotate(1deg)}
+   18% {transform:rotate(30deg)}
+   32% {transform:rotate(79deg)}
+   40% {transform:rotate(90deg)}
+   56% {transform:rotate(90deg)}
+   66% {transform:rotate(102deg)}
+   86% {transform:rotate(169deg)}
+   96% {transform:rotate(180deg)}
+   100% {transform:rotate(180deg)}
+  }
+  :target:is(#turn,#again) .first {animation-name:first}
+  @keyframes first {
+   0% {transform:translate(-61px,42px) rotate(0deg)}
+   6% {transform:translate(-62px,41px) rotate(2deg)}
+   17% {transform:translate(-96px,12px) rotate(42deg)}
+   23% {transform:translate(-92px,0px) rotate(76deg)}
+   29% {transform:translate(-60px,6px) rotate(116deg)}
+   36% {transform:translate(-37px,31px) rotate(150deg)}
+   40% {transform:translate(-34px,37px) rotate(155deg)}
+   53% {transform:translate(-34px,37px) rotate(155deg)}
+   56% {transform:translate(-34px,37px) rotate(155deg)}
+   62% {transform:translate(-72px,54px) rotate(153deg)}
+   69% {transform:translate(-77px,36px) rotate(186deg)}
+   77% {transform:translate(-71px,10px) rotate(217deg)}
+   90% {transform:translate(-67px,-39px) rotate(196deg)}
+   96% {transform:translate(-61px,-42px) rotate(180deg)}
+   100% {transform:translate(-61px,-42px) rotate(180deg)}
+  }
+  :target:is(#turn,#again) .second {animation-name:second}
+  @keyframes second {
+   0% {transform:translate(61px,42px) rotate(0deg)}
+   6% {transform:translate(63px,42px) rotate(1deg)}
+   17% {transform:translate(94px,20px) rotate(16deg)}
+   24% {transform:translate(93px,-5px) rotate(15deg)}
+   31% {transform:translate(75px,-29px) rotate(4deg)}
+   36% {transform:translate(65px,-51px) rotate(-3deg)}
+   39% {transform:translate(66px,-52px) rotate(-4deg)}
+   43% {transform:translate(59px,-49px) rotate(-4deg)}
+   50% {transform:translate(33px,-37px) rotate(0deg)}
+   56% {transform:translate(33px,-37px) rotate(0deg)}
+   64% {transform:translate(56px,-42px) rotate(7deg)}
+   69% {transform:translate(61px,-36px) rotate(42deg)}
+   77% {transform:translate(72px,-22px) rotate(109deg)}
+   85% {transform:translate(70px,-26px) rotate(163deg)}
+   96% {transform:translate(61px,-42px) rotate(180deg)}
+   100% {transform:translate(61px,-42px) rotate(180deg)}
+  }
+  :target:is(#turn,#again) .kick {animation-name:kick}
+  @keyframes kick {
+   0% {transform:rotate(0deg)}
+   18% {transform:rotate(-5deg)}
+   31% {transform:rotate(9deg)}
+   39% {transform:rotate(0deg)}
+   52% {transform:rotate(0deg)}
+   55% {transform:translate(-1px,1px) rotate(2deg)}
+   60% {transform:translate(2px,-4px) rotate(9deg)}
+   80% {transform:rotate(-3deg)}
+   95% {transform:rotate(0deg)}
+   100% {transform:rotate(0deg)}
+  }
+  :target:is(#turn,#again) .wave {animation-name:wave}
+  @keyframes wave {
+   0% {transform:rotate(0deg)}
+   10% {transform:rotate(-6deg)}
+   21% {transform:rotate(6deg)}
+   31% {transform:rotate(-7deg)}
+   40% {transform:rotate(3deg)}
+   54% {transform:rotate(-3deg)}
+   60% {transform:rotate(14deg)}
+   67% {transform:rotate(-11deg)}
+   73% {transform:rotate(12deg)}
+   82% {transform:rotate(-6deg)}
+   93% {transform:rotate(4deg)}
+   100% {transform:rotate(0deg)}
+  }
+  :target:is(#turn,#again) .flick {animation-name:flick}
+  @keyframes flick {
+   0% {transform:rotate(0deg)}
+   16% {transform:rotate(6deg)}
+   23% {transform:rotate(-4deg)}
+   31% {transform:rotate(5deg)}
+   39% {transform:rotate(-5deg)}
+   44% {transform:rotate(7deg)}
+   49% {transform:rotate(-6deg)}
+   56% {transform:rotate(2deg)}
+   68% {transform:rotate(-13deg)}
+   82% {transform:rotate(9deg)}
+   90% {transform:rotate(-6deg)}
+   97% {transform:rotate(0deg)}
+   100% {transform:rotate(0deg)}
+  }
+ }
+ @media screen and (max-width:780px){
+  header span{font-size:10px}
+  main{display:block;max-width:30em;margin:1.5em auto}
+  .watch{margin:1em auto 1.5em}
+  .plate{max-width:min(450px,71vh)}
+  .actions{font-size:14px}
+  h1{font-size:clamp(30px,10.5vw,53px)}
+  footer{font-size:11px}
+ }
+ @media print,(prefers-reduced-motion:reduce){
+  /* Keep the pond's paint server available to all three stills. */
+  .dish{position:absolute;width:0;height:0;overflow:hidden}
+  .actions{display:none}
+  .plate{max-width:none}
+  .stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  main{display:block;margin:1em auto;max-width:39em}
+  .watch{margin:1em 0}
+ }
+ @media screen and (prefers-reduced-motion:reduce) and (max-width:540px){
+   .stills{display:block;max-width:290px;margin:auto}
+ }
+ @page{size:portrait;margin:15mm}
+ @media print{
+   body{background:white;padding:0;font-size:13pt;line-height:1.3;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+   main{max-width:165mm}
+   h1{font-size:31pt}
+   h2,header span,.ordinal,footer{font-size:8.5pt}
+   p{margin-bottom:.55em}
+   .watch{margin:.7em 0}
+   footer a{display:none}
+   header a{text-decoration:none}
+ }
+</style>
+</head>
+<body id="start">
+<header><em><a href="index.html#page-number-tadpoles">Marginal Fauna</a></em><span>Notes from the pond</span></header>
+<main>
+ <div class="intro">
+  <div class="ordinal">Fig. 66</div>
+  <h1>The <span>Page-Number</span> Tadpoles</h1>
+  <p>At the foot of page 66 in my copy of <cite>Pond Life</cite> the two sixes are tadpoles.</p>
+<p>If I turn the book upside down, of course it says 99.</p>
+<p>What I can’t make out is how the one with the little hind leg comes to be on the left again.</p>
+ </div>
+ <div id="turn" class="watch" tabindex="-1">
+  <figure id="again" tabindex="-1">
+   <div class="plate">
+    <svg class="dish" role="img" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg">
+ <title>The Page-Number Tadpoles</title>
+ <desc>Two dark tadpoles curl into the number 66 between sprigs of duckweed. A little gold hind leg sticks out of the six on the left.</desc>
+ <defs>
+  <radialGradient id="wash" cx=".46" cy=".45" r=".54">
+   <stop offset="0" stop-color="#fff9dc"/>
+   <stop offset=".69" stop-color="#edf1cf"/>
+   <stop offset="1" stop-color="#bfd9c3"/>
+  </radialGradient>
+  <g id="reed" stroke="#355d50" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-5 66 Q-18 0 0-50M-9 39Q-11 5 -32-17M17 56Q10 0-6-18M7 58Q-1-9 13-32" fill="none"/>
+   <path d="M-10 17Q-58-30-29-35Q-9-38-10 17" fill="#799e6d"/>
+   <path d="M-2-45Q-16-86 13-84C34-79 22-55-2-45" fill="#739558"/>
+   <path d="M-1-45C-11-59-46-61-40-39S-7-28-1-45" fill="#a1b56f"/>
+   <path d="M12-30Q10-73 34-63Q51-48 12-30" fill="#adb762"/>
+   <path d="M6-14Q20-40 39-29C55-11 27 4 6-14" fill="#719760"/>
+   <path d="M-4-42Q-25-51-34-42M1-50Q3-68 14-76M16-36Q17-48 29-56M-13 12Q-17-14-30-28M11-15Q21-22 34-20" fill="none" stroke="#e4e4a6"/>
+   <path d="M-17-39l-5 5m-7-6-3 4M6-61l6-5m0 5 4-5M-18-15l-4-8M31-15l4-1M-12 52q-4 11-11 15m13-7 1 12m23-35 6 7" fill="none" stroke-width="1"/>
+  </g>
+  <g id="pool" stroke-linecap="round">
+   <circle r="238" fill="#fbf7e7" stroke="#7c835e" stroke-width="1.3"/>
+   <circle r="232" fill="none" stroke="#9f9866" stroke-dasharray="1 7" stroke-width="2"/>
+   <circle r="218" fill="url(#wash)" stroke="#476f65" stroke-width="2"/>
+   <circle r="212" fill="none" stroke="#779f86" stroke-width="1"/>
+   <path d="M-107-152H107M-72-157H72M-99 161H99M-83 166H83" stroke="#688673" fill="none" stroke-width="1.3"/>
+   <text y="-171" text-anchor="middle" font-size="18" letter-spacing="5" fill="#2d5044" font-family="Georgia,serif">POND LIFE</text>
+   <g fill="none" stroke="#6e9e8f" stroke-width="1.15">
+    <path d="M-166-95h12m6 0h22m13-16h-18m-28-2h14m25 29h18M119 108h43m-74 11h25m5 0h8m-3 6h23M-147 106h22m-18 4h11m-3 15h28m12 0h8m-44 5h12M112-118h26m-8 5h11m-8 21h29m-56 5h14"/>
+    <path d="M-67-116h21m-11 6h16M18 121h46m-27 6h12M-101 10h-32m10-6h-14M12-84h27m79 90h21m-31 7h15"/>
+    <g fill="#ecf4d5">
+     <circle cx="-121" cy="-45" r="4"/><circle cx="-128" cy="-62" r="2"/><circle cx="133" cy="78" r="5"/><circle cx="142" cy="60" r="2.5"/><circle cx="148" cy="48" r="1.7"/>
+     <circle cx="79" cy="-126" r="3.2"/><circle cx="-47" cy="127" r="4"/><circle cx="-38" cy="113" r="2.5"/>
+    </g>
+   </g>
+   <use href="#reed" transform="translate(-171 -2) rotate(-12) scale(.92)"/>
+   <use href="#reed" transform="translate(174 -9) rotate(19) scale(-.85 .85)"/>
+   <g stroke="#53785f" fill="#a7542d" stroke-linejoin="round">
+    <path d="M-7 159L0 153L7 159L0 165Z" stroke="#fbf3d7" stroke-width="2.4"/>
+    <path d="M-39 180Q-21 174 0 190Q18 175 39 180L35 189Q21 186 0 195Q-21 186-34 189Z" fill="#fff9df"/>
+    <path d="M-31 184Q-18 182 0 191Q19 182 31 184M0 191v4" fill="none"/>
+   </g>
+  </g>
+  <g id="tail" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-38 0C-45-46-12-108 39-123C44-125 48-121 40-116C7-95-17-65-16-19" fill="#183a39" stroke="#143431" stroke-width="2.5"/>
+   <path d="M-37-15Q-38-77 31-119Q-30-92-41-39Z" fill="#426456"/>
+   <path d="M-19-30Q-15-84 40-116Q-2-83-8-22" fill="#799574" fill-opacity=".75" stroke="#36594f" stroke-width="1.3"/>
+   <path d="M-29-39Q-19-88 29-114M-10-61l3-2m2-5 4-3m0-6 6-3M-28-64l6-12m7-8 8-9" fill="none" stroke="#baca97" stroke-width="1.25"/>
+  </g>
+  <g id="head" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-39-11C-32-27-18-38 1-39C26-40 42-20 40 1C40 28 18 40-4 39C-31 38-40 17-39-11" fill="#183a39"/>
+   <path d="M-39 0C-38 21-28 40-3 40C21 41 40 26 40 2C42-19 26-40 2-39Q-14-39-24-29" fill="none" stroke="#102e30" stroke-width="2.2"/>
+   <path d="M-12-21C8-31 20-22 20 0C21 22 9 33-8 27C-26 20-25-12-12-21Z" fill="#ecf0cc" stroke="#143332" stroke-width="2.4"/>
+   <path d="M-17-10Q-4-34 12-14Q-1-24-17-10M-11 20Q8 30 15 9Q15 31-11 20" fill="#b4d1b9"/>
+   <path d="M-33 6Q-32 23-16 30M-28 10l2 6m28 18 9-2m-39-48 8-7m25-9 7 2" stroke="#73907c" stroke-width="1.65" fill="none"/>
+   <g fill="#c99248">
+    <circle cx="-28" cy="-5" r="1.8"/><circle cx="-29" cy="1" r="1.2"/><circle cx="-30" cy="-11" r="1.3"/>
+    <circle cx="-19" cy="-30" r="1.4"/><circle cx="-10" cy="-33" r="1"/><circle cx="-11" cy="33" r="1.1"/>
+   </g>
+   <g fill="#e6b458" stroke="#152f2e" stroke-width="2">
+    <circle cx="28" cy="-21" r="7.5"/><circle cx="28" cy="22" r="7.5"/>
+   </g>
+   <g fill="#102e30"><circle cx="30" cy="-20" r="4.4"/><circle cx="30" cy="21" r="4.4"/></g>
+   <g fill="#fff8dc"><circle cx="29" cy="-22" r="1.7"/><circle cx="29" cy="19" r="1.7"/></g>
+   <path d="M35-6Q31 0 35 6" fill="none" stroke="#93ae91" stroke-width="1.5"/>
+  </g>
+  <g id="leg" stroke="#143a36" fill="#c87433" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-28 10Q-26 13-33 20L-39 31Q-42 35-45 31L-56 27L-60 32L-62 31L-59 25L-63 22L-62 20L-58 21L-58 16L-55 16L-54 23L-45 25Q-42 12-35 8Z"/>
+   <path d="M-34 13L-42 28L-55 25" stroke="#f4c665" fill="none" stroke-width="1.7"/>
+  </g>
+  <g id="one"><use href="#tail"/><use href="#head"/><use href="#leg"/></g>
+  <g id="other"><use href="#tail"/><use href="#head"/></g>
+  <g id="ripples" fill="none" stroke="#528577" stroke-width="1.8" stroke-linecap="round">
+   <circle cx="7" cy="-11" r="61" stroke-dasharray="115 13 26 40 51 9 56 80"/>
+   <circle cx="7" cy="-11" r="75" stroke-dasharray="47 88 124 11 13 22 81 86"/>
+  </g>
+ </defs>
+ <g transform="translate(260 260)">
+  <g class="ordinary">
+   <g class="move page"><use href="#pool"/></g>
+   <use class="move ring" href="#ripples" opacity="0"/>
+   <g class="move second" transform="translate(61 42)"><g class="move flick"><use href="#tail"/></g><use href="#head"/></g>
+   <g class="move first" transform="translate(-61 42)"><g class="move wave"><use href="#tail"/></g><use href="#head"/><g class="move kick"><use href="#leg"/></g></g>
+  </g>
+  <g class="slow" display="none">
+   <g class="move page"><use href="#pool"/></g>
+   <use class="move ring" href="#ripples" opacity="0"/>
+   <g class="move second" transform="translate(61 42)"><g class="move flick"><use href="#tail"/></g><use href="#head"/></g>
+   <g class="move first" transform="translate(-61 42)"><g class="move wave"><use href="#tail"/></g><use href="#head"/><g class="move kick"><use href="#leg"/></g></g>
+  </g>
+ </g>
+</svg>
+
+    <div class="stills">
+     <svg viewBox="0 0 520 520" role="img" aria-label="Two tadpoles form the number 66. The one on the left has a little hind leg.">
+      <g transform="translate(260 260)">
+       <use href="#pool" transform="translate(0 0) rotate(0)"/>
+       <use href="#other" transform="translate(61 42) rotate(0)"/>
+       <use href="#one" transform="translate(-61 42) rotate(0)"/>
+      </g>
+     </svg>
+     <svg viewBox="0 0 520 520" role="img" aria-label="The pond stands on end. The tadpole on the right has backed up to the little foot.">
+      <g transform="translate(260 260)">
+       <use href="#pool" transform="translate(0 0) rotate(90)"/>
+       <use href="#other" transform="translate(33 -37) rotate(0)"/>
+       <use href="#one" transform="translate(-34 37) rotate(155)"/>
+      </g>
+     </svg>
+     <svg viewBox="0 0 520 520" role="img" aria-label="The book is upside down. The page number now reads 99. The little foot is still on the left.">
+      <g transform="translate(260 260)">
+       <use href="#pool" transform="translate(0 0) rotate(180)"/>
+       <use href="#other" transform="translate(61 -42) rotate(180)"/>
+       <use href="#one" transform="translate(-61 -42) rotate(180)"/>
+      </g>
+     </svg>
+    </div>
+   </div>
+   <figcaption>Between the two sprigs of duckweed</figcaption>
+   <div class="actions">
+    <a class="begin" href="#turn"><span aria-hidden="true">↻</span>Turn the book</a>
+    <a class="repeat" href="#again"><span aria-hidden="true">↻</span>Once more, slowly</a>
+    <a class="reset" href="#start">Start again</a>
+   </div>
+  </figure>
+ </div>
+ <section aria-live="polite" class="notes">
+  <h2>Field observation</h2>
+  <p>I got my sister to turn the book very slowly.</p>
+  <div class="field"><p>Just as the pond stood on end he put his foot against the other one’s bottom and pushed off.</p>
+<p>“That’s cheating,” I said.</p>
+<p>“Do it again,” said my sister. “Watch the other one.”</p></div>
+  <div class="answer"><p>The other one backed up to meet the little foot.</p></div>
+ </section>
+</main>
+<footer>
+ <span>Story and illustration by Rowan · <time datetime="2026-12-31">31 December 2026</time></span>
+ <a href="index.html#page-number-tadpoles">Back to specimen 66</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<svg class="dish" role="img" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg">
+ <title>The Page-Number Tadpoles</title>
+ <desc>Two dark tadpoles curl into the number 66 between sprigs of duckweed. A little gold hind leg sticks out of the six on the left.</desc>
+ <defs>
+  <radialGradient id="wash" cx=".46" cy=".45" r=".54">
+   <stop offset="0" stop-color="#fff9dc"/>
+   <stop offset=".69" stop-color="#edf1cf"/>
+   <stop offset="1" stop-color="#bfd9c3"/>
+  </radialGradient>
+  <g id="reed" stroke="#355d50" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-5 66 Q-18 0 0-50M-9 39Q-11 5 -32-17M17 56Q10 0-6-18M7 58Q-1-9 13-32" fill="none"/>
+   <path d="M-10 17Q-58-30-29-35Q-9-38-10 17" fill="#799e6d"/>
+   <path d="M-2-45Q-16-86 13-84C34-79 22-55-2-45" fill="#739558"/>
+   <path d="M-1-45C-11-59-46-61-40-39S-7-28-1-45" fill="#a1b56f"/>
+   <path d="M12-30Q10-73 34-63Q51-48 12-30" fill="#adb762"/>
+   <path d="M6-14Q20-40 39-29C55-11 27 4 6-14" fill="#719760"/>
+   <path d="M-4-42Q-25-51-34-42M1-50Q3-68 14-76M16-36Q17-48 29-56M-13 12Q-17-14-30-28M11-15Q21-22 34-20" fill="none" stroke="#e4e4a6"/>
+   <path d="M-17-39l-5 5m-7-6-3 4M6-61l6-5m0 5 4-5M-18-15l-4-8M31-15l4-1M-12 52q-4 11-11 15m13-7 1 12m23-35 6 7" fill="none" stroke-width="1"/>
+  </g>
+  <g id="pool" stroke-linecap="round">
+   <circle r="238" fill="#fbf7e7" stroke="#7c835e" stroke-width="1.3"/>
+   <circle r="232" fill="none" stroke="#9f9866" stroke-dasharray="1 7" stroke-width="2"/>
+   <circle r="218" fill="url(#wash)" stroke="#476f65" stroke-width="2"/>
+   <circle r="212" fill="none" stroke="#779f86" stroke-width="1"/>
+   <path d="M-107-152H107M-72-157H72M-99 161H99M-83 166H83" stroke="#688673" fill="none" stroke-width="1.3"/>
+   <text y="-171" text-anchor="middle" font-size="18" letter-spacing="5" fill="#2d5044" font-family="Georgia,serif">POND LIFE</text>
+   <g fill="none" stroke="#6e9e8f" stroke-width="1.15">
+    <path d="M-166-95h12m6 0h22m13-16h-18m-28-2h14m25 29h18M119 108h43m-74 11h25m5 0h8m-3 6h23M-147 106h22m-18 4h11m-3 15h28m12 0h8m-44 5h12M112-118h26m-8 5h11m-8 21h29m-56 5h14"/>
+    <path d="M-67-116h21m-11 6h16M18 121h46m-27 6h12M-101 10h-32m10-6h-14M12-84h27m79 90h21m-31 7h15"/>
+    <g fill="#ecf4d5">
+     <circle cx="-121" cy="-45" r="4"/><circle cx="-128" cy="-62" r="2"/><circle cx="133" cy="78" r="5"/><circle cx="142" cy="60" r="2.5"/><circle cx="148" cy="48" r="1.7"/>
+     <circle cx="79" cy="-126" r="3.2"/><circle cx="-47" cy="127" r="4"/><circle cx="-38" cy="113" r="2.5"/>
+    </g>
+   </g>
+   <use href="#reed" transform="translate(-171 -2) rotate(-12) scale(.92)"/>
+   <use href="#reed" transform="translate(174 -9) rotate(19) scale(-.85 .85)"/>
+   <g stroke="#53785f" fill="#a7542d" stroke-linejoin="round">
+    <path d="M-7 159L0 153L7 159L0 165Z" stroke="#fbf3d7" stroke-width="2.4"/>
+    <path d="M-39 180Q-21 174 0 190Q18 175 39 180L35 189Q21 186 0 195Q-21 186-34 189Z" fill="#fff9df"/>
+    <path d="M-31 184Q-18 182 0 191Q19 182 31 184M0 191v4" fill="none"/>
+   </g>
+  </g>
+  <g id="tail" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-38 0C-45-46-12-108 39-123C44-125 48-121 40-116C7-95-17-65-16-19" fill="#183a39" stroke="#143431" stroke-width="2.5"/>
+   <path d="M-37-15Q-38-77 31-119Q-30-92-41-39Z" fill="#426456"/>
+   <path d="M-19-30Q-15-84 40-116Q-2-83-8-22" fill="#799574" fill-opacity=".75" stroke="#36594f" stroke-width="1.3"/>
+   <path d="M-29-39Q-19-88 29-114M-10-61l3-2m2-5 4-3m0-6 6-3M-28-64l6-12m7-8 8-9" fill="none" stroke="#baca97" stroke-width="1.25"/>
+  </g>
+  <g id="head" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-39-11C-32-27-18-38 1-39C26-40 42-20 40 1C40 28 18 40-4 39C-31 38-40 17-39-11" fill="#183a39"/>
+   <path d="M-39 0C-38 21-28 40-3 40C21 41 40 26 40 2C42-19 26-40 2-39Q-14-39-24-29" fill="none" stroke="#102e30" stroke-width="2.2"/>
+   <path d="M-12-21C8-31 20-22 20 0C21 22 9 33-8 27C-26 20-25-12-12-21Z" fill="#ecf0cc" stroke="#143332" stroke-width="2.4"/>
+   <path d="M-17-10Q-4-34 12-14Q-1-24-17-10M-11 20Q8 30 15 9Q15 31-11 20" fill="#b4d1b9"/>
+   <path d="M-33 6Q-32 23-16 30M-28 10l2 6m28 18 9-2m-39-48 8-7m25-9 7 2" stroke="#73907c" stroke-width="1.65" fill="none"/>
+   <g fill="#c99248">
+    <circle cx="-28" cy="-5" r="1.8"/><circle cx="-29" cy="1" r="1.2"/><circle cx="-30" cy="-11" r="1.3"/>
+    <circle cx="-19" cy="-30" r="1.4"/><circle cx="-10" cy="-33" r="1"/><circle cx="-11" cy="33" r="1.1"/>
+   </g>
+   <g fill="#e6b458" stroke="#152f2e" stroke-width="2">
+    <circle cx="28" cy="-21" r="7.5"/><circle cx="28" cy="22" r="7.5"/>
+   </g>
+   <g fill="#102e30"><circle cx="30" cy="-20" r="4.4"/><circle cx="30" cy="21" r="4.4"/></g>
+   <g fill="#fff8dc"><circle cx="29" cy="-22" r="1.7"/><circle cx="29" cy="19" r="1.7"/></g>
+   <path d="M35-6Q31 0 35 6" fill="none" stroke="#93ae91" stroke-width="1.5"/>
+  </g>
+  <g id="leg" stroke="#143a36" fill="#c87433" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-28 10Q-26 13-33 20L-39 31Q-42 35-45 31L-56 27L-60 32L-62 31L-59 25L-63 22L-62 20L-58 21L-58 16L-55 16L-54 23L-45 25Q-42 12-35 8Z"/>
+   <path d="M-34 13L-42 28L-55 25" stroke="#f4c665" fill="none" stroke-width="1.7"/>
+  </g>
+  <g id="one"><use href="#tail"/><use href="#head"/><use href="#leg"/></g>
+  <g id="other"><use href="#tail"/><use href="#head"/></g>
+  <g id="ripples" fill="none" stroke="#528577" stroke-width="1.8" stroke-linecap="round">
+   <circle cx="7" cy="-11" r="61" stroke-dasharray="115 13 26 40 51 9 56 80"/>
+   <circle cx="7" cy="-11" r="75" stroke-dasharray="47 88 124 11 13 22 81 86"/>
+  </g>
+ </defs>
+ <g transform="translate(260 260)">
+  <g class="ordinary">
+   <g class="move page"><use href="#pool"/></g>
+   <use class="move ring" href="#ripples" opacity="0"/>
+   <g class="move second" transform="translate(61 42)"><g class="move flick"><use href="#tail"/></g><use href="#head"/></g>
+   <g class="move first" transform="translate(-61 42)"><g class="move wave"><use href="#tail"/></g><use href="#head"/><g class="move kick"><use href="#leg"/></g></g>
+  </g>
+  <g class="slow" display="none">
+   <g class="move page"><use href="#pool"/></g>
+   <use class="move ring" href="#ripples" opacity="0"/>
+   <g class="move second" transform="translate(61 42)"><g class="move flick"><use href="#tail"/></g><use href="#head"/></g>
+   <g class="move first" transform="translate(-61 42)"><g class="move wave"><use href="#tail"/></g><use href="#head"/><g class="move kick"><use href="#leg"/></g></g>
+  </g>
+ </g>
+</svg>
