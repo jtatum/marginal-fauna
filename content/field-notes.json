@@ -986,6 +986,14 @@
     "front_alt": "Two upturned tumblers stand on a leaf of the book. Their rims just touch. One glass has little blue boats on it.",
     "back_alt": "In a bed of straw a fox curls her brush round two cubs. One is tucked fast asleep under her chin. The other one has sat up."
   },
+  "by_return": {
+    "after": 3,
+    "title": "By return of post",
+    "author": "Rowan",
+    "date": "2027-01-01",
+    "text": "In September my sister went away to college.\n\nAt the foot of her first letter she put\n\n(I keep turning round\nto show you things.\n\nA Sunday Snail was asleep on the full stop.\n\nIn November I found him halfway down the leg of my desk.\n\nI wrote to tell her.",
+    "last_line": "By return of post came a whole sheet of her best blue paper.\n\n)\n\nI’d have known her writing anywhere."
+  },
   "bird_hide": {
     "after": 35,
     "title": "The bird hide",

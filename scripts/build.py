@@ -25,6 +25,20 @@ def chapter_two(story):
     }
 
 
+def by_return(story):
+    first, second, letter, *rest = story["text"].split("\n\n")
+    paper, mark, ending = story["last_line"].split("\n\n")
+    # The handwriting on both sheets is drawn in ink paths.
+    assert letter == "(I keep turning round\nto show you things." and mark == ")", "Check the handwriting on the blue paper"
+    return {
+        "intro": f"<p>{esc(first)}</p><p>{esc(second)}</p>",
+        "handwriting": esc(" ".join(letter[1:].splitlines())),
+        "following": "".join(f"<p>{esc(p)}</p>" for p in rest),
+        "paper": esc(paper),
+        "ending": esc(ending),
+    }
+
+
 def bird_hide(story):
     first, second, verse, *rest = story["text"].split("\n\n")
     lines = verse.splitlines()
@@ -78,6 +92,8 @@ def build():
     bookmark = data["bookmark"]
     assert data["entries"][bookmark["after"] - 1]["id"] == "margin-fox", "Keep the bookmark with The Margin Fox"
     voice, rims, sound = bookmark["last_line"].rsplit("\n\n", 2)
+    post = data["by_return"]
+    assert data["entries"][post["after"] - 1]["id"] == "sunday-snail", "Keep the letters with The Sunday Snail"
     hide = data["bird_hide"]
     assert data["entries"][hide["after"] - 1]["id"] == "garden-crossword", "Keep The bird hide with The Crossword Mole"
     stories = (
@@ -86,6 +102,7 @@ def build():
             "voice": "".join(f"<p>{esc(p)}</p>" for p in voice.split("\n\n")),
             "rims": esc(rims), "sound": esc(sound),
         }),
+        (post, "by-return-of-post.html", "Loose leaf", "✉︎", by_return(post)),
         (hide, "the-bird-hide.html", "Loose leaf", "☽", bird_hide(hide)),
         (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", descriptions(data["endpaper"])),
         (data["pairs"], "pairs.html", "Loose leaf", "♦", {}),
