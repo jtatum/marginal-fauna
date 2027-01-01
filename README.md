@@ -28,6 +28,8 @@ For The Postcard Gull, the `postcard` object holds a fictional `message` and thr
 
 [Two Tumblers](two-tumblers.html) is a folding bookmark for [The Margin Fox](index.html#margin-fox), specimen 02. The `bookmark` object holds the story. The final two paragraphs of `last_line` sit below the cubs. Print either side to get both faces on one sheet, then cut and fold with the pictures out.
 
+[The bird hide](the-bird-hide.html) follows [The Crossword Mole](index.html#garden-crossword), specimen 35. The third paragraph of `bird_hide.text` holds the four lines of verse. Keep the spaces in the last three hiding places. The longer paper slit covers five letters and the gap between them. Print at the same scale as the poem.
+
 The `endpaper` in `content/field-notes.json` belongs after the first fifty sightings, even as the guide grows. Its `after` number fixes that position in both editions. The builder uses `scripts/after-lights-out.html.in` to put `last_line` and the second illustration overleaf. Print the story on both sides of a sheet to keep the surprise.
 
 [Pairs](pairs.html) follows specimen 52. The `pairs` object holds the story and its `last_line`. The four playing cards in `scripts/pairs.html.in` carry their original specimen numbers. Turn the last card on screen or print the complete story on one landscape sheet.

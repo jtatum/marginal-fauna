@@ -25,6 +25,27 @@ def chapter_two(story):
     }
 
 
+def bird_hide(story):
+    first, second, verse, *rest = story["text"].split("\n\n")
+    lines = verse.splitlines()
+    assert len(lines) == 4 and rest, "The bird hide needs four lines and a second scene"
+    poem = []
+    for i, line in enumerate(lines):
+        clue = "owl" if i == 0 else "ow let"
+        assert line.count(clue) == 1, f"Check the bird in line {i + 1}"
+        before, after = line.strip().split(clue)
+        bird = f'<svg class="bird b{i}" viewBox="0 0 100 104" aria-hidden="true"><use href="#bird-{i}"/></svg>'
+        # Keep a real space under each owlet. The paper slit spans six columns.
+        perch = (f'<span class="nest"><span class="moon"></span>{bird}owl</span>'
+                 if i == 0 else f'ow<span class="nest"> {bird}</span>let')
+        poem.append(f'<span class="line l{i}">{esc(before)}<span class="hide">{perch}</span>{esc(after)}</span>')
+    return {
+        "intro": f"<p>{esc(first)}</p><p>{esc(second)}</p>",
+        "poem": "\n".join(poem),
+        "second": "".join(f"<p>{esc(paragraph)}</p>" for paragraph in rest),
+    }
+
+
 def build():
     data = json.loads((ROOT / "content/field-notes.json").read_text())
     seen = set()
@@ -57,12 +78,15 @@ def build():
     bookmark = data["bookmark"]
     assert data["entries"][bookmark["after"] - 1]["id"] == "margin-fox", "Keep the bookmark with The Margin Fox"
     voice, rims, sound = bookmark["last_line"].rsplit("\n\n", 2)
+    hide = data["bird_hide"]
+    assert data["entries"][hide["after"] - 1]["id"] == "garden-crossword", "Keep The bird hide with The Crossword Mole"
     stories = (
         (bookmark, "two-tumblers.html", "Bookmark", "✶", {
             **descriptions(bookmark),
             "voice": "".join(f"<p>{esc(p)}</p>" for p in voice.split("\n\n")),
             "rims": esc(rims), "sound": esc(sound),
         }),
+        (hide, "the-bird-hide.html", "Loose leaf", "☽", bird_hide(hide)),
         (data["endpaper"], "after-lights-out.html", "Endpaper", "☾", descriptions(data["endpaper"])),
         (data["pairs"], "pairs.html", "Loose leaf", "♦", {}),
         (data["clock"], "three-seconds-past.html", "Loose leaf", "◷", descriptions(data["clock"])),

@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
     {
       "id": "comma-moth",
@@ -985,6 +985,14 @@
     "last_line": "“Mum?”\n\nIt was a very small voice.\n\n“Do the rude one.”\n\nThe rims of our tumblers went\n\nting ting ting.",
     "front_alt": "Two upturned tumblers stand on a leaf of the book. Their rims just touch. One glass has little blue boats on it.",
     "back_alt": "In a bed of straw a fox curls her brush round two cubs. One is tucked fast asleep under her chin. The other one has sat up."
+  },
+  "bird_hide": {
+    "after": 35,
+    "title": "The bird hide",
+    "author": "Rowan",
+    "date": "2027-01-01",
+    "text": "Dad cut a slit three letters long in the back of a brown envelope.\n\nMy sister and I lay on the hearthrug all Sunday afternoon watching a bird.\n\n    The moon slept in the washing-up bowl.\n    The window let a little wind in.\n    The willow let down her hair.\n    The snow let go.\n\nOn Monday I caught my sister at it with the nail scissors.\n\n“Don’t,” I said. “She fits.”\n\n“I know she does.”\n\nShe made the slit two letters longer.",
+    "last_line": "The smallest one still had one foot in the snow."
   },
   "endpaper": {
     "after": 50,
