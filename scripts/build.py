@@ -25,6 +25,20 @@ def chapter_two(story):
     }
 
 
+def bedside_lamp(story):
+    *intro, before, move = story["text"].split("\n\n")
+    after, *ending = story["last_line"].split("\n\n")
+    # The pencil lettering is drawn once. The moth fits the two gaps.
+    assert (before, after) == ("NO MORE, PLEASE.", "NO, MORE PLEASE."), "Check the comma on the bookmark"
+    return {
+        "intro": "".join(f"<p>{esc(p)}</p>" for p in intro),
+        "before": esc(before.capitalize()),
+        "move": esc(move),
+        "after": esc(after.capitalize()),
+        "ending": "".join(f"<p>{esc(p)}</p>" for p in ending),
+    }
+
+
 def by_return(story):
     first, second, letter, *rest = story["text"].split("\n\n")
     paper, mark, ending = story["last_line"].split("\n\n")
@@ -89,6 +103,8 @@ def build():
         assert all(alt.strip() for alt in sides.values()), "Missing illustration description"
         return sides
 
+    lamp = data["bedside_lamp"]
+    assert data["entries"][lamp["after"] - 1]["id"] == "comma-moth", "Keep the lamp with The Comma Moth"
     bookmark = data["bookmark"]
     assert data["entries"][bookmark["after"] - 1]["id"] == "margin-fox", "Keep the bookmark with The Margin Fox"
     voice, rims, sound = bookmark["last_line"].rsplit("\n\n", 2)
@@ -97,6 +113,7 @@ def build():
     hide = data["bird_hide"]
     assert data["entries"][hide["after"] - 1]["id"] == "garden-crossword", "Keep The bird hide with The Crossword Mole"
     stories = (
+        (lamp, "the-bedside-lamp.html", "Loose leaf", "✧", bedside_lamp(lamp)),
         (bookmark, "two-tumblers.html", "Bookmark", "✶", {
             **descriptions(bookmark),
             "voice": "".join(f"<p>{esc(p)}</p>" for p in voice.split("\n\n")),

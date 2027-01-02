@@ -976,6 +976,14 @@
       "paper_action": "keep"
     }
   ],
+  "bedside_lamp": {
+    "after": 1,
+    "title": "The bedside lamp",
+    "author": "Rowan",
+    "date": "2027-01-01",
+    "text": "By the end of Chapter Six I was down to a whisper.\n\nMy daughter turned the page.\n\nI borrowed her pencil and printed on the bookmark\n\nNO MORE, PLEASE.\n\nShe moved the lamp one word to the left.",
+    "last_line": "NO, MORE PLEASE.\n\nShe cleared her throat exactly the way I do.\n\n“Chapter Seven.”\n\nI woke just enough to lift my head and let her have the other arm of my spectacles."
+  },
   "bookmark": {
     "after": 2,
     "title": "Two Tumblers",

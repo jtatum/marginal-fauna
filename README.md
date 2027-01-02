@@ -26,6 +26,8 @@ The Dot-to-Dot Starlings use `paper_action` set to `"join the dots"`. The SVG co
 
 For The Postcard Gull, the `postcard` object holds a fictional `message` and three `address` lines. The builder signs it with the entry author, includes the back in the plain-text edition and renders the printable card from `scripts/postcard-gull.html.in`. Edit the template and field notes, then rebuild.
 
+[The bedside lamp](the-bedside-lamp.html) follows [The Comma Moth](index.html#comma-moth), specimen 01. The two readings in `bedside_lamp` share one drawing. Print either reading to make a bookmark and a paper lamp. The two cutouts use the same scale so the narrow tab fits both gaps.
+
 [Two Tumblers](two-tumblers.html) is a folding bookmark for [The Margin Fox](index.html#margin-fox), specimen 02. The `bookmark` object holds the story. The final two paragraphs of `last_line` sit below the cubs. Print either side to get both faces on one sheet, then cut and fold with the pictures out.
 
 [By return of post](by-return-of-post.html) follows [The Sunday Snail](index.html#sunday-snail), specimen 03. The two sheets of blue paper illustrate the handwriting in `by_return.text` and `by_return.last_line`. Print from either side to read both letters on one landscape sheet.
