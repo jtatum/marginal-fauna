@@ -1,7 +1,7 @@
 {
   "title": "Marginal Fauna",
   "subtitle": "An unreliable field guide to the creatures that live in books.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "entries": [
     {
       "id": "comma-moth",
@@ -974,6 +974,19 @@
       "status": "The one on the left",
       "loose_leaf": true,
       "paper_action": "keep"
+    },
+    {
+      "id": "hand-shadow-rabbit",
+      "name": "The Hand-Shadow Rabbit",
+      "author": "Rowan",
+      "date": "2027-01-02",
+      "image": "assets/hand-shadow-rabbit.svg",
+      "alt": "A shadow rabbit with two long finger-shaped ears on the bedroom wall. The third buttercup up makes a golden eye. The book lies open below.",
+      "illustrator": "Rowan",
+      "habitat": "About three buttercups up the bedroom wallpaper",
+      "text": "In the book both hands belong to the same person.\n\nDad did the head. I did the ears.",
+      "observation": "I had to kneel on the bed to get them in the right place.\n\nAfter a bit my arm began to ache.\n\n“Would you mind holding these a minute?”\n\nTwo little black paws came up and took them.\n\nI was asking Dad.",
+      "status": "At full stretch"
     }
   ],
   "bedside_lamp": {
